@@ -44,6 +44,9 @@ def _date_iso(texte: str | None) -> str | None:
 
 
 def _entrees_rss(contenu: bytes):
+    debut = contenu[:500].lstrip().lower()
+    if debut.startswith((b"<!doctype html", b"<html")):
+        raise ValueError("le serveur a renvoyé une page HTML au lieu du flux (erreur ou anti-robot passager)")
     flux = feedparser.parse(contenu)
     if flux.bozo and not flux.entries:
         raise ValueError(f"flux illisible : {flux.get('bozo_exception')}")

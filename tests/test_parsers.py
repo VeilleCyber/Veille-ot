@@ -51,6 +51,11 @@ def test_astee():
     assert it["resume_source"].startswith("Le salon STEP by Pollutec")
 
 
+def test_page_html_au_lieu_du_flux():
+    with pytest.raises(ValueError, match="page HTML"):
+        parse_rss(b"<!DOCTYPE html><html><body>Access denied</body></html>", _src("x"), MAINTENANT)
+
+
 def test_flux_hostile():
     """Un flux malveillant ne doit produire ni balise, ni lien non http(s)."""
     flux = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>x</title>

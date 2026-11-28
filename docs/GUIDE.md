@@ -13,8 +13,9 @@
   ordinateur et téléphone). Vider les données du site efface les marques.
 - **Pourquoi ce score ?** : sous chaque news, les règles qui ont joué. C'est l'outil pour
   affiner la notation (§ 3).
-- **Bandeau rouge / onglet Santé des sources** : une source est en erreur, ou n'a rien
-  produit depuis son délai d'alerte. Voir § 6.
+- **Bandeau rouge** (et e-mail) : une source est en échec 2 jours de suite, interdite, ou n'a
+  rien produit depuis son délai d'alerte. Un échec isolé (site indisponible une nuit) n'apparaît
+  que dans l'onglet **Santé des sources**. Voir § 6.
 
 **L'e-mail** arrive le lundi vers 7h (8h en été) : top 10 de la semaine, changements
 réglementaires, sources en alerte.
@@ -99,7 +100,7 @@ Si un site bloque les robots (erreur 403, défi anti-robot), on ne contourne pas
 
 | Symptôme | Cause probable | Que faire |
 |---|---|---|
-| Source « Erreur » un jour isolé | site momentanément indisponible | rien : elle reviendra le lendemain |
+| Source « Erreur » un jour isolé (pas de bandeau) | site momentanément indisponible, ou page anti-robot servie aux serveurs GitHub | rien : elle reviendra le lendemain |
 | Source « Erreur » plusieurs jours | URL ou format du flux changé | ouvrir l'URL, la corriger dans `sources.yaml` |
 | Source « Interdit (robots.txt) » | le site refuse désormais les robots | retirer la source (`actif: false`) |
 | « Page instable » | la zone surveillée contient un élément qui varie | ajouter un motif dans `ignorer` ou un `selecteur` plus précis |

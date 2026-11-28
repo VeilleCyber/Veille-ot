@@ -188,7 +188,7 @@
   function afficherSante(sante) {
     const enAlerte = [];
     const lignes = sante.map((s) => {
-      if (s.muette || s.statut !== "ok") enAlerte.push(s.nom);
+      if (s.alerte) enAlerte.push(s.nom);
       const ok = s.statut === "ok";
       return el("tr", { class: s.muette ? "muette" : null },
         el("td", null, lienExterne(s.url, s.nom)),

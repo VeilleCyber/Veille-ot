@@ -61,10 +61,13 @@ def collecter(maintenant: datetime) -> None:
                              "items_dans_flux": len(kev["cves"]), "nouveaux": 0,
                              "derniere_publication_flux": kev["date"]})
                 log.info("%s : %d CVE dans le catalogue", sid, len(kev["cves"]))
+                etat["echecs_consecutifs"] = 0
                 sante[sid] = etat
                 continue
             if src["type"] in SURVEILLANCES:
                 items = SURVEILLANCES[src["type"]](reponse.content, src, maintenant, client, memoire)
+                # Le jour de la référence sert de point de départ au délai « source muette ».
+                etat.setdefault("derniere_publication_flux", maintenant.isoformat())
             else:
                 items = PARSEURS[src["type"]](reponse.content, src, maintenant, client)
                 items = [i for i in items if datetime.fromisoformat(i["date_publication"]) >= limite_age]
@@ -81,6 +84,7 @@ def collecter(maintenant: datetime) -> None:
         except Exception as e:  # une source en échec n'arrête pas les autres
             etat.update({"statut": "erreur", "erreur": f"{type(e).__name__}: {e}"[:300]})
             log.warning("%s : échec %s", sid, etat["erreur"])
+        etat["echecs_consecutifs"] = 0 if etat["statut"] == "ok" else etat.get("echecs_consecutifs", 0) + 1
         sante[sid] = etat
 
     for sid, etat in sante.items():
@@ -143,6 +147,10 @@ def etat_sources(params: dict, sources: dict, items: list[dict], maintenant: dat
             etat["muette"] = sans_succes
         else:
             etat["muette"] = sans_succes or not dates or datetime.fromisoformat(max(dates)) < seuil
+        # Alerte visible (bandeau, e-mail) : source muette, collecte interdite, ou échec
+        # 2 jours de suite. Un échec isolé (site indisponible une nuit) reste dans l'onglet Santé.
+        etat["alerte"] = bool(etat["muette"] or etat.get("statut") == "interdit"
+                              or (etat.get("statut") != "ok" and etat.get("echecs_consecutifs", 1) >= 2))
     return sante
 
 

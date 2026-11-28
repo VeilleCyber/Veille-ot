@@ -56,7 +56,7 @@ def preparer(items: list[dict], sante: list[dict], noms_sources: dict[str, str],
            "erreur": s.get("erreur") or "", "muette": bool(s.get("muette")),
            "dernier_succes": _date_fr(s.get("dernier_succes")),
            "silence": s.get("alerte_silence_jours")}
-          for s in sante if s.get("statut") != "ok" or s.get("muette")]
+          for s in sante if s.get("alerte")]
     return {
         "debut": _date_fr(depuis.isoformat()), "fin": _date_fr(maintenant.isoformat()),
         "nb_semaine": len(semaine), "top": [vue(i) for i in top],

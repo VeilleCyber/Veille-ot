@@ -19,9 +19,10 @@ def test_selection():
     items = [_it(n, score=n, age_j=1) for n in range(15)]
     items.append(_it(99, score=500, age_j=10))           # hors semaine : exclu
     items.append(_it(50, score=1, age_j=2, cat="reglementaire"))
-    sante = [{"id": "a", "nom": "Source A", "statut": "ok", "muette": False},
+    sante = [{"id": "a", "nom": "Source A", "statut": "ok", "muette": False, "alerte": False},
+             {"id": "c", "nom": "Source C", "statut": "erreur", "muette": False, "alerte": False},  # échec isolé
              {"id": "b", "nom": "Source B", "statut": "erreur", "erreur": "Timeout", "muette": True,
-              "dernier_succes": None, "alerte_silence_jours": 14}]
+              "alerte": True, "dernier_succes": None, "alerte_silence_jours": 14}]
     c = dg.preparer(items, sante, NOMS, MAINTENANT)
     assert [i["score"] for i in c["top"]] == list(range(14, 4, -1))
     assert [i["titre"] for i in c["reglementaire"]] == ["Titre 50"]
