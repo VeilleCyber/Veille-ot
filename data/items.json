@@ -115,7 +115,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -134,7 +134,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -153,7 +153,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -172,7 +172,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -191,7 +191,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -210,7 +210,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -229,7 +229,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -248,7 +248,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -267,7 +267,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -286,7 +286,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -305,7 +305,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -328,7 +328,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -348,7 +348,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -368,7 +368,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -391,7 +391,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.87 (2 j)"
   ]
  },
  {
@@ -932,7 +932,7 @@
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 7.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.74 (4 j)"
+   "fraîcheur ×0.73 (4 j)"
   ]
  },
  {
@@ -954,7 +954,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.74 (4 j)"
+   "fraîcheur ×0.73 (4 j)"
   ]
  },
  {
@@ -977,7 +977,7 @@
    "source CISA ICS Advisories (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Schneider Electric (+15)",
-   "fraîcheur ×0.74 (4 j)"
+   "fraîcheur ×0.73 (4 j)"
   ]
  },
  {
@@ -1804,7 +1804,7 @@
   ],
   "cvss": 8.1,
   "kev": false,
-  "score": 29,
+  "score": 28,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé eau potable / assainissement (+25)",
@@ -1849,7 +1849,7 @@
   "regles": [
    "source Dragos — Blog (+10)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.43 (12 j)"
+   "fraîcheur ×0.42 (12 j)"
   ]
  },
  {
@@ -2070,7 +2070,7 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 18,
+  "score": 17,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "mot-clé SCADA (+20)",
@@ -4814,7 +4814,7 @@
   "score": 2,
   "regles": [
    "source ASTEE — Actualités (+25)",
-   "fraîcheur ×0.10 (159 j)"
+   "fraîcheur ×0.10 (160 j)"
   ]
  },
  {
