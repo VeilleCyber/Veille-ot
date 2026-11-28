@@ -1,5 +1,105 @@
 [
  {
+  "id": "42a8233640a9902d",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Multotec revendiqué par rhysida (ZA)",
+  "url": "https://www.ransomware.live/id/TXVsdG90ZWNAcmh5c2lkYQ==",
+  "date_publication": "2026-11-28T08:41:14+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe rhysida. Secteur : Manufacturing. Pays : ZA.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 19,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.96 (1 j)"
+  ]
+ },
+ {
+  "id": "9510c2a77ed48d1f",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Ferrometalco (FMC) revendiqué par SoulGroup (CO)",
+  "url": "https://www.ransomware.live/id/RmVycm9tZXRhbGNvIChGTUMpQFNvdWxHcm91cA==",
+  "date_publication": "2026-11-27T14:58:29+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe SoulGroup. Secteur : Manufacturing. Pays : CO.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 18,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.91 (1 j)"
+  ]
+ },
+ {
+  "id": "dacd0298b0f957a3",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : US CNC Machine Company revendiqué par SoulGroup (US)",
+  "url": "https://www.ransomware.live/id/VVMgQ05DIE1hY2hpbmUgQ29tcGFueUBTb3VsR3JvdXA=",
+  "date_publication": "2026-11-27T14:57:49+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe SoulGroup. Secteur : Manufacturing. Pays : US.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 18,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.91 (1 j)"
+  ]
+ },
+ {
+  "id": "1dd42c83f221ce21",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : pregis revendiqué par iah6477 (US)",
+  "url": "https://www.ransomware.live/id/cHJlZ2lzQGlhaDY0Nzc=",
+  "date_publication": "2026-11-27T08:43:12+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe iah6477. Secteur : Manufacturing. Pays : US.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 18,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.90 (2 j)"
+  ]
+ },
+ {
+  "id": "cc4f8529f9dc50a6",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Elektro-Ruppen revendiqué par bravox (CH)",
+  "url": "https://www.ransomware.live/id/RWxla3Ryby1SdXBwZW5AYnJhdm94",
+  "date_publication": "2026-11-27T00:58:11+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe bravox. Secteur : Energy & Utilities. Pays : CH.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 18,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
   "id": "a9734dc0fdcd75ea",
   "source": "certfr-avis",
   "fournisseur": null,
@@ -209,6 +309,152 @@
   ]
  },
  {
+  "id": "32a86f39babe6209",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-898633 V1.1 (Last Update: 2026-11-27): Brotli Vulnerability in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-898633.html",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Palo Alto Networks has published [1] information on a vulnerability in PAN-OS related to the Brotli vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-111497",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 61,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "d2ff0b6f3bdb677d",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-579716 V1.0: Insufficient Session Expiration Vulnerability in Mendix Runtime",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-579716.html",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 26,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "820812e8bb17c137",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-545865 V1.0: Improper Token Verification Vulnerability in Mendix OIDC Provider Module",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-545865.html",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 26,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "0616e6717b92b52a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-443410 V1.2 (Last Update: 2026-11-27): Node2Shell Vulnerability in Industrial Edge Management Applications",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-443410.html",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: No Management Applications installed: No action is required. Although the affected Brotli library is included in the IEM software stack, the affected functionality is not used or exposed. The same applies to IEDK. Management Applications installed: Follow the specific mitigations until a fix is available. For Siemens-managed services, Industrial Edge Hub and Industrial Edge Management Cloud, appropriate Firewall/WAF protection has already…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 61,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "c253931791896ce4",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Eversource revendiqué par Whitearmor (US)",
+  "url": "https://www.ransomware.live/id/RXZlcnNvdXJjZUBXaGl0ZWFybW9y",
+  "date_publication": "2026-11-26T21:31:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe Whitearmor. Secteur : Energy & Utilities. Pays : US.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 17,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.87 (2 j)"
+  ]
+ },
+ {
+  "id": "f961a3aa12d7cf4a",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Mattel revendiqué par Inception (US)",
+  "url": "https://www.ransomware.live/id/TWF0dGVsQEluY2VwdGlvbg==",
+  "date_publication": "2026-11-26T15:23:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe Inception. Secteur : Manufacturing. Pays : US.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 17,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.85 (2 j)"
+  ]
+ },
+ {
+  "id": "79d0279272022049",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Koh Young Technology revendiqué par everest (KR)",
+  "url": "https://www.ransomware.live/id/S29oIFlvdW5nIFRlY2hub2xvZ3lAZXZlcmVzdA==",
+  "date_publication": "2026-11-26T00:31:43+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe everest. Secteur : Manufacturing. Pays : KR.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
   "id": "943b18471921e44c",
   "source": "certfr-avis",
   "fournisseur": null,
@@ -222,11 +468,12 @@
    "CVE-2026-136716"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 25,
+  "kev": true,
+  "score": 57,
   "regles": [
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.82 (3 j)"
   ]
  },
@@ -342,6 +589,126 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "e765cff4db220f3c",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : E Xing Precision Design revendiqué par Orova (SG)",
+  "url": "https://www.ransomware.live/id/RSBYaW5nIFByZWNpc2lvbiBEZXNpZ25AT3JvdmE=",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe Orova. Secteur : Manufacturing. Pays : SG.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "61c313617ce1c4eb",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Reflex Electromechanical & Trade Co. Ltd. (Nablus pumps and elevators engineering house) revendiqué par PixelLeaks (PS)",
+  "url": "https://www.ransomware.live/id/UmVmbGV4IEVsZWN0cm9tZWNoYW5pY2FsICYgVHJhZGUgQ28uIEx0ZC4gKE5hYmx1cyBwdW1wcyBhbmQgZWxldmF0b3JzIGVuZ2luZWVyaW5nIGhvdXNlKUBQaXhlbExlYWtz",
+  "date_publication": "2026-11-25T22:46:47+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe PixelLeaks. Secteur : Manufacturing. Pays : PS.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.81 (3 j)"
+  ]
+ },
+ {
+  "id": "2015b3aedb1cd759",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Pumptech revendiqué par Dark Project (US)",
+  "url": "https://www.ransomware.live/id/UHVtcHRlY2hARGFyayBQcm9qZWN0",
+  "date_publication": "2026-11-25T21:46:26+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe Dark Project. Secteur : Manufacturing. Pays : US.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.81 (3 j)"
+  ]
+ },
+ {
+  "id": "881579a1b13e0bb0",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : York Engineering revendiqué par rhysida (?)",
+  "url": "https://www.ransomware.live/id/WW9yayBFbmdpbmVlcmluZ0ByaHlzaWRh",
+  "date_publication": "2026-11-25T19:54:22+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe rhysida. Secteur : Manufacturing. Pays : ?.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.81 (3 j)"
+  ]
+ },
+ {
+  "id": "3669fecb7ba29951",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : HydroCision revendiqué par anubis (US)",
+  "url": "https://www.ransomware.live/id/SHlkcm9DaXNpb25AYW51Ymlz",
+  "date_publication": "2026-11-25T18:30:54+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe anubis. Secteur : Healthcare. Pays : US.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.80 (3 j)"
+  ]
+ },
+ {
+  "id": "8cb66c34278372a2",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : ADN Energía S. de R.L. de C.V. (also referred to as ADN Energía or ADN Energia) revendiqué par spacebears (MX)",
+  "url": "https://www.ransomware.live/id/QUROIEVuZXJnw61hIFMuIGRlIFIuTC4gZGUgQy5WLiAoYWxzbyByZWZlcnJlZCB0byBhcyBBRE4gRW5lcmfDrWEgb3IgQUROIEVuZXJnaWEpQHNwYWNlYmVhcnM=",
+  "date_publication": "2026-11-25T02:42:59+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe spacebears. Secteur : Energy & Utilities. Pays : MX.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 15,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.77 (4 j)"
   ]
  },
  {
@@ -501,6 +868,119 @@
   ]
  },
  {
+  "id": "91047adc6a88853d",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : KSI Auto Parts revendiqué par aurora (?)",
+  "url": "https://www.ransomware.live/id/S1NJIEF1dG8gUGFydHNAYXVyb3Jh",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe aurora. Secteur : Manufacturing. Pays : ?.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 15,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "2f016a23690024c9",
+  "source": "schneider",
+  "fournisseur": "Schneider Electric",
+  "titre": "Oracle Java SE and OpenJDK (Java4Shell) vulnerability",
+  "url": "https://download.schneider-electric.com/files?p_Doc_Ref=SEVD-2026-328-01&p_enDocType=Security+and+Safety+Notice&p_File_Name=SEVD-2026-328-01.pdf",
+  "date_publication": "2026-11-24T22:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below may risk…",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "cvss": 8.1,
+  "kev": false,
+  "score": 34,
+  "regles": [
+   "source Schneider Electric CPCERT (+15)",
+   "mot-clé cybersécurité (+5)",
+   "fournisseur suivi Schneider Electric (+15)",
+   "CVSS 8.1 ≥ 7.0 (+10)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "3ed1970e74313c87",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "AutomationDirect C-More EA9 Programming Software",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+  "date_publication": "2026-11-24T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy, Water and Wastewater Systems. Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file.",
+  "cves": [
+   "CVE-2026-127280"
+  ],
+  "cvss": 7.8,
+  "kev": false,
+  "score": 46,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "CVSS 7.8 ≥ 7.0 (+10)",
+   "fraîcheur ×0.74 (4 j)"
+  ]
+ },
+ {
+  "id": "3a8ad132bbb8c2a0",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Danfoss AK-SM 8xxA Series",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+  "date_publication": "2026-11-24T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Commercial Facilities. Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges.",
+  "cves": [
+   "CVE-2026-129713"
+  ],
+  "cvss": 9.8,
+  "kev": false,
+  "score": 33,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.74 (4 j)"
+  ]
+ },
+ {
+  "id": "7b6115f8e21f6eec",
+  "source": "cisa-ics",
+  "fournisseur": "Schneider Electric",
+  "titre": "Schneider Electric EcoStruxure Power Build Rapsody software",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+  "date_publication": "2026-11-24T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Energy, Critical Manufacturing, Commercial Facilities. Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components. Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to…",
+  "cves": [
+   "CVE-2026-119055"
+  ],
+  "cvss": 5.3,
+  "kev": false,
+  "score": 37,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Schneider Electric (+15)",
+   "fraîcheur ×0.74 (4 j)"
+  ]
+ },
+ {
   "id": "b6140999c4c2dc63",
   "source": "certfr-avis",
   "fournisseur": null,
@@ -630,6 +1110,29 @@
   "score": 11,
   "regles": [
    "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "7380a7fe2272c971",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-242944 V1.2 (Last Update: 2026-11-24): Node2Shell Vulnerability in Siemens Industrial Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-242944.html",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as “Node2Shell” (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 50,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.71 (5 j)"
   ]
  },
@@ -767,6 +1270,172 @@
   ]
  },
  {
+  "id": "13860d9f3256b548",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-810379 V1.1 (Last Update: 2026-11-23): Java4Shell Vulnerability in Siemens Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-810379.html",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as “Java4Shell” (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the following conditions must be met: An affected JVM. Including Java runtimes bundled inside products. Intel and AMD chips…",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 20,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "87ef1047cce99586",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-272816 V1.1 (Last Update: 2026-11-23): Java4Shell Vulnerability in Industrial Edge",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-272816.html",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: An affected JVM. Including Java runtimes bundled inside products. Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded() A JIT-compiled decoder Siemens is preparing fixes and recommends specific mitigations for…",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 20,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "f0650c590f198318",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-935812 V1.0: NGINX2Root Vulnerability in Industrial Edge",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-935812.html",
+  "date_publication": "2026-11-20T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [
+   "CVE-2026-113425",
+   "CVE-2026-121810",
+   "CVE-2026-123007",
+   "CVE-2026-123633",
+   "CVE-2026-123634"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.54 (9 j)"
+  ]
+ },
+ {
+  "id": "ae1b95b6a47042cc",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-566435 V1.7 (Last Update: 2026-11-20): PHP2Shell Vulnerabilities in Siemens Software Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-566435.html",
+  "date_publication": "2026-11-20T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as “php2shell” (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products.",
+  "cves": [
+   "CVE-2026-109618",
+   "CVE-2026-109619"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 38,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.54 (9 j)"
+  ]
+ },
+ {
+  "id": "bf2611689a6fa7cb",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "libumqtt",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+  "date_publication": "2026-11-19T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy, Information Technology, Transportation Systems, Water and Wastewater. Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure.",
+  "cves": [
+   "CVE-2026-125132"
+  ],
+  "cvss": 8.6,
+  "kev": false,
+  "score": 33,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "CVSS 8.6 ≥ 7.0 (+10)",
+   "fraîcheur ×0.52 (9 j)"
+  ]
+ },
+ {
+  "id": "31c4bb63cffd59f4",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Elecbrakes EB2, VM1, ELBC2000",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+  "date_publication": "2026-11-19T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Transportation Systems. Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features.",
+  "cves": [
+   "CVE-2026-124281",
+   "CVE-2026-125273",
+   "CVE-2026-96805"
+  ],
+  "cvss": 9.6,
+  "kev": false,
+  "score": 23,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "CVSS 9.6 ≥ 9.0 (+25)",
+   "fraîcheur ×0.52 (9 j)"
+  ]
+ },
+ {
+  "id": "ad267eaa2b115482",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Autonomy Logic OpenPLC Runtime",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+  "date_publication": "2026-11-19T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems. Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created.",
+  "cves": [
+   "CVE-2026-126088"
+  ],
+  "cvss": 8.1,
+  "kev": false,
+  "score": 33,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "CVSS 8.1 ≥ 7.0 (+10)",
+   "fraîcheur ×0.52 (9 j)"
+  ]
+ },
+ {
   "id": "4934246b899a7743",
   "source": "certfr-alertes",
   "fournisseur": null,
@@ -810,6 +1479,341 @@
   ]
  },
  {
+  "id": "90593a381e903e9d",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-566512 V1.3 (Last Update: 2026-11-18): PHP2Shell Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-566512.html",
+  "date_publication": "2026-11-18T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-109618",
+  "cves": [
+   "CVE-2026-109618"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 33,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.47 (11 j)"
+  ]
+ },
+ {
+  "id": "646f7babf5e06cdf",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-166980 V1.5 (Last Update: 2026-11-18): PHP2Shell Vulnerabilities in Siemens Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+  "date_publication": "2026-11-18T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as “php2shell” (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products. As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens’ operational…",
+  "cves": [
+   "CVE-2026-109618",
+   "CVE-2026-109619"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 33,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.47 (11 j)"
+  ]
+ },
+ {
+  "id": "18bbfc9a2e8e4b5b",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-045512 V1.3 (Last Update: 2026-11-18): Node2Shell Vulnerability in Siemens Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-045512.html",
+  "date_publication": "2026-11-18T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as “Node2Shell” (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Siemens has released new versions for some of the affected products and recommends to update to the latest versions.",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 33,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.47 (11 j)"
+  ]
+ },
+ {
+  "id": "3989b95c68b62c6d",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Simcenter Femap",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version.",
+  "cves": [
+   "CVE-2026-64629"
+  ],
+  "cvss": 7.8,
+  "kev": false,
+  "score": 20,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 7.8 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "b408794a3196e1df",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens RUGGEDCOM APE1808",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information",
+  "cves": [
+   "CVE-2026-106175"
+  ],
+  "cvss": 2.3,
+  "kev": false,
+  "score": 16,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "fae4ec42780a6b53",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens meta-iot2050",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy, Information Technology. meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.",
+  "cves": [
+   "CVE-2026-109830"
+  ],
+  "cvss": 7.3,
+  "kev": false,
+  "score": 20,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 7.3 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "f61efca8f592b87c",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Mendix Studio Pro",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy. Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [
+   "CVE-2026-112136",
+   "CVE-2026-112137"
+  ],
+  "cvss": 8.8,
+  "kev": false,
+  "score": 20,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 8.8 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "91475641f52fb30d",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Industrial Software Products",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter:…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 45,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "3b573666de1648f8",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Industrial Automation Software Products",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Food and Agriculture, Energy. On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 45,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "4a756643b0596f8c",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens ROS#",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to update to the latest version.",
+  "cves": [
+   "CVE-2026-109097"
+  ],
+  "cvss": 8.2,
+  "kev": false,
+  "score": 20,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 8.2 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "639fac0f8727e01a",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version.",
+  "cves": [
+   "CVE-2026-85114",
+   "CVE-2026-85115"
+  ],
+  "cvss": 7.5,
+  "kev": false,
+  "score": 27,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 7.5 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "5b5cf4f017dbab0e",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens SIMATIC",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [
+   "CVE-2026-58114"
+  ],
+  "cvss": 7.5,
+  "kev": false,
+  "score": 27,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 7.5 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "1e3a8a0a7e3cd062",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens SIMATIC WinCC",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [
+   "CVE-2026-59082"
+  ],
+  "cvss": 7.8,
+  "kev": false,
+  "score": 27,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 7.8 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
+  "id": "986d782997068f3c",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Dorsett Controls InfoScan",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+  "date_publication": "2026-11-17T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Water and Wastewater Systems. Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications.",
+  "cves": [
+   "CVE-2026-117659",
+   "CVE-2026-120157",
+   "CVE-2026-120255",
+   "CVE-2026-120260",
+   "CVE-2026-120271",
+   "CVE-2026-120298"
+  ],
+  "cvss": 8.1,
+  "kev": false,
+  "score": 29,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "CVSS 8.1 ≥ 7.0 (+10)",
+   "fraîcheur ×0.45 (11 j)"
+  ]
+ },
+ {
   "id": "497cebd24bff9f02",
   "source": "certfr-avis",
   "fournisseur": null,
@@ -829,6 +1833,26 @@
   ]
  },
  {
+  "id": "4ef9d7dbfd842cb7",
+  "source": "dragos",
+  "fournisseur": null,
+  "titre": "Industrial Ransomware Analysis for Q3 2026",
+  "url": "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+  "date_publication": "2026-11-16T14:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Industrial ransomware rose 11% in Q3 2026. Dragos breaks down the most active groups, top-targeted sectors, and the edge-device flaws behind them.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source Dragos — Blog (+10)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.43 (12 j)"
+  ]
+ },
+ {
   "id": "98f348c9f4aa33e7",
   "source": "certfr-actualites",
   "fournisseur": null,
@@ -845,6 +1869,562 @@
   "regles": [
    "source CERT-FR — Actualités (+20)",
    "fraîcheur ×0.41 (13 j)"
+  ]
+ },
+ {
+  "id": "bcd11da0da022430",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-710379 V1.1 (Last Update: 2026-11-16): Multiple Vulnerabilities in Mendix Studio Pro's MCP Server",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-710379.html",
+  "date_publication": "2026-11-16T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user’s browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.41 (13 j)"
+  ]
+ },
+ {
+  "id": "f45d3069b40c902e",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Desigo, Gridscale",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
+  "date_publication": "2026-11-12T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy, Information Technology. On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Siemens has released new versions for the affected products and recommends to update to the…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 32,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.32 (16 j)"
+  ]
+ },
+ {
+  "id": "057c02b04cc39ce1",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens RUGGEDCOM APE1808",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
+  "date_publication": "2026-11-12T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Palo Alto Networks has published information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications.",
+  "cves": [
+   "CVE-2026-109618",
+   "CVE-2026-109619"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 32,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.32 (16 j)"
+  ]
+ },
+ {
+  "id": "ff020ded0d332431",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Industrial Edge Management",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
+  "date_publication": "2026-11-12T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: - No Management Applications installed: No action is required. Although the affected Brotli library is included in the IEM software stack, the affected functionality is not used or exposed. The same applies to IEDK. - Management Applications installed: Follow the specific mitigations until a fix is available. - Device Applications installed: Follow the specific mitigations until a fix is available. For…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 32,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.32 (16 j)"
+  ]
+ },
+ {
+  "id": "652c8f30b0994d6c",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens RUGGEDCOM APE1808",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
+  "date_publication": "2026-11-12T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Palo Alto Networks has published information on a vulnerability in PAN-OS related to the Node2Shell vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications.",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 32,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.32 (16 j)"
+  ]
+ },
+ {
+  "id": "89146ff5418730c2",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Building Automation and Energy Products",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
+  "date_publication": "2026-11-12T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Energy. On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as \"php2shell\" (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products. As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to…",
+  "cves": [
+   "CVE-2026-109618",
+   "CVE-2026-109619"
+  ],
+  "cvss": 9.8,
+  "kev": true,
+  "score": 32,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.32 (16 j)"
+  ]
+ },
+ {
+  "id": "17ccc05f4dda9401",
+  "source": "schneider",
+  "fournisseur": "Schneider Electric",
+  "titre": "Use After Free vulnerability on EcoStruxure™ Power Build Rapsody",
+  "url": "https://download.schneider-electric.com/files?p_Doc_Ref=SEVD-2026-314-01&p_enDocType=Security+and+Safety+Notice&p_File_Name=SEVD-2026-314-01.pdf",
+  "date_publication": "2026-11-10T08:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devices, connection items, and mounting components Failure to apply the remediations provided below may risk memory corruption, heap-based buffer overflow, and/or stack-based buffer overflow, which could result in local attackers being able to exploit these issues to potentially execute arbitrary code. A CWE- 416: Use After Free…",
+  "cves": [
+   "CVE-2026-119055"
+  ],
+  "cvss": 5.3,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source Schneider Electric CPCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Schneider Electric (+15)",
+   "fraîcheur ×0.28 (19 j)"
+  ]
+ },
+ {
+  "id": "cf835d8cf7f2b61e",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-979641 V1.0: Implicit Execution of Active Content when Opening Files Vulnerability in SIMATIC WinCC Graphics Designer",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-979641.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "8c22f4b4f757091a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-970803 V1.0: Insecure User Authentication in SIMATIC SCADA and PCS 7 systems",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-970803.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 18,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé SCADA (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "da3b51f3600809a8",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-904646 V1.2 (Last Update: 2026-11-10): Sensitive Data Exposure Vulnerability in SIPROTEC 5 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-904646.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "A sensitive data exposure vulnerability in SIPROTEC 5 can allow an attacker to retrieve sensitive session data from browser history, logs, or other storage mechanisms, potentially leading to unauthorized access. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "2924965c2b5f5383",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-834709 V1.2 (Last Update: 2026-11-10): Missing Authentication Vulnerability in Node-RED on SIMATIC IoT2050 with Industrial OS",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-834709.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIMATIC IoT2050 devices running Industrial OS with Node-RED installed contain a missing authentication vulnerability in the Node-RED HTTP interface that could allow an unauthenticated remote attacker to create malicious flows and execute arbitrary code on the underlying server with maximum privileges. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "2d2c80ec84d28229",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-800126 V1.4 (Last Update: 2026-11-10): Deserialization Vulnerability in Siemens Engineering Platforms before V20",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-800126.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Affected products do not properly sanitize user-controllable input when parsing files. This could allow an attacker to cause a type confusion and execute arbitrary code within the affected application. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available. Siemens has released products based on the Totally Integrated Automation Portal (TIA Portal) V20 which are not affected by CVE-2024-49849. See…",
+  "cves": [
+   "CVE-2024-49849"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "53039ab8367dcbc1",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-724261 V1.0: Command Injection Vulnerability in meta-iot2050",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-724261.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "meta-iot2050 ( https://github.com/siemens/meta-iot2050 ) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "dd5ccb8c11c75ae7",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-693808 V1.5 (Last Update: 2026-11-10): Deserialization Vulnerability in Siemens Engineering Platforms",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-693808.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Affected products do not properly restrict access permissions to a local Windows Named Pipe and do not properly sanitize user-controllable input sent to that Named Pipe. This could allow a local authenticated attacker to cause a type confusion and execute arbitrary code within the affected application and its privileges. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "7915bcf1bb59b05a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-678870 V1.0: Node2Shell/Broccoli2Shell Vulnerabilities in Siemens Software Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-678870.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as “Node2Shell” (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polarion:…",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "cvss": null,
+  "kev": true,
+  "score": 19,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "a2eb82724400c41a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-651988 V1.0: Double Free vulnerability in Fortigate NGFW before V7.6.9 on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-651988.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "376d6c6ae14fb997",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-493396 V1.4 (Last Update: 2026-11-10): Deserialization Vulnerability in Siemens Engineering Platforms",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-493396.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Affected products do not properly sanitize user-controllable input when parsing project files. This could allow an attacker to cause a type confusion and execute arbitrary code within the affected application. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "729d80ba4ec2fd94",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-457936 V1.1 (Last Update: 2026-11-10): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.7",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "9808bd16f470640e",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-435267 V1.0: Code Injection Vulnerability in ROS# Before 2.3.1",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-435267.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "16f02966d7bdc564",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-434797 V1.5 (Last Update: 2026-11-10): Buffer Overflow Vulnerability in OpenSSL affecting Siemens Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-434797.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "OpenSSL has published a stack based buffer overflow vulnerability that allows a remote attacker to cause a denial of service (DoS) or potentially allow for remote code execution. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "555647cd7aed05aa",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-392349 V1.3 (Last Update: 2026-11-10): Denial of Service Vulnerability in Industrial Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-392349.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple industrial devices contain a vulnerability that could allow an attacker to cause a denial of service condition. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "442f64ee9c8a0056",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-390352 V1.1 (Last Update: 2026-11-10): Multiple Vulnerabilities in .NET Client Library for SIMATIC S7 Webserver API",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-390352.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": ".NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "5bcb0bd5e3a7edc1",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-282044 V2.1 (Last Update: 2026-11-10): DLL Hijacking Vulnerability in Siemens Web Installer used by the Online Software Delivery",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-282044.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The installers used to install several Siemens products are affected by a DLL hijacking vulnerability. This could allow an attacker to execute arbitrary code when a legitimate user installs an application that uses the affected installer component. This vulnerability poses a risk only during setup and installation phase of the affected applications downloaded e.g. via OSD (Online Software Delivery). Siemens has released new versions for several affected products and recommends using the latest versions during setup and installation. Siemens is preparing further fixes and recommends specific…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "e430b741774db779",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-127084 V1.2 (Last Update: 2026-11-10): Multiple Vulnerabilities in Fortigate NGFW before V7.6.7 on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-127084.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Fortinet has published information on vulnerabilities in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to contact customer support for additional information, and follow Fortinet advisory for workarounds and mitigation measures.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "96d3d6857d50fe05",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-105852 V1.0: Out of Bounds Read Vulnerability in Simcenter Femap",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-105852.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
+  ]
+ },
+ {
+  "id": "be47c6b3c3cb26ae",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-104023 V1.3 (Last Update: 2026-11-10): Multiple Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-104023.html",
+  "date_publication": "2026-11-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.27 (19 j)"
   ]
  },
  {
@@ -880,11 +2460,34 @@
    "CVE-2026-123158"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 6,
+  "kev": true,
+  "score": 13,
   "regles": [
    "source CERT-FR — Alertes (+30)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.19 (24 j)"
+  ]
+ },
+ {
+  "id": "626b3ee2d010a08d",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Subnet Solutions PowerSYSTEM Center",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-307-01",
+  "date_publication": "2026-11-03T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Energy. Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized SQL commands and gain access to unauthorized resources.",
+  "cves": [
+   "CVE-2026-63017",
+   "CVE-2026-63774"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fraîcheur ×0.17 (25 j)"
   ]
  },
  {
@@ -903,7 +2506,126 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.16 (27 j)"
+   "fraîcheur ×0.15 (27 j)"
+  ]
+ },
+ {
+  "id": "550e95ef6ab5f80b",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Hitachi Energy TRO600 series products",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-02",
+  "date_publication": "2026-10-29T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Energy. Hitachi Energy is aware of multiple vulnerabilities that affect the TRO600 series product versions listed in this document. These vulnerabilities can be exploited for remote code execution (RCE) to carry out further attacks and disclosure of sensitive information. Please refer to the Recommended Immediate Actions section for information about the mitigation/remediation.",
+  "cves": [
+   "CVE-2026-106087",
+   "CVE-2026-10756"
+  ],
+  "cvss": 7.5,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "CVSS 7.5 ≥ 7.0 (+10)",
+   "fraîcheur ×0.12 (30 j)"
+  ]
+ },
+ {
+  "id": "d3ed0a84a8f24477",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Hitachi Energy CoreTec Product",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-03",
+  "date_publication": "2026-10-29T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Energy. Hitachi Energy is aware of OS command injection and Dirty Frag vulnerabilities that affect CoreTec product versions listed in this document. Successful exploitation of these vulnerabilities could result in impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation.",
+  "cves": [
+   "CVE-2026-13162",
+   "CVE-2026-43284"
+  ],
+  "cvss": 8.8,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "CVSS 8.8 ≥ 7.0 (+10)",
+   "fraîcheur ×0.12 (30 j)"
+  ]
+ },
+ {
+  "id": "c0138fec61383be4",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens Mendix SAML Module",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-01",
+  "date_publication": "2026-10-29T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Information Technology. Mendix SAML module contains an authentication bypass vulnerability that could allow an unauthenticated remote attacker to gain unauthorized access by replaying a valid SAML assertion in IdP-initiated authentication flows. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [
+   "CVE-2026-89209"
+  ],
+  "cvss": 6.8,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.12 (30 j)"
+  ]
+ },
+ {
+  "id": "c67cf62fcc6ed47b",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "Mitsubishi Electric and Mitsubishi Electric Iconics Digital Solutions GENESIS, GENESIS64, ICONICS Suite, Hyper Historian, AnalytiX, MobileHMI, IoTWorX, MC Works64, GENESIS32 and BizViz",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-300-02",
+  "date_publication": "2026-10-27T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code (CVE-2023-4863), bypass authentication (CVE-2026-16436 and CVE-2026-16437), or perform arbitrary operations (CVE-2026-16438), resulting in information disclosure, tampering with, destruction, or deletion of information, and a denial-of-service (DoS) condition of the system.",
+  "cves": [
+   "CVE-2023-4863",
+   "CVE-2026-16436",
+   "CVE-2026-16437",
+   "CVE-2026-16438"
+  ],
+  "cvss": 9.1,
+  "kev": true,
+  "score": 9,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "catalogue KEV (+40)",
+   "CVSS 9.1 ≥ 9.0 (+25)",
+   "fraîcheur ×0.11 (32 j)"
+  ]
+ },
+ {
+  "id": "b933b8867a0cffd5",
+  "source": "cisa-ics",
+  "fournisseur": null,
+  "titre": "EPICS Base",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-300-01",
+  "date_publication": "2026-10-27T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing. Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition, corrupt memory, disclose sensitive information, or potentially execute arbitrary code.",
+  "cves": [
+   "CVE-2026-114595",
+   "CVE-2026-114596",
+   "CVE-2026-114597",
+   "CVE-2026-114598"
+  ],
+  "cvss": 9.8,
+  "kev": false,
+  "score": 5,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "CVSS 9.8 ≥ 9.0 (+25)",
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -923,6 +2645,106 @@
   "regles": [
    "source CERT-FR — Actualités (+20)",
    "fraîcheur ×0.10 (34 j)"
+  ]
+ },
+ {
+  "id": "be98cb21a2a48d78",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-887643 V1.1 (Last Update: 2026-10-26): Account Hijacking Vulnerability in Mendix SAML module",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-887643.html",
+  "date_publication": "2026-10-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Mendix SAML module contains a vulnerability that could allow unauthenticated remote attackers to hijack an account in specific SSO configurations. Mendix has provided fix releases for the Mendix SAML module and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (34 j)"
+  ]
+ },
+ {
+  "id": "cd569c486d4ceb46",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-137528 V1.0: Authentication Bypass Vulnerability in Mendix SAML module",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-137528.html",
+  "date_publication": "2026-10-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Mendix SAML module contains an authentication bypass vulnerability that could allow an unauthenticated remote attacker to gain unauthorized access by replaying a valid SAML assertion in IdP-initiated authentication flows. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (34 j)"
+  ]
+ },
+ {
+  "id": "284eb83ac7e25543",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens RUGGEDCOM APE1808 Devices",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-18",
+  "date_publication": "2026-10-22T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities. Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens recommends to contact customer support to receive patch and update information.",
+  "cves": [
+   "CVE-2026-33387",
+   "CVE-2026-33388",
+   "CVE-2026-33389",
+   "CVE-2026-33391",
+   "CVE-2026-33920"
+  ],
+  "cvss": 7.5,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 7.5 ≥ 7.0 (+10)",
+   "fraîcheur ×0.10 (37 j)"
+  ]
+ },
+ {
+  "id": "c93040c85b3a8065",
+  "source": "cisa-ics",
+  "fournisseur": "Siemens",
+  "titre": "Siemens RUGGEDCOM CROSSBOW",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12",
+  "date_publication": "2026-10-22T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Secteurs : Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities. RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modifying system configurations or causing a denial of service. Siemens has released a new version for RUGGEDCOM CROSSBOW and recommends to update to the latest version.",
+  "cves": [
+   "CVE-2026-89196",
+   "CVE-2026-89197",
+   "CVE-2026-89198",
+   "CVE-2026-89199",
+   "CVE-2026-89200",
+   "CVE-2026-89201",
+   "CVE-2026-89202",
+   "CVE-2026-89203",
+   "CVE-2026-89204",
+   "CVE-2026-89205",
+   "CVE-2026-89206"
+  ],
+  "cvss": 8.8,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CISA ICS Advisories (+20)",
+   "fournisseur suivi Siemens (+15)",
+   "CVSS 8.8 ≥ 7.0 (+10)",
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -966,6 +2788,26 @@
   ]
  },
  {
+  "id": "73b02a22b3298608",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-580366 V1.2 (Last Update: 2026-10-19): DLL Sideloading Vulnerability in Siemens Software Center",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-580366.html",
+  "date_publication": "2026-10-19T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The affected application loads dynamic-link libraries (DLLs) from an uncontrolled search path. This could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application. Siemens has released a new version for Siemens Software Center and recommends to update to the latest version. Please refer to our blog post for additional information about current known active exploitation and how to detect it.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (41 j)"
+  ]
+ },
+ {
   "id": "6e8cc6d1c66a9849",
   "source": "astee",
   "fournisseur": null,
@@ -1000,12 +2842,613 @@
    "CVE-2026-118527"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 4,
+  "kev": true,
+  "score": 8,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "mot-clé OT / ICS (+15)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.10 (46 j)"
+  ]
+ },
+ {
+  "id": "77d52086d9f4fcba",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-968435 V1.0: Multiple Vulnerabilities in Industrial Edge App Publisher",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-968435.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The Industrial Edge App Publisher contains a vulnerability chain involving improper certificate validation and the rendering of unescaped data from backend responses. These issues can be combined to allow an attacker on the network to impersonate the management server and execute arbitrary code (RCE) on the local machine through Node.js integration. Siemens has released an update for the Industrial Edge App Publisher and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "40b2e22880a664c4",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-967325 V1.3 (Last Update: 2026-10-13): Multiple Vulnerabilities in Palo Alto Networks PAN-OS before V11.2.10-h7 on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-967325.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens has released a new version for RUGGEDCOM APE1808 and recommends to update to the latest version. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "1de25337b6c6c982",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-911336 V1.0: Multiple Vulnerabilities in Nozomi Guardian/CMC on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-911336.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC . This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens recommends to contact customer support to receive patch and update information.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "3579a0821a1b987d",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-864900 V2.1 (Last Update: 2026-10-13): Multiple Vulnerabilities in Fortigate NGFW before V7.6.6 on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-864900.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Fortinet has published information on vulnerabilities in FortiOS. This advisory lists the related Siemens Industrial products. Siemens has released a new version for RUGGEDCOM APE1808 and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "02513a052d87f549",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-858251 V1.2 (Last Update: 2026-10-13): Authentication Bypass Vulnerabilities in OPC UA",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-858251.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain two authentication bypass vulnerabilities that could allow an attacker to gain access to the data managed by the server. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé protocoles industriels (+12)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "9a1788fa4b73cbe1",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-832641 V1.0: Path Traversal Vulnerabilities in Siemens Industrial Edge Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-832641.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens Industrial Edge Devices contain multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "c768e232ec5ba323",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-794697 V1.9 (Last Update: 2026-10-13): Vulnerabilities in the Additional GNU/Linux Subsystem of the SIMATIC S7-1500 TM MFP Before V1.1",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-794697.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.0. Siemens has released a new version for SIMATIC S7-1500 TM MFP - GNU/Linux subsystem and recommends to update to the latest version. SIMATIC S7-1500 TM MFP V1.0 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. This advisory lists vulnerabilities for firmware version V1.0 only; for V1.1 refer to Siemens Security Advisory SSA-265688 ( https://cert-portal.siemens.com/productcert/html/ssa-265688.html ).",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "936dfddd59f81e2b",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-794185 V1.4 (Last Update: 2026-10-13): RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SIPROTEC, SICAM and Related Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-794185.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "This advisory documents the impact of CVE-2024-3596 (also dubbed “Blastradius”), a vulnerability in the RADIUS protocol, to SIPROTEC, SICAM and related products. The vulnerability could allow on-path attackers, located between a Network Access Server (the RADIUS client, e.g., a SICAM device) and a RADIUS server, to forge Access-Request packets in a way that enables them to modify the corresponding server response packet at will, e.g., turning an “Access-Reject” message into an “Access-Accept”. This would cause the Network Access Server to grant the attackers access to the network with the…",
+  "cves": [
+   "CVE-2024-3596"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "c2eaf11c47678011",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-784472 V1.0: Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1.1",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-784472.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1.1. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "b8c6610107f1eeb4",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-765416 V1.0: Multiple SQLite Vulnerabilities in RUGGEDCOM CROSSBOW Station Access Controller",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-765416.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "RUGGEDCOM CROSSBOW Station Access Controller (SAC) contains multiple vulnerabilities in the integrated SQLite component that could allow an attacker to execute arbitrary code, cause a denial of service, or obtain sensitive information. Siemens has released a new version for RUGGEDCOM CROSSBOW Station Access Controller (SAC) and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "26373aa442b1d356",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-628843 V1.2 (Last Update: 2026-10-13): Out of Bound Read Vulnerability in TPM 2.0",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-628843.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain a vulnerability that could allow an attacker to perform an out-of-bound read, potentially leading to information disclosure or denial of service of the TPM. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "e3b872f7ea8bb30a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-591731 V1.0: Multiple Vulnerabilities in SIMATIC S7 PLCs Web Server",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-591731.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIMATIC S7-1500 devices contain multiple vulnerabilities in the web server that could allow an attacker to execute malicious code in an authorized user’s browser session and perform PLC operations within the scope of that user’s authorization. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 6,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé automate / PLC (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "dcb806b954a99d4c",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-563922 V1.1 (Last Update: 2026-10-13): Local Privilege Escalation Vulnerability in SIMOTION Tools",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-563922.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Several tools for the SIMOTION system are affected by a local privilege escalation vulnerability. This could allow an attacker to execute arbitrary code with SYSTEM privileges when a legitimate user installs an application that uses the affected setup component. This vulnerability poses a risk only during setup and installation phase of the affected tools. Siemens has released a new version for SIMATIC Technology Package TPCamGen and recommends to update to the latest version. Siemens recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "bf5c1a16ec763911",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-550198 V1.0: Authenticated Remote Code Execution in WinCC",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-550198.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple SIMATIC WinCC versions are affected by a database privilege escalation vulnerability that could allow an authenticated user with access to the database to execute commands on the underlying host system. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "d6ed9d3ef55e6b2c",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-545643 V1.2 (Last Update: 2026-10-13): Multiple Vulnerabilities in KACO Blueplanet Inverters",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-545643.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "KACO blueplanet Inverters contain multiple vulnerabilities that could allow an attacker to derive the credentials from the devices serial number and misuse them to gain unauthorized access. KACO new energy GmbH has released new versions for several affected products and recommends to update to the latest versions. KACO new energy GmbH is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "b4ff0d8fe6596e8f",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-508506 V1.0: Multiple Vulnerabilities in RUGGEDCOM CROSSBOW",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-508506.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modifying system configurations or causing a denial of service. Siemens has released a new version for RUGGEDCOM CROSSBOW and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "44e7e7779f2c2f2a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-398330 V2.8 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP >= V3.1.0 and < V3.1.5",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-398330.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version >= V3.1.0 and < V3.1.5 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). These GNU/Linux vulnerabilities have been externally identified. Siemens has released new versions for the affected products and recommends to update to the latest versions. SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP >= V3.1.0 and < V3.1.5 are no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. Note: This SSA advises vulnerabilities…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "09bb65b1f73ed5e8",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-392859 V1.3 (Last Update: 2026-10-13): Local Arbitrary Code Execution Vulnerability in Siemens Engineering Platforms before V20",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-392859.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Affected products contain a local arbitrary code execution vulnerability that could allow an attacker to perform actions against the operation system of that environment. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available. Siemens has released products based on the Totally Integrated Automation Portal (TIA Portal) V20 which are not affected by CVE-2024-52051. See the chapter “Additional Information” below…",
+  "cves": [
+   "CVE-2024-52051"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "6ca2c156cf650e11",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-377139 V1.0: Path Traversal Vulnerabilities in Industrial Edge Device Kit",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-377139.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Users of Industrial Edge Devices are advised to consult the respective Security Advisories for their devices (for Siemens Industrial Edge devices see Additional Information). Industrial Edge Device Kit contains multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "b367481c3c0b7ae4",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-333035 V1.0: Multiple Vulnerabilities in APOGEE, TALON and Desigo PXC/PXM Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-333035.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain multiple vulnerabilities that could allow an attacker to cause a denial of service and potentially impact the availability of the affected device. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific mitigations for products where fixes are not or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "2549021a3bef8301",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-267056 V1.1 (Last Update: 2026-10-13): Multiple Vulnerabilities in LOGO! 8 BM Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-267056.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "LOGO! 8 BM (incl. SIPLUS variants) contains multiple vulnerabilities. These could allow an attacker to execute code remotely, put the device into a denial of service state, or change the behavior of the device. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "eea556cdf2d305c5",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-265688 V2.3 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-265688.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1. Siemens has released a new version for SIMATIC S7-1500 TM MFP - GNU/Linux subsystem and recommends to update to the latest version. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. SIMATIC S7-1500 TM MFP V1.1 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. Note: This SSA advises vulnerabilities for firmware version V1.1 only; for…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "403efd602d54ab61",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-159454 V1.0: Hard-coded Key Vulnerability in SIMATIC IPCs",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-159454.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain a vulnerability that could allow an attacker to boot an operating system or UEFI application signed with that test key, bypassing UEFI Secure Boot protections even when Secure Boot is enabled. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "a64427305d087039",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-148322 V1.0: WibuKey Denial of Service Vulnerability in PSS(R)SINCAL",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-148322.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "PSS(R)SINCAL uses WibuKey third-party product that contains an out-of-bounds write vulnerability. An attacker could exploit this vulnerability to cause a system crash, resulting in a denial-of-service condition. This affects PSS SINCAL only when configured to use the legacy WibuKey dongle license type. Siemens is actively preparing updates and recommends applicable mitigations for products where patches are currently unavailable.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "2a96f38f819027c4",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-099819 V1.0: Denial of Service Vulnerability in SENTRON 3NA COM Fuse",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-099819.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SENTRON 3NA COM Fuse contains a Denial-of-Service vulnerability. Improper handling of a network management message could allow an attacker to trigger a denial-of-service (DoS) condition. Successful exploitation may require the affected network to be re-established to restore normal operation.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "9573cb242cd47b6d",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSB-091449 V1.0: SIMATIC S7 PLCs and Related Products: Per-Variable HMI/OPC UA/Web API Access Attributes Not Enforced on PG/HMI Communication",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssb-091449.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 9,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé automate / PLC (+20)",
+   "mot-clé IHM / DCS (+12)",
+   "mot-clé protocoles industriels (+12)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "50167a85a14b8e62",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-082556 V1.7 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.5",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-082556.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.5 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.5 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. Note:…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "e73ee6764cc15c7d",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-055299 V1.0: Out-of-bounds Read Vulnerability in Capital Embedded AR Classic",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-055299.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain an out-of-bounds read vulnerability that could allow an attacker to cause abnormal product behavior, instability, or denial of service. Siemens has released a new version for Capital Embedded AR Classic R20-11 and recommends updating to the latest version. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
+  ]
+ },
+ {
+  "id": "9995abcee6336496",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-019113 V1.2 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.6",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
+  "date_publication": "2026-10-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.6 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available. SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.6 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (47 j)"
   ]
  },
  {
@@ -1079,11 +3522,12 @@
    "CVE-2026-88779"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 4,
+  "kev": true,
+  "score": 8,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "mot-clé exploitation active (+15)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.10 (62 j)"
   ]
  },
@@ -1104,6 +3548,46 @@
   "regles": [
    "source CERT-FR — Actualités (+20)",
    "fraîcheur ×0.10 (62 j)"
+  ]
+ },
+ {
+  "id": "e80a499bb70e5816",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-627195 V1.2 (Last Update: 2026-09-28): Zip Path Traversal Vulnerability in Mendix Studio Pro's Module Installation Process",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-627195.html",
+  "date_publication": "2026-09-28T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Mendix Studio Pro contains a vulnerability in the module installation process, that could allow an attacker to write or modify arbitrary files in directories outside a developer’s project directory. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (62 j)"
+  ]
+ },
+ {
+  "id": "ce56047b3cf9b638",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-814963 V1.1 (Last Update: 2026-09-22): Insecure Inherited Permission in Mendix (Revoked)",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-814963.html",
+  "date_publication": "2026-09-22T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "This advisory is revoked. Re-investigation confirmed the reported behavior is expected platform configuration and does not expose the protected attribute.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (68 j)"
   ]
  },
  {
@@ -1142,6 +3626,26 @@
   "regles": [
    "source ASTEE — Actualités (+25)",
    "fraîcheur ×0.10 (71 j)"
+  ]
+ },
+ {
+  "id": "5ceb07812e01368f",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-823812 V1.0: Denial of Service Vulnerability in WTV676 and WTV776 devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-823812.html",
+  "date_publication": "2026-09-16T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The products listed below contain a denial of service vulnerability that could allow an attacker to force the devices into protection mode under certain conditions. This disables remote connectivity functions (Web Access) to the devices. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (74 j)"
   ]
  },
  {
@@ -1207,6 +3711,228 @@
   ]
  },
  {
+  "id": "40ae0df73c34ace8",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-517424 V1.0: Path Traversal Vulnerability in SIMOVE Fleetmanager and SIPLANT",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-517424.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIMOVE Fleetmanager and SIPLANT contain a path traversal vulnerability that could allow an attacker to access files outside of intended scope. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "3d3c65bf0d0c2526",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-503852 V1.0: Authentication Bypass Vulnerability in Industrial Edge Management",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-503852.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Industrial Edge Management contains an authentication bypass vulnerability that could allow an unauthenticated remote attacker to perform full account takeover by resetting user credentials without completing email verification. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "b33f8d7ff9bcc43c",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-331739 V1.2 (Last Update: 2026-09-08): Privilege Escalation Vulnerability in WIBU CodeMeter Runtime Affecting Siemens Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-331739.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "WIBU Systems published information about a privilege escalation vulnerability under a certain circumstances and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "1114dfe7a5b64ac6",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-330084 V1.0: Client Code Execution Vulnerability in Desigo CC Product Family",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-330084.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "A Client Code Execution (CCE) vulnerability has been identified in Desigo CC, potentially allowing malicious actors to execute arbitrary code on client devices through specially crafted graphics documents. This vulnerability leverages user-defined graphics containing embedded scripts that are executed on client application instances. Successful exploitation could lead to compromise of the client operating system and potential lateral movement within the organization.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "78944afa4500e940",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-328642 V1.0: \"Copy Fail\" Vulnerability in Multiple Industrial Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-328642.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple Siemens products are vulnerable to the “Copy Fail” vulnerability. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "e7d3d4e48d08b2da",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-327438 V1.2 (Last Update: 2026-09-08): Multiple Vulnerabilities in SCALANCE LPE9403",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-327438.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SCALANCE LPE9403 is affected by multiple vulnerabilities which lead to a compromise in availability, integrity and confidentiality. Siemens has released a new version for SCALANCE LPE9403 and recommends to update to the latest version. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "565fd9f8d255e05a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-254516 V1.0: Arbitrary File Upload in OIS Web Module",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-254516.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "A vulnerability has been identified in the Open Interface Services (OIS) web module affecting Siveillance Control and Siveillance Control Pro (versions OIS 3.x.y and OIS 4.x.y) . This vulnerability allows an attacker to upload arbitrary files, which can lead to unauthorized root-level access on the OIS server. Siemens has released patches and updates for Siveillance OIS to apply to the products that incorporate the OIS service, and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "9ae89d8169c592ae",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-229470 V1.1 (Last Update: 2026-09-08): Multiple Vulnerabilities in SICAM 8 Products Before V26.20",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-229470.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple SICAM 8 products are affected by multiple vulnerabilities that could lead to denial of service, namely: SICAM A8000 Device firmware CPCI85 for CP-8031/CP-8050 SICORE for CP-8010/CP-8012 SICAM EGS Device firmware CPCI85 SICAM S8000 SICORE Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "703d1cceb19591ac",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-216014 V1.6 (Last Update: 2026-09-08): Vulnerabilities in EFI variable of SIMATIC IPCs, SIMATIC Tablet PCs, and SIMATIC Field PGs",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-216014.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple vulnerabilities has been identified in Siemens SIMATIC IPCs, SIMATIC Tablet PCs, and SIMATIC Field PGs that can allow an authenticated attacker to alter the secure boot and password configurations. Siemens has released new versions of BIOS for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "f404955b3179d2f8",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-157465 V1.0: Reflected Cross-site scripting Vulnerability in Teamcenter",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-157465.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "A reflected cross site scripting vulnerability in the authentication redirect flow (/auth/) of Teamcenter allows an unauthenticated remote attacker to inject JavaScript into an authenticated user’s session by crafting a malicious URL. Successful exploitation may enable the attacker to read data or perform actions within the victim’s Teamcenter session. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "34463291fd6a82b1",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-142885 V1.0: Multiple Vulnerabilities in Reyrolle 7SR5 Before V2.70",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-142885.html",
+  "date_publication": "2026-09-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens Reyrolle 7SR5 Before V2.70 is affected by multiple vulnerabilities. Siemens has released a new version for Reyrolle 7SR5 and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
   "id": "70466b905fcfde09",
   "source": "certfr-actualites",
   "fournisseur": null,
@@ -1239,10 +3965,11 @@
    "CVE-2026-83548"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 3,
+  "kev": true,
+  "score": 7,
   "regles": [
    "source CERT-FR — Alertes (+30)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.10 (88 j)"
   ]
  },
@@ -1266,6 +3993,26 @@
   ]
  },
  {
+  "id": "2722dc17cb6d1b36",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-682041 V1.0: Cross Site Scripting Vulnerability in Element Maps",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-682041.html",
+  "date_publication": "2026-08-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "The si-map component does not properly neutralize user-controllable input of the points property that is used to render the tooltip label of map pins. This could allow an attacker to craft a malicious URL that, when loaded by a victim and the map pin is hovered over, executes arbitrary script code within the victim’s browser session. This vulnerability affects only the @siemens/maps-ng package. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (94 j)"
+  ]
+ },
+ {
   "id": "ab5aeff87bbe4a93",
   "source": "certfr-actualites",
   "fournisseur": null,
@@ -1285,6 +4032,28 @@
   ]
  },
  {
+  "id": "98618080710dd3ea",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSB-104599 V1.3 (Last Update: 2026-08-21): Increasing Cyber Threats to Industrial Control Systems",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssb-104599.html",
+  "date_publication": "2026-08-21T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 5,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé OT / ICS (+15)",
+   "mot-clé cybersécurité (+5)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (100 j)"
+  ]
+ },
+ {
   "id": "b1ff00918cc242db",
   "source": "certfr-actualites",
   "fournisseur": null,
@@ -1301,6 +4070,248 @@
   "regles": [
    "source CERT-FR — Actualités (+20)",
    "fraîcheur ×0.10 (104 j)"
+  ]
+ },
+ {
+  "id": "fe637b7f9a883933",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-069220 V1.1 (Last Update: 2026-08-13): Stack Overflow Vulnerability in Simcenter Nastran Before V2606",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-069220.html",
+  "date_publication": "2026-08-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Simcenter Nastran is affected by a stack overflow vulnerability that could be triggered when an application binary reads arbitrary string as a file argument. If a user is tricked to run one of the impacted application binary with a malicious string, an attacker could leverage the vulnerability to perform remote code execution in the context of the current process. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (108 j)"
+  ]
+ },
+ {
+  "id": "3af83aa768a33dea",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-827968 V1.4 (Last Update: 2026-08-11): Vulnerability in Nozomi Guardian/CMC Before V26.2.0 on RUGGEDCOM APE1808 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-827968.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC . This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens has released a new version for RUGGEDCOM APE1808 and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "2a004aa9fb2b4721",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-825228 V1.0: Potential Remote Code Execution in Siveillance Video Management Servers",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-825228.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siveillance Video Management Servers contains a vulnerability that could allow a Remote Code Execution attack. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "fbc2c3ebad91af40",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-781903 V1.0: Denial of Service Vulnerability in Desigo DXR and PXC Controllers",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-781903.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "A vulnerability in Desigo DXR and PXC controllers has been identified that could allow an attacker to cause denial of service conditions by sending malformed BACnet packets. Recovery requires a device reset or reboot to restore normal functionality. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé protocoles industriels (+12)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "3f153af5ac2e79e1",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-751328 V1.0: Recoverable Hardcoded AES Master Key in Siemens LOGO! Soft Comfort",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-751328.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens LOGO! Soft Comfort contains multiple vulnerabilities in its project-file encryption and password handling mechanisms. A local attacker could exploit these vulnerabilities to extract the master key, allowing them to decrypt project data or remove project passwords. The lack of password salting enables offline dictionary or brute-force attacks against the password hashes. Successful exploitation could result in unauthorized access to, or modification of, sensitive project logic and configurations. Siemens has released a new version for LOGO! Soft Comfort and recommends to update to the…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "789739a085233d14",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-686975 V1.7 (Last Update: 2026-08-11): IPU 2022.3 Vulnerabilities in Siemens Industrial Products using Intel CPUs",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-686975.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Intel has published information on vulnerabilities in Intel products in November 2022. This advisory lists the related Siemens Industrial products affected by these vulnerabilities that can be patched by applying the corresponding BIOS update (“2022.3 IPU – BIOS Advisory” Intel-SA-00688 ). Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "6681a17e20712d19",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-621657 V1.0: File Parsing Vulnerabilities in Solid Edge Before Version SE2026 Update 7",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-621657.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Solid Edge is affected by multiple file parsing vulnerabilities that could be triggered when the application reads specially crafted files in PAR, PSM or DFT format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "a17ee255486a4715",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-584312 V1.0: File Parsing Vulnerabilities in Simcenter Femap Before V2606 MP1",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-584312.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Simcenter Femap contains two file parsing vulnerabilities that could be triggered when the application reads files in BMP file format. If a user is tricked to open a malicious file with the affected application, this could lead the application to crash or potentially lead to arbitrary code execution. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "4d05a715e49f80b4",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-306654 V2.0 (Last Update: 2026-08-11): Insyde BIOS Vulnerabilities in Siemens Industrial Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-306654.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Insyde has published information on vulnerabilities in Insyde BIOS in February 2022 . This advisory lists the Siemens Industrial products affected by these vulnerabilities. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "3c76c19f9955e779",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-138516 V1.0: Out of Bounds Read Vulnerability in Parasolid X_T File Parsing",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-138516.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Parasolid is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "37bade1505c44e6b",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-077553 V1.0: Multiple Vulnerabilities in Siemens License Server (SLS)",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-077553.html",
+  "date_publication": "2026-08-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens License Server is affected by multiple vulnerabilities which could allow an attacker to elevate its privileges and read arbitrary files on the system. Siemens has released a new version for Siemens License Server (SLS) and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (110 j)"
+  ]
+ },
+ {
+  "id": "bcbb493a264efff5",
+  "source": "dragos",
+  "fournisseur": null,
+  "titre": "Industrial Ransomware Analysis for Q2 2026",
+  "url": "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+  "date_publication": "2026-08-10T12:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "menace",
+  "resume_source": "Read Dragos analysis of industrial ransomware in Q2 2026: active groups, most-targeted sectors and regions, and practical defenses for OT operators.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Dragos — Blog (+10)",
+   "mot-clé OT / ICS (+15)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.10 (110 j)"
   ]
  },
  {
@@ -1394,10 +4405,11 @@
    "CVE-2026-58644"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 3,
+  "kev": true,
+  "score": 7,
   "regles": [
    "source CERT-FR — Alertes (+30)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.10 (130 j)"
   ]
  },
@@ -1416,10 +4428,11 @@
    "CVE-2026-63030"
   ],
   "cvss": null,
-  "kev": false,
-  "score": 3,
+  "kev": true,
+  "score": 7,
   "regles": [
    "source CERT-FR — Alertes (+30)",
+   "catalogue KEV (+40)",
    "fraîcheur ×0.10 (132 j)"
   ]
  },
@@ -1456,11 +4469,175 @@
    "CVE-2026-15409"
   ],
   "cvss": null,
+  "kev": true,
+  "score": 7,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "catalogue KEV (+40)",
+   "fraîcheur ×0.10 (137 j)"
+  ]
+ },
+ {
+  "id": "555e8f880a8e592b",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-828211 V1.0: Denial of Service Vulnerability in SIMATIC S7-PLCSIM Advanced",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-828211.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIMATIC S7-PLCSIM Advanced contains a vulnerability that could allow an attacker to cause a denial of service condition. Siemens is preparing fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "81ced5f627d23eaf",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-734552 V1.0: Buffer Overflow Vulnerability in OpenSSL Affecting Desigo CC",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-734552.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "OpenSSL has published a stack based buffer overflow vulnerability that allows a remote attacker to cause a denial of service (DoS) or potentially allow for remote code execution. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
   "kev": false,
   "score": 3,
   "regles": [
-   "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.10 (137 j)"
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "18c8641a1440d12f",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-688146 V1.1 (Last Update: 2026-07-14): Multiple Cross-Site Scripting Vulnerabilities in SIMATIC S7 PLCs Web Server",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-688146.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIMATIC S7 PLCs contain multiple vulnerabilities in the web server that could allow an attacker to perform cross-site scripting attacks. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 6,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé automate / PLC (+20)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "3e8e8194759e6155",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-585531 V1.0: Multiple Vulnerabilities in SIDIS Secured SmartPlug before V7.26.0310",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-585531.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIDIS Secured SmartPlug before V7.26.0310 is affected by multiple vulnerabilities in the components OpenSSL, OpenSSH, and several other packages as described below. Siemens has released a new version of SIDIS Secured SmartPlug and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "f934ec9b44b8eedd",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-555707 V1.1 (Last Update: 2026-07-14): Information Disclosure Vulnerability in Simcenter STAR-CCM+",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-555707.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Simcenter STAR-CCM+ contains an information disclosure vulnerability when using the Power-on-Demand public license server. An attacker could access a system’s host, user, and display name. Siemens has updated the public Power-on-Demand public license server.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "d9ccac3fc8fd94fd",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-470355 V1.0: Zlib and Foxit Vulnerabilities in CADRA",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-470355.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "CADRA is affected by multiple zlib and Foxit vulnerabilities. Siemens has released a new version for CADRA and recommends to update to the latest version. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "9deb2cebfde3e023",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-288252 V1.0: Unquoted Search Path Vulnerability in IAM Client",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-288252.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Multiple Siemens products are affected by unquoted search path vulnerability in IAM Client. This could allow an authenticated local attacker to perform privilege escalation. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
+  ]
+ },
+ {
+  "id": "dd74726fffb9654a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-096828 V1.0: Token Invalidation Vulnerability in Opcenter X Before V2604",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-096828.html",
+  "date_publication": "2026-07-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Opcenter X before V2604 contain an authentication bypass vulnerability that could allow an attacker to gain full unauthorized access to the application. Siemens has released a new version for Opcenter X and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (138 j)"
   ]
  },
  {
@@ -1519,7 +4696,7 @@
    "source ASTEE — Actualités (+25)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
-   "fraîcheur ×0.10 (150 j)"
+   "fraîcheur ×0.10 (151 j)"
   ]
  },
  {
@@ -1541,6 +4718,26 @@
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "fraîcheur ×0.10 (151 j)"
+  ]
+ },
+ {
+  "id": "7ea4abcd4b7c1ad5",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-779310 V1.0: Arbitrary Code Execution Vulnerability in Mendix Studio Pro Before V11.12",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-779310.html",
+  "date_publication": "2026-06-30T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Mendix Studio Pro versions before V11.12 are affected by a file parsing vulnerability that could be triggered when the application reads specially crafted malicious project during the build pipeline. This could allow an attacker to execute arbitrary code in the context of that user. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (152 j)"
   ]
  },
  {
@@ -1659,6 +4856,190 @@
   ]
  },
  {
+  "id": "0e809fc4a3e1c3d9",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSB-301940 V1.0: Desigo CC patch files identified as malicious by security scanners",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssb-301940.html",
+  "date_publication": "2026-06-11T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (171 j)"
+  ]
+ },
+ {
+  "id": "ebb74ddbe80829c1",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-962515 V1.6 (Last Update: 2026-06-09): Out of Bounds Read Vulnerability in Industrial Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-962515.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Several industrial products contain an out of bounds read vulnerability that could allow an attacker to cause a Blue Screen of Death (BSOD) crash of the underlying Windows kernel, leading to denial of service condition. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "d44893a56bd38796",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-870926 V1.1 (Last Update: 2026-06-09): Datakit and Parasolid Vulnerabilities in Simcenter Femap",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-870926.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Simcenter Femap is affected by file parsing vulnerabilities in Datakit library and Parasolid Translator Component that could be triggered when the application reads files in IPT or IGS format. If a user is tricked to open a malicious file with the affected application, an attacker could leverage the vulnerability to perform remote code execution in the context of the current process. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "bf21215321604f6a",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-860189 V1.0: Multiple Vulnerabilities in SINEC INS Before V1.0 SP2 Update 6",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-860189.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SINEC INS before V1.0 SP2 Update 6 is affected by multiple vulnerabilities. Siemens has released a new version for SINEC INS and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "fed44185c07e36f9",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-723487 V2.0 (Last Update: 2026-06-09): RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SCALANCE, RUGGEDCOM and Related Products",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-723487.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "This advisory documents the impact of CVE-2024-3596 (also dubbed “Blastradius”), a vulnerability in the RADIUS protocol, to SCALANCE, RUGGEDCOM and related products. The vulnerability could allow on-path attackers, located between a Network Access Server (the RADIUS client, e.g., SCALANCE or RUGGEDCOM devices) and a RADIUS server (e.g., SINEC INS), to forge Access-Request packets in a way that enables them to modify the corresponding server response packet at will, e.g., turning an “Access-Reject” message into an “Access-Accept”. This would cause the Network Access Server to grant the…",
+  "cves": [
+   "CVE-2024-3596"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "e60dc2d40ed93dbc",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-722410 V1.2 (Last Update: 2026-06-09): Multiple Vulnerabilities in User Management Component (UMC)",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-722410.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens’ User Management Component (UMC) is affected by multiple vulnerabilities that could allow an unauthenticated remote attacker to execute arbitrary code or to cause a denial of service condition. Siemens has released a new version for User Management Component (UMC) and recommends to update to the latest version. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "846f1d9bfd09b75b",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-674753 V1.2 (Last Update: 2026-06-09): Denial-of-Service Vulnerability in ET 200 Devices",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-674753.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Siemens ET 200 devices contain a denial-of-service vulnerability that could be triggered by sending a valid S7 protocol Disconnect Request (COTP DR TPDU), causing the device to become unresponsive and require a power cycle to recover. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "fb1ac2df96e42a98",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-139483 V1.0: File Upload Vulnerability in SIPROTEC 5 Using DIGSI5 Protocol",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-139483.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SIPROTEC 5 is vulnerable to arbitrary file uploads by authenticated users using the DIGSI 5 protocol. This could allow an attacker to upload malicious configuration files, potentially causing a permanent denial of service condition. As a mitigation measure, users of the CP050 and CP150 device models are advised to upgrade to version 9.90 or later. For CP300 device models, devices 7ST85 and 7ST86 are advised to upgrade to version 10.00 or later, while the remaining models should upgrade to version 9.90 or later. These versions introduce an allow-list feature that restricts arbitrary file…",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
+  "id": "8a030883aa209bfc",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-063511 V1.0: Insufficient protection of key material in WinCC Certificate Manager",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-063511.html",
+  "date_publication": "2026-06-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "WinCC Certificate Manager insufficiently protects key material that could allow an attacker to extract sensitive information. Siemens has released a new version for SIMATIC WinCC Unified PC Runtime V21 and recommends to update to the latest version. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "mot-clé gamme produit suivie (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (173 j)"
+  ]
+ },
+ {
   "id": "46f081d4cd201af6",
   "source": "certfr-actualites",
   "fournisseur": null,
@@ -1675,6 +5056,26 @@
   "regles": [
    "source CERT-FR — Actualités (+20)",
    "fraîcheur ×0.10 (174 j)"
+  ]
+ },
+ {
+  "id": "fb23baa2e6cea0e2",
+  "source": "siemens",
+  "fournisseur": "Siemens",
+  "titre": "SSA-253495 V1.0: Multiple Vulnerabilities in SINEC OS before V4.0",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-253495.html",
+  "date_publication": "2026-06-02T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:55:43+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "SINEC OS before V4.0 contains multiple vulnerabilities. Siemens has released a new version for RUGGEDCOM RST2428P and recommends to update to the latest version.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source Siemens ProductCERT (+15)",
+   "fournisseur suivi Siemens (+15)",
+   "fraîcheur ×0.10 (180 j)"
   ]
  }
 ]
