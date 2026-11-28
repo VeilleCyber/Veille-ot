@@ -1,0 +1,78 @@
+# Veille OT Eau
+
+Outil personnel de veille cybersécurité industrielle (OT/ICS), centré sur le secteur de l'eau.
+Coût : 0 €. Pas de serveur, pas de LLM : GitHub Actions collecte chaque matin, note par règles,
+et publie un site statique sur GitHub Pages.
+
+## Fonctionnement
+
+```
+config/sources.yaml   sources (URL testée, type de collecte, poids, date du dernier test)
+config/scoring.yaml   règles de notation (mots-clés, fournisseurs, signaux, fraîcheur)
+src/veille/           code Python : collecte -> notation -> génération du site
+data/items.json       historique des items (versionné = historique gratuit)
+data/health.json      état de chaque source
+site/                 sources du site (HTML/CSS/JS sans framework)
+build/                site généré (non versionné)
+.github/workflows/    daily.yml : collecte quotidienne + déploiement Pages
+```
+
+Chaque item affiche « Pourquoi ce score ? » : la liste des règles déclenchées. Pour affiner,
+modifier `config/scoring.yaml` (pas besoin de toucher au code), puis relancer le workflow.
+
+## Lancer en local (Windows)
+
+```powershell
+py -m pip install --user -r requirements.lock
+```
+```powershell
+$env:PYTHONPATH = "src"; py -m veille tout
+```
+```powershell
+py -m http.server 8765 --directory build
+```
+Puis ouvrir http://localhost:8765. Tests : `py -m pytest -q`.
+
+## Mise en ligne : ce que tu dois faire toi-même
+
+1. **Créer un compte GitHub** sur https://github.com/signup (compte perso, pas l'adresse pro).
+   Active la double authentification (Settings → Password and authentication).
+2. **Créer le dépôt** : bouton « New repository », nom `veille-ot`, **Public**
+   (GitHub Pages gratuit exige un dépôt public), **sans** README ni .gitignore (le projet en a déjà).
+3. **Envoyer le code** depuis le dossier du projet (remplace `TON-PSEUDO`) :
+   ```powershell
+   git remote add origin https://github.com/TON-PSEUDO/veille-ot.git
+   ```
+   ```powershell
+   git push -u origin main
+   ```
+   Git ouvrira une fenêtre de connexion GitHub dans le navigateur la première fois.
+4. **Activer GitHub Pages** : dépôt → Settings → Pages → *Build and deployment* → Source :
+   **GitHub Actions**.
+5. **Autoriser le workflow à committer les données** : Settings → Actions → General →
+   *Workflow permissions* : laisser **Read repository contents** (le workflow demande lui-même
+   `contents: write` pour son seul job de collecte).
+6. **Premier lancement** : onglet Actions → « Collecte quotidienne » → *Run workflow*.
+   Au bout de 1 à 2 minutes, l'adresse du site apparaît dans le job « deploiement »
+   (`https://TON-PSEUDO.github.io/veille-ot/`). Ensuite, ça tourne seul chaque matin.
+
+> Le site n'est pas indexé par les moteurs de recherche (`noindex`), mais son adresse est
+> publique : il ne contient que des informations publiques.
+
+## Option : bascule vers Cloudflare Pages
+
+Si un jour GitHub Pages ne convient plus : créer un projet Cloudflare Pages en
+« Direct Upload », ajouter les secrets `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`,
+et remplacer le job `deploiement` par une étape
+`npx wrangler@3 pages deploy build --project-name=veille-ot` (version de wrangler à épingler).
+Le reste (collecte, données, site) ne change pas.
+
+## État des sources (dernier test : 2026-11-28)
+
+| Source | Collecte | État |
+|---|---|---|
+| CERT-FR Alertes, Avis, Actualités | Flux RSS officiels (`cert.cyber.gouv.fr`) | OK |
+| ASTEE | Flux RSS WordPress `astee.org/feed/` | OK (pas besoin de surveiller la page) |
+| ANSSI `cyber.gouv.fr` | — | **Bloqué** par un anti-robot (Imperva) : non contourné |
+
+Sécurité : voir [SECURITY.md](SECURITY.md).

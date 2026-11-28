@@ -1,0 +1,68 @@
+# Sources de veille.
+# Chaque source : id unique, nom affiché, type de collecte, URL testée, poids (points de base
+# du score), catégorie par défaut, et la date du dernier test manuel.
+#
+# Types de collecte disponibles :
+#   rss  : flux RSS ou Atom (feedparser)
+#
+# Options :
+#   actif: false            désactive la source sans la supprimer
+#   dedupe_titres: false    pas de déduplication par titre proche (utile quand chaque
+#                           avis a un identifiant unique et des titres très semblables)
+#   fournisseur: "..."      fournisseur associé à tous les items de la source
+
+parametres:
+  user_agent: "veille-ot-perso/0.1 (outil personnel de veille cyber OT, collecte 1x/jour)"
+  timeout_s: 20
+  # Les items plus anciens que ça ne sont pas ajoutés lors de la collecte
+  # (les flux contiennent parfois des entrées de plusieurs années).
+  age_max_jours: 180
+  # Alerte « source muette » si rien de nouveau depuis ce nombre de jours.
+  alerte_silence_jours: 14
+
+sources:
+  - id: certfr-alertes
+    nom: "CERT-FR — Alertes"
+    type: rss
+    url: "https://www.cert.cyber.gouv.fr/alerte/feed/"
+    poids: 30
+    categorie: avis_securite
+    dedupe_titres: false
+    dernier_test: "2026-11-28"
+    notes: "Flux RSS officiel. L'ancien domaine cert.ssi.gouv.fr redirige (301) vers cert.cyber.gouv.fr. robots.txt : /alerte/feed/ autorisé."
+
+  - id: certfr-avis
+    nom: "CERT-FR — Avis"
+    type: rss
+    url: "https://www.cert.cyber.gouv.fr/avis/feed/"
+    poids: 15
+    categorie: avis_securite
+    dedupe_titres: false
+    dernier_test: "2026-11-28"
+    notes: "Flux RSS officiel, ~40 derniers avis. Beaucoup d'IT généraliste : le scoring fait le tri."
+
+  - id: certfr-actualites
+    nom: "CERT-FR — Actualités"
+    type: rss
+    url: "https://www.cert.cyber.gouv.fr/actualite/feed/"
+    poids: 20
+    categorie: menace
+    dedupe_titres: false
+    dernier_test: "2026-11-28"
+    notes: "Bulletins d'actualité hebdomadaires du CERT-FR."
+
+  - id: astee
+    nom: "ASTEE — Actualités"
+    type: rss
+    url: "https://www.astee.org/feed/"
+    poids: 25
+    categorie: autre
+    alerte_silence_jours: 90   # publie rarement (~1 article/mois)
+    dernier_test: "2026-11-28"
+    notes: "Flux RSS WordPress trouvé (pas besoin de surveiller la page). 10 derniers articles, peu fréquents. robots.txt : autorisé."
+
+  # ANSSI (cyber.gouv.fr) : NON INTÉGRÉE.
+  # Testé le 2026-11-28 : le site est protégé par un anti-robot (Imperva/Incapsula) qui renvoie
+  # un défi JavaScript à tout client automatisé, y compris pour robots.txt. Contourner cette
+  # protection serait contraire à la volonté de l'éditeur : on ne le fait pas.
+  # Les publications ANSSI importantes sont en partie relayées par les bulletins CERT-FR.

@@ -1,0 +1,59 @@
+# Règles de notation (déterministes, sans LLM). Modifiable sans toucher au code.
+#
+# score = (poids de la source + mots-clés + signaux forts + bonus) x fraîcheur
+#
+# Les motifs sont des expressions régulières Python, appliquées au titre + extrait,
+# après passage en minuscules et SUPPRESSION DES ACCENTS : écrire « epuration », pas « épuration ».
+# Chaque règle ne compte qu'une fois par item.
+
+mots_cles:
+  # --- Secteur eau ---
+  - { nom: "eau potable / assainissement", motif: '\beau(x)? potable|assainissement|station d.epuration|stations? de traitement des eaux|eaux usees|wastewater|drinking water|water (utilit|treatment|sector|system)', points: 25 }
+  - { nom: "eau", motif: '\beaux?\b|\bwater\b', points: 8 }
+  # --- OT / ICS ---
+  - { nom: "SCADA", motif: '\bscada\b', points: 20 }
+  - { nom: "automate / PLC", motif: '\bplcs?\b|\bautomates?\b|programmable logic', points: 20 }
+  - { nom: "OT / ICS", motif: '\bics\b|\bot\b|operational technology|industrial control|systemes? industriels?|cyber.?physi', points: 15 }
+  - { nom: "IHM / DCS", motif: '\bhmi\b|\bihm\b|\bdcs\b|\brtu\b', points: 12 }
+  - { nom: "protocoles industriels", motif: '\bmodbus\b|\bprofinet\b|\bopc[ -]?ua\b|\bdnp3\b|\bbacnet\b|\biec 61850\b', points: 12 }
+  # --- Réglementation ---
+  - { nom: "IEC 62443", motif: '62443', points: 20 }
+  - { nom: "NIS2", motif: '\bnis ?2\b', points: 20 }
+  - { nom: "ReCyF", motif: '\brecyf\b', points: 20 }
+  # --- Menaces ---
+  - { nom: "zero-day", motif: 'zero.?day|0.?day|jour zero', points: 15 }
+  - { nom: "ransomware", motif: 'ransomware|rancongiciel', points: 15 }
+  - { nom: "exploitation active", motif: 'activement exploit|actively exploited|exploited in the wild|exploitee?s? dans la nature', points: 15 }
+  - { nom: "cybersécurité", motif: 'cyber', points: 5 }
+  # --- Gammes de produits utilisées : À COMPLÉTER ENSEMBLE ---
+  # (exemples courants à garder, retirer ou compléter)
+  - { nom: "gamme produit suivie", motif: '\bsimatic\b|\bs7-1[25]00\b|\bscalance\b|\bmodicon\b|ecostruxure|\bcontrollogix\b|\bcompactlogix\b|factorytalk', points: 15 }
+
+# Fournisseurs de ma liste : renseigne le champ « fournisseur » et donne un signal fort.
+fournisseurs:
+  points: 15
+  liste:
+    - { nom: "Siemens", motif: '\bsiemens\b' }
+    - { nom: "Schneider Electric", motif: '\bschneider\b' }
+    - { nom: "Rockwell Automation", motif: '\brockwell\b|allen.?bradley' }
+    - { nom: "Hirschmann / Belden", motif: '\bhirschmann\b|\bbelden\b' }
+    - { nom: "Dell", motif: '\bdell\b' }
+
+signaux:
+  kev: 40          # présent dans le catalogue CISA KEV (actif à l'étape 2)
+  cvss_critique:   # CVSS >= seuil
+    seuil: 9.0
+    points: 25
+  cvss_eleve:
+    seuil: 7.0
+    points: 10
+  reglementaire: 50   # bonus pour tout item de catégorie « reglementaire »
+
+# Reclassement de catégorie selon le contenu (premier motif qui correspond).
+categories:
+  - { categorie: reglementaire, motif: '\bnis ?2\b|\brecyf\b|62443|reglementation|directive|decret|arrete du|transposition' }
+
+# Décroissance avec l'âge : facteur = max(plancher, 0.5 ^ (âge en jours / demi_vie)).
+fraicheur:
+  demi_vie_jours: 10
+  plancher: 0.1

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Veille OT Eau</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <div class="entete-ligne">
+      <h1>Veille OT <span class="accent">Eau</span></h1>
+      <nav class="onglets" aria-label="Sections">
+        <button type="button" class="onglet actif" data-vue="actus" aria-pressed="true">Actualités</button>
+        <button type="button" class="onglet" data-vue="sante" aria-pressed="false">Santé des sources <span id="badge-sante" class="badge-alerte" hidden></span></button>
+      </nav>
+      <button type="button" id="theme" class="bouton-discret" title="Changer de thème">Thème : auto</button>
+    </div>
+    <p id="genere" class="discret"></p>
+  </header>
+
+  <main>
+    <noscript><p class="encart">Ce site a besoin de JavaScript pour afficher les actualités.</p></noscript>
+    <p id="erreur" class="encart encart-erreur" hidden></p>
+
+    <section id="vue-actus">
+      <div class="bandeaux">
+        <section class="bandeau" aria-labelledby="t-top">
+          <h2 id="t-top">Top du jour</h2>
+          <ol id="top" class="liste-courte"></ol>
+        </section>
+        <section class="bandeau bandeau-regl" aria-labelledby="t-regl">
+          <h2 id="t-regl">À surveiller <span class="discret">(réglementaire, 30 j)</span></h2>
+          <ul id="surveiller" class="liste-courte"></ul>
+        </section>
+      </div>
+
+      <form id="filtres" class="filtres" role="search">
+        <input id="q" type="search" placeholder="Rechercher (titre, extrait, CVE…)" aria-label="Recherche plein texte">
+        <select id="f-source" aria-label="Source"><option value="">Toutes les sources</option></select>
+        <select id="f-fournisseur" aria-label="Fournisseur"><option value="">Tous les fournisseurs</option></select>
+        <select id="f-categorie" aria-label="Catégorie">
+          <option value="">Toutes les catégories</option>
+          <option value="reglementaire">Réglementaire</option>
+          <option value="avis_securite">Avis de sécurité</option>
+          <option value="menace">Menace</option>
+          <option value="produit">Produit</option>
+          <option value="autre">Autre</option>
+        </select>
+        <select id="f-periode" aria-label="Période">
+          <option value="1">24 heures</option>
+          <option value="7">7 jours</option>
+          <option value="30" selected>30 jours</option>
+          <option value="365">1 an</option>
+          <option value="">Tout</option>
+        </select>
+        <select id="tri" aria-label="Tri">
+          <option value="score">Tri : importance</option>
+          <option value="date">Tri : date</option>
+        </select>
+        <label class="case"><input id="f-nonlus" type="checkbox"> Non lus</label>
+      </form>
+      <p id="compteur" class="discret" aria-live="polite"></p>
+      <ul id="liste" class="liste"></ul>
+      <button type="button" id="plus" class="bouton" hidden>Afficher plus</button>
+    </section>
+
+    <section id="vue-sante" hidden>
+      <h2>Santé des sources</h2>
+      <div class="table-defile">
+        <table class="table">
+          <thead><tr>
+            <th>Source</th><th>Statut</th><th>Dernière collecte réussie</th>
+            <th>Dernière publication</th><th>Items</th><th>Erreur</th>
+          </tr></thead>
+          <tbody id="sante"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

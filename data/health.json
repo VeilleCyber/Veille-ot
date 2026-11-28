@@ -1,0 +1,54 @@
+[
+ {
+  "id": "astee",
+  "nom": "ASTEE — Actualités",
+  "url": "https://www.astee.org/feed/",
+  "type": "rss",
+  "derniere_tentative": "2026-11-28T21:25:46+00:00",
+  "statut": "ok",
+  "erreur": null,
+  "dernier_succes": "2026-11-28T21:25:46+00:00",
+  "items_dans_flux": 9,
+  "nouveaux": 9,
+  "items_total": 9
+ },
+ {
+  "id": "certfr-actualites",
+  "nom": "CERT-FR — Actualités",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/feed/",
+  "type": "rss",
+  "derniere_tentative": "2026-11-28T21:25:46+00:00",
+  "statut": "ok",
+  "erreur": null,
+  "dernier_succes": "2026-11-28T21:25:46+00:00",
+  "items_dans_flux": 25,
+  "nouveaux": 25,
+  "items_total": 25
+ },
+ {
+  "id": "certfr-alertes",
+  "nom": "CERT-FR — Alertes",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/feed/",
+  "type": "rss",
+  "derniere_tentative": "2026-11-28T21:25:46+00:00",
+  "statut": "ok",
+  "erreur": null,
+  "dernier_succes": "2026-11-28T21:25:46+00:00",
+  "items_dans_flux": 12,
+  "nouveaux": 12,
+  "items_total": 12
+ },
+ {
+  "id": "certfr-avis",
+  "nom": "CERT-FR — Avis",
+  "url": "https://www.cert.cyber.gouv.fr/avis/feed/",
+  "type": "rss",
+  "derniere_tentative": "2026-11-28T21:25:46+00:00",
+  "statut": "ok",
+  "erreur": null,
+  "dernier_succes": "2026-11-28T21:25:46+00:00",
+  "items_dans_flux": 40,
+  "nouveaux": 40,
+  "items_total": 40
+ }
+]

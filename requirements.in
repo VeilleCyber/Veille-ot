@@ -1,0 +1,7 @@
+# Dépendances directes. Le fichier de verrouillage (avec hash) se régénère avec :
+#   pip-compile --generate-hashes --allow-unsafe -o requirements.lock requirements.in
+feedparser==6.0.14
+requests==2.34.2
+beautifulsoup4==4.15.0
+PyYAML==6.0.4
+pytest==8.0.0

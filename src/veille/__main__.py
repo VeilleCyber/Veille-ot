@@ -1,0 +1,126 @@
+"""Point d'entrée : python -m veille [collecter|noter|construire|tout]
+
+  collecter   interroge chaque source, met à jour data/items.json et data/health.json
+  noter       recalcule les scores (à refaire chaque jour : la fraîcheur évolue)
+  construire  génère le site statique dans build/
+  tout        les trois, dans l'ordre
+"""
+from __future__ import annotations
+
+import argparse
+import logging
+import shutil
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import yaml
+
+from . import store
+from .http import Client, CollecteInterdite
+from .parsers import PARSEURS
+from .scoring import Noteur
+
+RACINE = Path(__file__).resolve().parents[2]
+CONFIG = RACINE / "config"
+DATA = RACINE / "data"
+SITE = RACINE / "site"
+BUILD = RACINE / "build"
+
+log = logging.getLogger("veille")
+
+
+def charger_config():
+    sources_cfg = yaml.safe_load((CONFIG / "sources.yaml").read_text(encoding="utf-8"))
+    scoring_cfg = yaml.safe_load((CONFIG / "scoring.yaml").read_text(encoding="utf-8"))
+    sources = {s["id"]: s for s in sources_cfg["sources"] if s.get("actif", True)}
+    return sources_cfg.get("parametres", {}), sources, scoring_cfg
+
+
+def collecter(maintenant: datetime) -> None:
+    params, sources, _ = charger_config()
+    client = Client(params["user_agent"], params.get("timeout_s", 20))
+    limite_age = maintenant - timedelta(days=int(params.get("age_max_jours", 180)))
+    historique = store.charger(DATA / "items.json")
+    sante = {s["id"]: s for s in store.charger(DATA / "health.json")} if (DATA / "health.json").exists() else {}
+
+    for sid, src in sources.items():
+        etat = sante.get(sid, {"id": sid})
+        etat.update({"nom": src["nom"], "url": src["url"], "type": src["type"],
+                     "derniere_tentative": maintenant.isoformat()})
+        try:
+            reponse = client.get(src["url"])
+            items = PARSEURS[src["type"]](reponse.content, src, maintenant)
+            items = [i for i in items if datetime.fromisoformat(i["date_publication"]) >= limite_age]
+            historique, ajoutes = store.fusionner(historique, items, sources)
+            etat.update({"statut": "ok", "erreur": None, "dernier_succes": maintenant.isoformat(),
+                         "items_dans_flux": len(items), "nouveaux": ajoutes})
+            log.info("%s : %d items dans le flux, %d nouveaux", sid, len(items), ajoutes)
+        except CollecteInterdite as e:
+            etat.update({"statut": "interdit", "erreur": str(e)})
+            log.warning("%s : %s", sid, e)
+        except Exception as e:  # une source en échec n'arrête pas les autres
+            etat.update({"statut": "erreur", "erreur": f"{type(e).__name__}: {e}"[:300]})
+            log.warning("%s : échec %s", sid, etat["erreur"])
+        sante[sid] = etat
+
+    for sid, etat in sante.items():
+        etat["items_total"] = sum(1 for i in historique if i["source"] == sid)
+    historique = store.archiver_si_necessaire(historique, DATA, maintenant)
+    store.sauver(DATA / "items.json", sorted(historique, key=lambda i: i["date_publication"], reverse=True))
+    store.sauver(DATA / "health.json", [sante[k] for k in sorted(sante) if k in sources])
+
+
+def noter(maintenant: datetime) -> None:
+    _, sources, scoring_cfg = charger_config()
+    noteur = Noteur(scoring_cfg, sources)
+    items = [noteur.noter(i, maintenant) for i in store.charger(DATA / "items.json")]
+    store.sauver(DATA / "items.json", items)
+
+
+def construire(maintenant: datetime) -> None:
+    params, sources, _ = charger_config()
+    if BUILD.exists():
+        shutil.rmtree(BUILD)
+    shutil.copytree(SITE, BUILD)
+    sante = store.charger(DATA / "health.json")
+    items = store.charger(DATA / "items.json")
+    for etat in sante:
+        src = sources.get(etat["id"], {})
+        jours = int(src.get("alerte_silence_jours", params.get("alerte_silence_jours", 14)))
+        dates = [i["date_publication"] for i in items if i["source"] == etat["id"]]
+        etat["derniere_publication"] = max(dates) if dates else None
+        etat["alerte_silence_jours"] = jours
+        # Muette : aucune publication récente, ou plus de collecte réussie depuis le seuil.
+        seuil = maintenant - timedelta(days=jours)
+        succes = etat.get("dernier_succes")
+        etat["muette"] = (not dates or datetime.fromisoformat(max(dates)) < seuil
+                          or not succes or datetime.fromisoformat(succes) < seuil)
+    meta = {
+        "genere_le": maintenant.isoformat(),
+        "sources": {sid: s["nom"] for sid, s in sources.items()},
+        "alerte_silence_jours": int(params.get("alerte_silence_jours", 14)),
+    }
+    store.sauver(BUILD / "data" / "items.json", items)
+    store.sauver(BUILD / "data" / "health.json", sante)
+    store.sauver(BUILD / "data" / "meta.json", meta)
+    log.info("site généré dans %s", BUILD)
+
+
+def main(argv=None) -> int:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s", stream=sys.stdout)
+    p = argparse.ArgumentParser(prog="veille")
+    p.add_argument("etape", choices=["collecter", "noter", "construire", "tout"])
+    args = p.parse_args(argv)
+    maintenant = datetime.now(timezone.utc).replace(microsecond=0)
+    if args.etape in ("collecter", "tout"):
+        collecter(maintenant)
+    if args.etape in ("noter", "tout"):
+        noter(maintenant)
+    if args.etape in ("construire", "tout"):
+        construire(maintenant)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

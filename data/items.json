@@ -1,0 +1,1680 @@
+[
+ {
+  "id": "a9734dc0fdcd75ea",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "8012ddb12c957fb5",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "808a231a0d6176be",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "da9708ece4e603e9",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "e819e1b231e7fe0c",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "ad4b91c604c8b7b7",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "b7473ae3c4c55b60",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "fdc7d8a95826a33b",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "87ee0f8c94ba84d5",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "dca1191cc6a638b9",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "e7f1c0221e6430ab",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
+  "date_publication": "2026-11-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.88 (2 j)"
+  ]
+ },
+ {
+  "id": "943b18471921e44c",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+  "cves": [
+   "CVE-2026-136716"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 25,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "mot-clé exploitation active (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "74c1e49f4ee4277b",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "23d9702b561baf89",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "cca63bff82a8b80d",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "663bd0b8fab3e77f",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "dada567cd40c5463",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "2ca319f4c5791a89",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
+  "date_publication": "2026-11-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 12,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.82 (3 j)"
+  ]
+ },
+ {
+  "id": "ba772e0d45b04650",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "f30cd37bb2975c36",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "07582e0e71c164b7",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Laravel (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "a21814183d2d558d",
+  "source": "certfr-avis",
+  "fournisseur": "Schneider Electric",
+  "titre": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 23,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fournisseur suivi Schneider Electric (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "3b203606750cfe14",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "adc6a9b327720f64",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "ae20ff93795fdc22",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
+  "cves": [
+   "CVE-2026-43600"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 23,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "mot-clé exploitation active (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "ca59108531307c44",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+  "date_publication": "2026-11-25T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.76 (4 j)"
+  ]
+ },
+ {
+  "id": "b6140999c4c2dc63",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "16c6c811702466ad",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Laravel (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "d1171e452188c87f",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "f75a63628ed87d19",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "fd8e7e7918ecbb3e",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "202a86db22259a2d",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "72589bac724f8d73",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
+  "date_publication": "2026-11-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 11,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.71 (5 j)"
+  ]
+ },
+ {
+  "id": "bd169d8c7055cdc8",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 10,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "4992185eb05197b0",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 10,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "2cf05569586469be",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 10,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "72d331cd37d1faa2",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 10,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "f46032b5561a7e30",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 10,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "6aa03bb1be6bb4b3",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 10,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "bfce27030e7984eb",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
+  "date_publication": "2026-11-23T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.66 (6 j)"
+  ]
+ },
+ {
+  "id": "4934246b899a7743",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+  "date_publication": "2026-11-18T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 14,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.47 (11 j)"
+  ]
+ },
+ {
+  "id": "ad54445d8cda3bff",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+  "date_publication": "2026-11-18T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
+  "cves": [
+   "CVE-2026-123007",
+   "CVE-2026-123633"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 14,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.47 (11 j)"
+  ]
+ },
+ {
+  "id": "497cebd24bff9f02",
+  "source": "certfr-avis",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
+  "date_publication": "2026-11-17T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "De multiples vulnérabilités ont été découvertes dans Mitel MiCollab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 7,
+  "regles": [
+   "source CERT-FR — Avis (+15)",
+   "fraîcheur ×0.44 (12 j)"
+  ]
+ },
+ {
+  "id": "98f348c9f4aa33e7",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-048 (16 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-048/",
+  "date_publication": "2026-11-16T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 8,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.41 (13 j)"
+  ]
+ },
+ {
+  "id": "bf98c7291f57674a",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-047 (09 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-047/",
+  "date_publication": "2026-11-09T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 5,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.25 (20 j)"
+  ]
+ },
+ {
+  "id": "acb02187ec27d703",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "[MàJ] Vulnérabilité dans OpenSSH (05 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/",
+  "date_publication": "2026-11-05T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "[Mise à jour du 6 novembre 2026] Cette vulnérabilité porte l'identifiant CVE-2026-123158. Alpine a publié un bulletin de sécurité (cf. section Documentation) concernant cette vulnérabilité. Le CERT-FR précise que toute installation de correctif ou modification de la configuration doit...",
+  "cves": [
+   "CVE-2026-123158"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 6,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.19 (24 j)"
+  ]
+ },
+ {
+  "id": "6751fbe0e0e38276",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-046 (02 novembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-046/",
+  "date_publication": "2026-11-02T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.16 (27 j)"
+  ]
+ },
+ {
+  "id": "17faaa8a75793e02",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-045 (26 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-045/",
+  "date_publication": "2026-10-26T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (34 j)"
+  ]
+ },
+ {
+  "id": "cf4e26930abafc3e",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "[Màj] Multiples vulnérabilités dans PHP (21 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+  "date_publication": "2026-10-21T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "**[Mise à jour du 26 octobre 2026]** Le 23 octobre 2026, PHP a publié un avis de sécurité concernant la vulnérabilité CVE-2026-115560. Celle-ci permet une exécution de code arbitraire à distance. L'éditeur estime que les conditions d'exploitation exigent une combinaison d'options de configuration...",
+  "cves": [
+   "CVE-2026-115560"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (39 j)"
+  ]
+ },
+ {
+  "id": "7d4e0679aa9f1c34",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-044 (19 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-044/",
+  "date_publication": "2026-10-19T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (41 j)"
+  ]
+ },
+ {
+  "id": "6e8cc6d1c66a9849",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "L’Astee partenaire du salon STEP by Pollutec",
+  "url": "https://www.astee.org/lastee-partenaire-du-salon-step-by-pollutec/",
+  "date_publication": "2026-10-14T12:42:18+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "Le salon STEP by Pollutec (Salon de la Transformation Écologique) aura lieu les 1er et 2 décembre 2026 à Paris Expo Porte de Versailles (Hall 1) Venez écouter l’Astee le 1er décembre 2026 – Forum 2 de 13h30 à 14h Water and sanitation: how can GHG emissions be monitored and reduced? Astee has been working […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "mot-clé eau (+8)",
+   "fraîcheur ×0.10 (45 j)"
+  ]
+ },
+ {
+  "id": "9dcc74b66e3f4416",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "[MàJ] Multiples vulnérabilités dans Ivanti Connect Secure (ICS) (14 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-013/",
+  "date_publication": "2026-10-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "[Mise à jour du 2 novembre 2026] Le 29 octobre 2026, Ivanti a mis à jour son avis de sécurité du 13 octobre 2026 pour ajouter deux vulnérabilités (CVE-2026-111357 et CVE-2026-118527). Celles-ci permettent à un attaquant authentifié d'élever ses privilèges et de téléverser un fichier arbitraire...",
+  "cves": [
+   "CVE-2026-111357",
+   "CVE-2026-118527"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "mot-clé OT / ICS (+15)",
+   "fraîcheur ×0.10 (46 j)"
+  ]
+ },
+ {
+  "id": "e96ce7b78c3e93c7",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+  "date_publication": "2026-10-12T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'une interface de gestion sur Internet est contraire aux bonnes pratiques.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (48 j)"
+  ]
+ },
+ {
+  "id": "1e7b8a567bb399d0",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-043 (12 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-043/",
+  "date_publication": "2026-10-12T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (48 j)"
+  ]
+ },
+ {
+  "id": "6844a2876f7e3b9e",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-042 (05 octobre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-042/",
+  "date_publication": "2026-10-05T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (55 j)"
+  ]
+ },
+ {
+  "id": "a7362a78a8f3e3a7",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-011/",
+  "date_publication": "2026-09-28T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "**[Mise à jour du 05 octobre 2026]** Le 4 octobre 2026, Citrix a publié un avis concernant une nouvelle vulnérabilité (CVE-2026-88779) permettant un déni de service à distance. La CISA indique que cette vulnérabilité est activement exploitée. **[Mise à jour du 30 septembre 2026]** Dans un billet...",
+  "cves": [
+   "CVE-2026-88779"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 4,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "mot-clé exploitation active (+15)",
+   "fraîcheur ×0.10 (62 j)"
+  ]
+ },
+ {
+  "id": "26e828ae1f30de52",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-041 (28 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-041/",
+  "date_publication": "2026-09-28T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (62 j)"
+  ]
+ },
+ {
+  "id": "24a2fe5b2d7677d4",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-040 (21 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-040/",
+  "date_publication": "2026-09-21T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (69 j)"
+  ]
+ },
+ {
+  "id": "ee8d06f55be3d0b0",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "L’Astee partenaire du Salon des Maires et des Collectivités Locales 2026",
+  "url": "https://www.astee.org/lastee-partenaire-du-salon-des-maires-et-des-collectivites-locales-2026/",
+  "date_publication": "2026-09-18T14:02:29+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "Du 24 au 26 novembre 2026, l’Astee sera présente au Salon des Maires et des Collectivités Locales (SMCL) à Paris, en tant que partenaire de l’événement. À cette occasion, l’Astee proposera deux conférences autour de sujets au cœur des enjeux actuels des territoires, et sera également présente sur son stand, Q21 – Pavillon 7.2. Mardi 24 […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "fraîcheur ×0.10 (71 j)"
+  ]
+ },
+ {
+  "id": "f2c3a5e3f60aa5e8",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-039 (14 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-039/",
+  "date_publication": "2026-09-14T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (76 j)"
+  ]
+ },
+ {
+  "id": "2653829a5847fad4",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Vulnérabilité dans Metabase (10 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-010/",
+  "date_publication": "2026-09-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 06 août 2026, Metabase a publié un avis de sécurité concernant une vulnérabilité critique permettant à un attaquant non authentifié de provoquer une injection SQL (SQLi) dans la base de donnée de l'application Metabase. Cette injection SQL permet d’obtenir les droits administrateur de...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (80 j)"
+  ]
+ },
+ {
+  "id": "6fb03d65da1754ac",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "Formation – La Cybersécurité des installations techniques d’eau et d’assainissement (NIS2)",
+  "url": "https://www.astee.org/la-cybersecurite-des-installations-techniques-deau-et-dassainissement-nis2/",
+  "date_publication": "2026-09-08T09:18:27+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "reglementaire",
+  "resume_source": "Protéger les installations d’eau et d’assainissement face aux risques cyber Renforcez votre capacité à anticiper, comprendre et maîtriser les risques cyber qui pèsent sur les installations techniques d’eau et d’assainissement. Cette formation de 2 jours vous donne toutes les clés pour décrypter les nouvelles exigences de la directive NIS2, comprendre mettre en œuvre le référentiel […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 13,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "mot-clé NIS2 (+20)",
+   "mot-clé cybersécurité (+5)",
+   "réglementaire (+50)",
+   "fraîcheur ×0.10 (82 j)"
+  ]
+ },
+ {
+  "id": "70466b905fcfde09",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-038 (07 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-038/",
+  "date_publication": "2026-09-07T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (83 j)"
+  ]
+ },
+ {
+  "id": "29e1437b143c3409",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans SonicWall Secure Mobile Access (02 septembre 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-009/",
+  "date_publication": "2026-09-02T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 01 septembre 2026, SonicWall a publié un avis de sécurité concernant deux vulnérabilités affectant les Secure Mobile Access (SMA) 1000. La vulnérabilité critique CVE-2026-83548 permet une falsification de requêtes côté serveur (SSRF) de la part d'un attaquant non authentifié. La vulnérabilité...",
+  "cves": [
+   "CVE-2026-83548"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (88 j)"
+  ]
+ },
+ {
+  "id": "21884ada4df423c5",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-037 (31 août 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-037/",
+  "date_publication": "2026-08-31T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (90 j)"
+  ]
+ },
+ {
+  "id": "ab5aeff87bbe4a93",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-036 (24 août 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-036/",
+  "date_publication": "2026-08-24T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (97 j)"
+  ]
+ },
+ {
+  "id": "b1ff00918cc242db",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-035 (17 août 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-035/",
+  "date_publication": "2026-08-17T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (104 j)"
+  ]
+ },
+ {
+  "id": "349e561af9c1ff7e",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-034 (10 août 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-034/",
+  "date_publication": "2026-08-10T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (111 j)"
+  ]
+ },
+ {
+  "id": "9352349a9ce95041",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-033 (03 août 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-033/",
+  "date_publication": "2026-08-03T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (118 j)"
+  ]
+ },
+ {
+  "id": "455e29cdc89586b4",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "L’Astee partenaire des 19e Assises Nationales des Déchets et de l’Économie Circulaire",
+  "url": "https://www.astee.org/lastee-partenaire-des-19e-assises-nationales-des-dechets-et-de-leconomie-circulaire/",
+  "date_publication": "2026-07-29T08:25:54+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "fraîcheur ×0.10 (123 j)"
+  ]
+ },
+ {
+  "id": "7ce846e78ed9cc10",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-032 (27 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-032/",
+  "date_publication": "2026-07-27T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (125 j)"
+  ]
+ },
+ {
+  "id": "94852008a4a38475",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Microsoft Sharepoint (22 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-008/",
+  "date_publication": "2026-07-22T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 14 juillet 2026, à l'occasion de sa mise à jour mensuelle, Microsoft a publié, entre autres, des correctifs pour deux vulnérabilités critiques affectant SharePoint. Les vulnérabilités CVE-2026-50522 et CVE-2026-58644 permettent à un attaquant non authentifié d'exécuter du code arbitraire à...",
+  "cves": [
+   "CVE-2026-50522",
+   "CVE-2026-58644"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (130 j)"
+  ]
+ },
+ {
+  "id": "844a2322b5933064",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans WordPress (20 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-007/",
+  "date_publication": "2026-07-20T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 17 juillet 2026, WordPress a publié un correctif pour deux vulnérabilités : CVE-2026-60137 : une injection SQL (SQLi) ; CVE-2026-63030 : celle-ci permet un contournement de la politique de sécurité. Un attaquant peut exploiter ces deux vulnérabilités, de manière combinée, pour obtenir une...",
+  "cves": [
+   "CVE-2026-60137",
+   "CVE-2026-63030"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (132 j)"
+  ]
+ },
+ {
+  "id": "a0cf3f33839d7699",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-031 (20 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-031/",
+  "date_publication": "2026-07-20T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (132 j)"
+  ]
+ },
+ {
+  "id": "f179d21d0364c0cf",
+  "source": "certfr-alertes",
+  "fournisseur": null,
+  "titre": "Multiples vulnérabilités dans Sonicwall Secure Mobile Access (15 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-006/",
+  "date_publication": "2026-07-15T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "avis_securite",
+  "resume_source": "Le 14 juillet 2026, Sonicwall a publié un avis de sécurité concernant deux vulnérabilités affectant les Secure Mobile Access (SMA) 1000. La vulnérabilité critique CVE-2026-15409 permet une falsification de requêtes côté serveur (SSRF) de la part d'un attaquant non authentifié. La vulnérabilité...",
+  "cves": [
+   "CVE-2026-15409"
+  ],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source CERT-FR — Alertes (+30)",
+   "fraîcheur ×0.10 (137 j)"
+  ]
+ },
+ {
+  "id": "d2683521d75f0210",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-030 (13 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-030/",
+  "date_publication": "2026-07-13T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (139 j)"
+  ]
+ },
+ {
+  "id": "0efffa767ce6fd78",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-029 (06 juillet 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-029/",
+  "date_publication": "2026-07-06T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (146 j)"
+  ]
+ },
+ {
+  "id": "05f62197211252a9",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "L’Astee présente à la 5e édition du CGDE",
+  "url": "https://www.astee.org/lastee-presente-a-la-5e-edition-du-cgde/",
+  "date_publication": "2026-07-01T09:28:32+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "L’Astee présente à la 5e édition du Carrefour des Gestions Durables de l’eau, à Dijon, les 9 et 10 septembre 2026 A cette occasion, venez écouter nos conférences : 9 septembre – 9h30-10h30 Charte Qualité nationale des Réseaux d’Assainissement : un guide révisé pour mieux répondre à vos projets En savoir plus 10 septembre – […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 6,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "fraîcheur ×0.10 (150 j)"
+  ]
+ },
+ {
+  "id": "ab177cb3fd5298a1",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "De Lacanau de Mios à Léognan : deux stations de traitement des eaux usées nouvelles générations",
+  "url": "https://www.astee.org/de-lacanau-de-mios-a-leognan-deux-stations-de-traitement-des-eaux-usees-nouvelles-generations/",
+  "date_publication": "2026-06-30T12:11:24+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 6,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "mot-clé eau potable / assainissement (+25)",
+   "mot-clé eau (+8)",
+   "fraîcheur ×0.10 (151 j)"
+  ]
+ },
+ {
+  "id": "427a059fbd9b64c6",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-028 (29 juin 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-028/",
+  "date_publication": "2026-06-29T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (153 j)"
+  ]
+ },
+ {
+  "id": "c4c8d7d3f19a77ff",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "Ripisylves et Résilience des écosystèmes aquatiques",
+  "url": "https://www.astee.org/ripisylves-et-resilience-des-ecosystemes-aquatiques/",
+  "date_publication": "2026-06-26T13:02:22+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "Comment la préservation des ripisylves contribue à la bonne santé des écosystèmes aquatiques, en contexte de changement climatique ? Une ripisylve en bon état assure de multiples fonctionnalités écologiques : atténuation du réchauffement des cours d’eau, amélioration de la qualité de l’eau, diversification des habitats… Dans un contexte de changement climatique, elle devient une alliée […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 3,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "mot-clé eau (+8)",
+   "fraîcheur ×0.10 (155 j)"
+  ]
+ },
+ {
+  "id": "138780cbd0f60c6f",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "PFAS dans les déchets : publication d’une étude bibliographique de référence",
+  "url": "https://www.astee.org/pfas-dans-les-dechets-publication-dune-etude-bibliographique-de-reference/",
+  "date_publication": "2026-06-23T15:14:29+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "L’Astee et ses partenaires dont l’ADEME, l’ATEE et RECORD, publie une étude consacrée à l’état des connaissances sur les substances per- et polyfluoroalkylées (PFAS) dans les flux de déchets. Réalisée dans le cadre des travaux du groupe de travail « PFAS Déchets », cette publication propose une cartographie des principales sources de PFAS dans les […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "fraîcheur ×0.10 (158 j)"
+  ]
+ },
+ {
+  "id": "964a82e1dd134c93",
+  "source": "astee",
+  "fournisseur": null,
+  "titre": "Nouvelle interface web dédiée à la biosurveillance aquatique",
+  "url": "https://www.astee.org/nouvelle-interface-web-dediee-a-la-biosurveillance-aquatique/",
+  "date_publication": "2026-06-22T10:25:31+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "autre",
+  "resume_source": "À l’occasion du 105e Congrès de l’Astee, le groupe de travail Biosurveillance a présenté sa nouvelle interface web dédiée à la biosurveillance aquatique, désormais accessible sur le site de l’association. Fruit de 18 mois de travaux collaboratifs, cette plateforme a pour ambition de faciliter l’accès à l’information, de valoriser les outils existants et de renforcer […]",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source ASTEE — Actualités (+25)",
+   "fraîcheur ×0.10 (159 j)"
+  ]
+ },
+ {
+  "id": "6a1fd1691b7f1c7a",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-027 (22 juin 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-027/",
+  "date_publication": "2026-06-22T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (160 j)"
+  ]
+ },
+ {
+  "id": "0ff6e3f73eed391f",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-026 (15 juin 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-026/",
+  "date_publication": "2026-06-15T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (167 j)"
+  ]
+ },
+ {
+  "id": "46f081d4cd201af6",
+  "source": "certfr-actualites",
+  "fournisseur": null,
+  "titre": "Bulletin d'actualité CERTFR-2026-ACT-025 (08 juin 2026)",
+  "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-025/",
+  "date_publication": "2026-06-08T00:00:00+00:00",
+  "date_collecte": "2026-11-28T21:25:46+00:00",
+  "categorie": "menace",
+  "resume_source": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 2,
+  "regles": [
+   "source CERT-FR — Actualités (+20)",
+   "fraîcheur ×0.10 (174 j)"
+  ]
+ }
+]
