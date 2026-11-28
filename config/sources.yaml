@@ -133,9 +133,19 @@ sources:
   # Nozomi Networks : NON INTÉGRÉE. Aucun flux ; robots.txt interdit /vulnerability-advisories/.
   #   Le blog pourrait être suivi par surveillance de page (étape 4).
   # ENISA : NON INTÉGRÉE. Aucun flux RSS trouvé ; la page /news pourra être surveillée (étape 4).
-  # ransomware.live (victimes de ransomware) : NON INTÉGRÉE, en attente de ta décision :
-  #   API publique et flux RSS disponibles, mais conditions d'utilisation non trouvées, et les
-  #   données sont des revendications non vérifiées qui nomment des organisations.
+  - id: ransomware-live
+    nom: "ransomware.live — Victimes (eau / industrie)"
+    type: ransomware_live
+    url: "https://api.ransomware.live/v2/recentvictims"
+    poids: 5
+    categorie: menace
+    dedupe_titres: false
+    # Filtre : secteurs déclarés par ransomware.live, OU motif eau dans le nom / domaine.
+    secteurs: ["Energy & Utilities", "Manufacturing"]
+    motif: '\bwater|wasser|\beaux?\b|assainissement|wastewater|sewer|aqua|hydro'
+    alerte_silence_jours: 14
+    dernier_test: "2026-11-28"
+    notes: "API v2 gratuite, sans clé, « personal use only », 1 requête/min (on en fait 1/jour). Données = revendications NON VÉRIFIÉES de groupes criminels : ni description ni lien .onion repris."
 
   # ANSSI (cyber.gouv.fr) : NON INTÉGRÉE.
   # Testé le 2026-11-28 : le site est protégé par un anti-robot (Imperva/Incapsula) qui renvoie

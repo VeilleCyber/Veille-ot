@@ -151,6 +151,40 @@ def parse_csaf(contenu: bytes, source: dict, maintenant: datetime, client=None) 
     return items
 
 
+# ---------------------------------------------------------------- ransomware.live (API v2)
+_ONION = re.compile(r"\.onion\b", re.I)
+
+
+def parse_ransomware_live(contenu: bytes, source: dict, maintenant: datetime, client=None) -> list[dict]:
+    """Victimes revendiquées par des groupes de ransomware, filtrées sur les secteurs
+    suivis (`secteurs`) ou un motif eau (`motif`).
+
+    Précautions : on ne reprend NI la description (souvent générée par IA ou détaillant
+    les données volées), NI le lien vers le site de fuite (.onion). Le lien pointe vers
+    la fiche ransomware.live. L'extrait rappelle qu'il s'agit d'une revendication."""
+    secteurs = set(source.get("secteurs", []))
+    motif = re.compile(source["motif"], re.I) if source.get("motif") else None
+    items = []
+    for v in json.loads(contenu):
+        victime = html_vers_texte(str(v.get("victim") or ""), max_len=150)
+        activite = str(v.get("activity") or "")
+        texte = f"{victime} {v.get('domain') or ''}"
+        if not victime or not (activite in secteurs or (motif and motif.search(texte))):
+            continue
+        url = url_sure(v.get("url"))
+        if not url or _ONION.search(url):
+            continue
+        groupe = html_vers_texte(str(v.get("group") or "inconnu"), max_len=60)
+        pays = html_vers_texte(str(v.get("country") or "?"), max_len=10)
+        date = _date_iso(v.get("attackdate")) or _date_iso(v.get("discovered"))
+        resume = (f"Revendication non vérifiée publiée par le groupe {groupe}. "
+                  f"Secteur : {activite or 'inconnu'}. Pays : {pays}.")
+        items.append(nouvel_item(
+            source=source, titre=f"Ransomware : {victime} revendiqué par {groupe} ({pays})",
+            url=url, date_publication=date, resume_source=resume, maintenant=maintenant))
+    return items
+
+
 # ---------------------------------------------------------------- CISA KEV (enrichissement)
 def parse_kev(contenu: bytes) -> dict:
     """Catalogue KEV : sert à marquer les items dont une CVE y figure."""
@@ -163,4 +197,5 @@ PARSEURS = {
     "rss": parse_rss,
     "cisa_ics": parse_cisa_ics,
     "csaf": parse_csaf,
+    "ransomware_live": parse_ransomware_live,
 }

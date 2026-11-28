@@ -2,7 +2,7 @@
 from datetime import datetime, timezone
 from pathlib import Path
 
-from veille.parsers import parse_cisa_ics, parse_csaf, parse_kev, parse_rss
+from veille.parsers import parse_cisa_ics, parse_csaf, parse_kev, parse_ransomware_live, parse_rss
 
 FIX = Path(__file__).parent / "fixtures"
 MAINTENANT = datetime(2026, 11, 28, tzinfo=timezone.utc)
@@ -76,6 +76,27 @@ def test_kev():
     kev = parse_kev((FIX / "kev.json").read_bytes())
     assert len(kev["cves"]) == 5 and "CVE-2026-136716" in kev["cves"]
     assert kev["date"].startswith("2026-11-27")
+
+
+def test_ransomware_live_filtre():
+    import json
+    src = _src("rw", secteurs=["Energy & Utilities", "Manufacturing"], motif=r"\bwater|\beaux?\b")
+    donnees = json.loads((FIX / "ransomware_live.json").read_text(encoding="utf-8"))
+    donnees.append({"victim": "Example Water Authority", "activity": "Not Found", "group": "g",
+                    "country": "FR", "attackdate": "2026-11-27T10:00:00+00:00",
+                    "url": "https://www.ransomware.live/id/abc", "description": "SECRET",
+                    "claim_url": "http://abc.onion/x"})
+    donnees.append({"victim": "Piège", "activity": "Manufacturing", "group": "g", "country": "FR",
+                    "attackdate": "2026-11-27T10:00:00+00:00", "url": "http://abc.onion/x"})
+    items = parse_ransomware_live(json.dumps(donnees).encode(), src, MAINTENANT)
+    titres = [i["titre"] for i in items]
+    assert len(items) == 4  # 3 industrie + 1 eau ; la « Technology » et le lien .onion sont exclus
+    assert "Ransomware : Example Water Authority revendiqué par g (FR)" in titres
+    assert not any("netprevencion" in t for t in titres)
+    for it in items:
+        assert ".onion" not in it["url"] and it["url"].startswith("https://www.ransomware.live/")
+        assert "SECRET" not in it["resume_source"]
+        assert it["resume_source"].startswith("Revendication non vérifiée")
 
 
 def test_dragos():
