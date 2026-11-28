@@ -13,80 +13,121 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="entete">
-    <div class="entete-ligne">
-      <h1>Veille OT <span class="accent">Eau</span></h1>
+  <header class="barre">
+    <div class="barre-int">
+      <div class="marque">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <h1>Veille OT <span class="accent">Eau</span></h1>
+          <p id="genere" class="sous-titre"></p>
+        </div>
+      </div>
       <nav class="onglets" aria-label="Sections">
-        <button type="button" class="onglet actif" data-vue="actus" aria-pressed="true">Actualités</button>
-        <button type="button" class="onglet" data-vue="sante" aria-pressed="false">Santé des sources <span id="badge-sante" class="badge-alerte" hidden></span></button>
+        <button type="button" class="onglet actif" data-vue="actus" aria-pressed="true">Tableau de bord</button>
+        <button type="button" class="onglet" data-vue="sante" aria-pressed="false">Santé des sources <span id="badge-sante" class="pastille" hidden></span></button>
       </nav>
       <button type="button" id="theme" class="bouton-discret" title="Changer de thème">Thème : auto</button>
     </div>
-    <p id="genere" class="discret"></p>
   </header>
 
-  <main>
+  <main class="contenu">
     <noscript><p class="encart">Ce site a besoin de JavaScript pour afficher les actualités.</p></noscript>
-    <p id="erreur" class="encart encart-erreur" hidden></p>
-    <div id="alerte-sources" class="encart encart-erreur alerte-sources" role="status" hidden>
+    <p id="erreur" class="encart encart-critique" hidden></p>
+    <div id="alerte-sources" class="encart encart-critique alerte-sources" role="status" hidden>
       <span id="alerte-texte"></span>
-      <button type="button" id="alerte-voir" class="lien-lu">Voir la santé des sources</button>
+      <button type="button" id="alerte-voir" class="lien">Voir la santé des sources</button>
     </div>
 
     <section id="vue-actus">
-      <div class="bandeaux">
-        <section class="bandeau" aria-labelledby="t-top">
-          <h2 id="t-top">Top du jour</h2>
+      <!-- Indicateurs -->
+      <div class="kpis" id="kpis" aria-label="Indicateurs"></div>
+
+      <!-- Graphiques -->
+      <div class="grille-2">
+        <section class="panneau" aria-labelledby="t-volume">
+          <div class="panneau-tete">
+            <h2 id="t-volume">News par jour <span class="discret">· 14 derniers jours</span></h2>
+            <ul class="legende" id="legende"></ul>
+          </div>
+          <div class="graphe" id="graphe-volume"></div>
+          <details class="donnees"><summary>Voir les données</summary><div class="table-defile"><table class="table table-compacte" id="table-volume"></table></div></details>
+        </section>
+        <section class="panneau" aria-labelledby="t-sources">
+          <div class="panneau-tete">
+            <h2 id="t-sources">Par source <span class="discret">· 7 jours</span></h2>
+          </div>
+          <div id="barres-sources" class="barres-h"></div>
+        </section>
+      </div>
+
+      <div class="grille-2">
+        <section class="panneau" aria-labelledby="t-top">
+          <div class="panneau-tete"><h2 id="t-top">Top du jour <span class="discret">· 3 derniers jours</span></h2></div>
           <ol id="top" class="liste-courte"></ol>
         </section>
-        <section class="bandeau bandeau-regl" aria-labelledby="t-regl">
-          <h2 id="t-regl">À surveiller <span class="discret">(réglementaire, 30 j)</span></h2>
+        <section class="panneau panneau-regl" aria-labelledby="t-regl">
+          <div class="panneau-tete"><h2 id="t-regl">À surveiller <span class="discret">· réglementaire, 30 jours</span></h2></div>
           <ul id="surveiller" class="liste-courte"></ul>
         </section>
       </div>
 
-      <form id="filtres" class="filtres" role="search">
-        <input id="q" type="search" placeholder="Rechercher (titre, extrait, CVE…)" aria-label="Recherche plein texte">
-        <select id="f-source" aria-label="Source"><option value="">Toutes les sources</option></select>
-        <select id="f-fournisseur" aria-label="Fournisseur"><option value="">Tous les fournisseurs</option></select>
-        <select id="f-categorie" aria-label="Catégorie">
-          <option value="">Toutes les catégories</option>
-          <option value="reglementaire">Réglementaire</option>
-          <option value="avis_securite">Avis de sécurité</option>
-          <option value="menace">Menace</option>
-          <option value="produit">Produit</option>
-          <option value="autre">Autre</option>
-        </select>
-        <select id="f-periode" aria-label="Période">
-          <option value="1">24 heures</option>
-          <option value="7">7 jours</option>
-          <option value="30" selected>30 jours</option>
-          <option value="365">1 an</option>
-          <option value="">Tout</option>
-        </select>
-        <select id="tri" aria-label="Tri">
-          <option value="score">Tri : importance</option>
-          <option value="date">Tri : date</option>
-        </select>
-        <label class="case"><input id="f-nonlus" type="checkbox"> Non lus</label>
-      </form>
-      <p id="compteur" class="discret" aria-live="polite"></p>
-      <ul id="liste" class="liste"></ul>
-      <button type="button" id="plus" class="bouton" hidden>Afficher plus</button>
+      <!-- Fil de veille -->
+      <section class="panneau" aria-labelledby="t-fil">
+        <div class="panneau-tete">
+          <h2 id="t-fil">Fil de veille</h2>
+          <p id="compteur" class="discret" aria-live="polite"></p>
+        </div>
+        <form id="filtres" class="filtres" role="search">
+          <input id="q" type="search" placeholder="Rechercher (titre, extrait, CVE…)" aria-label="Recherche plein texte">
+          <select id="f-source" aria-label="Source"><option value="">Toutes les sources</option></select>
+          <select id="f-fournisseur" aria-label="Fournisseur"><option value="">Tous les fournisseurs</option></select>
+          <select id="f-categorie" aria-label="Catégorie"><option value="">Toutes les catégories</option></select>
+          <select id="f-periode" aria-label="Période">
+            <option value="1">24 heures</option>
+            <option value="7">7 jours</option>
+            <option value="30" selected>30 jours</option>
+            <option value="365">1 an</option>
+            <option value="">Tout</option>
+          </select>
+          <select id="tri" aria-label="Tri">
+            <option value="score">Tri : importance</option>
+            <option value="date">Tri : date</option>
+          </select>
+          <label class="case"><input id="f-nonlus" type="checkbox"> Non lus</label>
+        </form>
+        <div class="table-defile">
+          <table class="table table-fil">
+            <thead><tr>
+              <th scope="col" class="col-score">Score</th>
+              <th scope="col" class="col-date">Date</th>
+              <th scope="col">Titre</th>
+              <th scope="col" class="col-source">Source</th>
+              <th scope="col" class="col-cat">Catégorie</th>
+              <th scope="col" class="col-lu"><span class="sr">Lu</span></th>
+            </tr></thead>
+            <tbody id="liste"></tbody>
+          </table>
+        </div>
+        <button type="button" id="plus" class="bouton" hidden>Afficher plus</button>
+      </section>
     </section>
 
     <section id="vue-sante" hidden>
-      <h2>Santé des sources</h2>
-      <div class="table-defile">
-        <table class="table">
-          <thead><tr>
-            <th>Source</th><th>Statut</th><th>Dernière collecte réussie</th>
-            <th>Dernière publication</th><th>Items</th><th>Erreur</th>
-          </tr></thead>
-          <tbody id="sante"></tbody>
-        </table>
-      </div>
+      <div class="kpis" id="kpis-sante"></div>
+      <section class="panneau">
+        <div class="panneau-tete"><h2>Santé des sources</h2></div>
+        <div class="table-defile">
+          <table class="table">
+            <thead><tr>
+              <th scope="col">Source</th><th scope="col">Statut</th><th scope="col">Dernière collecte réussie</th>
+              <th scope="col">Dernière publication</th><th scope="col">Items</th><th scope="col">Erreur</th>
+            </tr></thead>
+            <tbody id="sante"></tbody>
+          </table>
+        </div>
+      </section>
     </section>
   </main>
+  <div id="infobulle" class="infobulle" role="tooltip" hidden></div>
 </body>
 </html>
