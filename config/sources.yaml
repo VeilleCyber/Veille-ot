@@ -7,6 +7,9 @@
 #   cisa_ics  : flux RSS CISA ICS (extraction des secteurs et du CVSS)
 #   csaf      : dépôt CSAF d'un fournisseur (changes.csv + documents JSON récents)
 #   kev       : catalogue CISA KEV (enrichissement, ne crée pas d'items)
+#   ransomware_live : API ransomware.live filtrée par secteur
+#   changement_page : détection de changement du texte d'une page (voir plus bas)
+#   liste_liens     : nouveaux liens d'une page qui liste des articles
 #
 # Options :
 #   actif: false            désactive la source sans la supprimer
@@ -127,12 +130,81 @@ sources:
     dernier_test: "2026-11-28"
     notes: "Flux RSS officiel trouvé via la balise <link rel=alternate> ; seulement 3 articles (analyses ransomware industriel trimestrielles)."
 
+  # ------------------------------------------------------------------ Pages sans flux (étape 4)
+  # changement_page : alerte quand le TEXTE de la zone `selecteur` change.
+  #   ignorer : motifs (regex) retirés de chaque ligne avant comparaison ; les lignes réduites
+  #             à une date sont toujours ignorées. seuil_caracteres : changement minimal.
+  # liste_liens : chaque nouveau lien correspondant à `selecteur` devient un item.
+  - id: anssi-nis2
+    nom: "ANSSI — Page NIS 2 (MesServicesCyber)"
+    type: changement_page
+    url: "https://messervices.cyber.gouv.fr/nis2"
+    selecteur: "main"
+    poids: 30
+    categorie: reglementaire
+    seuil_caracteres: 30
+    alerte_silence_jours: 7
+    dernier_test: "2026-11-28"
+    notes: "Page officielle ANSSI sur NIS 2, avec les exigences ReCyF. Accessible (contrairement à cyber.gouv.fr). robots.txt : autorisé. HTML brut variable à chaque requête, texte de <main> stable."
+
+  - id: anssi-recyf
+    nom: "ANSSI — Fiches pratiques ReCyF"
+    type: changement_page
+    url: "https://messervices.cyber.gouv.fr/guides/fiches-pratiques-recyf"
+    selecteur: "main"
+    poids: 30
+    categorie: reglementaire
+    alerte_silence_jours: 7
+    dernier_test: "2026-11-28"
+    notes: "Guide ReCyF : nouvelle fiche ou nouvelle version = changement."
+
+  - id: senat-loi-resilience
+    nom: "Sénat — Loi résilience / transposition NIS 2"
+    type: changement_page
+    url: "https://www.senat.fr/dossier-legislatif/pjl24-033.html"
+    selecteur: "main"
+    poids: 30
+    categorie: reglementaire
+    alerte_silence_jours: 7
+    dernier_test: "2026-11-28"
+    notes: "Dossier législatif du projet de loi de transposition (NIS 2, REC, DORA) : chaque étape (lecture, CMP, adoption, décision du Conseil constitutionnel) modifie la page. La date « Page mise à jour le » est ignorée."
+
+  - id: ce-nis2
+    nom: "Commission européenne — NIS2"
+    type: changement_page
+    url: "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive"
+    selecteur: "main"
+    poids: 20
+    categorie: reglementaire
+    alerte_silence_jours: 7
+    dernier_test: "2026-11-28"
+    notes: "Page politique NIS2 : lignes directrices, actes d'exécution, amendements, actualités liées."
+
+  - id: enisa-news
+    nom: "ENISA — Actualités"
+    type: liste_liens
+    url: "https://www.enisa.europa.eu/news"
+    selecteur: 'main a[href^="/news/"]'
+    poids: 15
+    categorie: menace
+    alerte_silence_jours: 60
+    dernier_test: "2026-11-28"
+    notes: "Pas de flux RSS : on suit les liens de la page d'actualités. Résumé = meta description de l'article."
+
+  - id: nozomi-blog
+    nom: "Nozomi Networks — Blog"
+    type: liste_liens
+    url: "https://www.nozominetworks.com/blog"
+    selecteur: 'a[href^="/blog/"]'
+    poids: 10
+    categorie: menace
+    alerte_silence_jours: 45
+    dernier_test: "2026-11-28"
+    notes: "Pas de flux RSS ; robots.txt autorise /blog (mais interdit /vulnerability-advisories/, non suivi)."
+
   # Claroty Team82 : NON INTÉGRÉE. Seul flux : « Disclosure Dashboard » (claroty.com/team82/
   #   disclosure-dashboard/feed) dont les titres ne sont que des n° de CVE, sans description,
   #   et dernière entrée en mars 2026. Le blog de recherche n'a pas de flux.
-  # Nozomi Networks : NON INTÉGRÉE. Aucun flux ; robots.txt interdit /vulnerability-advisories/.
-  #   Le blog pourrait être suivi par surveillance de page (étape 4).
-  # ENISA : NON INTÉGRÉE. Aucun flux RSS trouvé ; la page /news pourra être surveillée (étape 4).
   - id: ransomware-live
     nom: "ransomware.live — Victimes (eau / industrie)"
     type: ransomware_live

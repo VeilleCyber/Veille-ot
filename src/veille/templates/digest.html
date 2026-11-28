@@ -24,7 +24,7 @@
     <ul style="margin:6px 0 0;padding-left:18px;">
     {% for s in sources_ko %}
       <li>{{ s.nom }} :
-        {% if s.statut != "ok" %}{{ "collecte interdite" if s.statut == "interdit" else "en erreur" }}{% if s.erreur %} ({{ s.erreur }}){% endif %}{% endif %}
+        {% if s.statut != "ok" %}{{ {"interdit": "collecte interdite", "instable": "page instable"}.get(s.statut, "en erreur") }}{% if s.erreur %} ({{ s.erreur }}){% endif %}{% endif %}
         {% if s.muette %}rien de nouveau depuis {{ s.silence }} jours{% endif %}
         — dernière collecte réussie : {{ s.dernier_succes }}</li>
     {% endfor %}

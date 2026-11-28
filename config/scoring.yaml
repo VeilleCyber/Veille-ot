@@ -48,6 +48,7 @@ signaux:
     seuil: 7.0
     points: 10
   reglementaire: 50   # bonus pour tout item de catégorie « reglementaire »
+  changement_page: 60 # changement détecté sur une page surveillée (NIS2, ReCyF, loi…) : remonte en haut
 
 # Reclassement de catégorie selon le contenu (premier motif qui correspond).
 categories:

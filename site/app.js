@@ -191,7 +191,7 @@
       return el("tr", { class: s.muette ? "muette" : null },
         el("td", null, lienExterne(s.url, s.nom)),
         el("td", { class: ok ? "statut-ok" : "statut-ko" },
-          ok ? "OK" : (s.statut === "interdit" ? "Interdit (robots.txt)" : "Erreur"),
+          ok ? "OK" : ({ interdit: "Interdit (robots.txt)", instable: "Page instable" }[s.statut] || "Erreur"),
           s.muette ? el("div", { class: "discret" }, "Rien depuis " + s.alerte_silence_jours + " j") : null),
         el("td", null, s.dernier_succes ? date(s.dernier_succes, true) : "jamais"),
         el("td", null, s.derniere_publication ? date(s.derniere_publication) : "—"),

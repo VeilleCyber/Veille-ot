@@ -20,6 +20,7 @@ import yaml
 
 from . import store
 from .http import Client, CollecteInterdite
+from .pages import SURVEILLANCES, PageInstable
 from .parsers import PARSEURS, parse_kev
 from .scoring import Noteur
 
@@ -45,6 +46,7 @@ def collecter(maintenant: datetime) -> None:
     limite_age = maintenant - timedelta(days=int(params.get("age_max_jours", 180)))
     historique = store.charger(DATA / "items.json")
     sante = {s["id"]: s for s in store.charger(DATA / "health.json")}
+    memoire = store.charger(DATA / "pages.json") or {}  # état des pages surveillées
 
     for sid, src in sources.items():
         etat = sante.get(sid, {"id": sid})
@@ -61,14 +63,20 @@ def collecter(maintenant: datetime) -> None:
                 log.info("%s : %d CVE dans le catalogue", sid, len(kev["cves"]))
                 sante[sid] = etat
                 continue
-            items = PARSEURS[src["type"]](reponse.content, src, maintenant, client)
-            items = [i for i in items if datetime.fromisoformat(i["date_publication"]) >= limite_age]
+            if src["type"] in SURVEILLANCES:
+                items = SURVEILLANCES[src["type"]](reponse.content, src, maintenant, client, memoire)
+            else:
+                items = PARSEURS[src["type"]](reponse.content, src, maintenant, client)
+                items = [i for i in items if datetime.fromisoformat(i["date_publication"]) >= limite_age]
             historique, ajoutes = store.fusionner(historique, items, sources)
             etat.update({"statut": "ok", "erreur": None, "dernier_succes": maintenant.isoformat(),
                          "items_dans_flux": len(items), "nouveaux": ajoutes})
             log.info("%s : %d items dans le flux, %d nouveaux", sid, len(items), ajoutes)
         except CollecteInterdite as e:
             etat.update({"statut": "interdit", "erreur": str(e)})
+            log.warning("%s : %s", sid, e)
+        except PageInstable as e:
+            etat.update({"statut": "instable", "erreur": str(e)})
             log.warning("%s : %s", sid, e)
         except Exception as e:  # une source en échec n'arrête pas les autres
             etat.update({"statut": "erreur", "erreur": f"{type(e).__name__}: {e}"[:300]})
@@ -80,6 +88,7 @@ def collecter(maintenant: datetime) -> None:
     historique = store.archiver_si_necessaire(historique, DATA, maintenant)
     store.sauver(DATA / "items.json", sorted(historique, key=lambda i: i["date_publication"], reverse=True))
     store.sauver(DATA / "health.json", [sante[k] for k in sorted(sante) if k in sources])
+    store.sauver(DATA / "pages.json", {k: v for k, v in sorted(memoire.items()) if k in sources})
 
 
 def noter(maintenant: datetime, sauver: bool = True, items: list[dict] | None = None) -> list[dict]:
@@ -128,8 +137,12 @@ def etat_sources(params: dict, sources: dict, items: list[dict], maintenant: dat
         # Muette : aucune publication récente, ou plus de collecte réussie depuis le seuil.
         seuil = maintenant - timedelta(days=jours)
         succes = etat.get("dernier_succes")
-        etat["muette"] = (not dates or datetime.fromisoformat(max(dates)) < seuil
-                          or not succes or datetime.fromisoformat(succes) < seuil)
+        sans_succes = not succes or datetime.fromisoformat(succes) < seuil
+        if src.get("type") == "changement_page":
+            # Une page réglementaire peut rester stable des mois : seul l'échec de lecture compte.
+            etat["muette"] = sans_succes
+        else:
+            etat["muette"] = sans_succes or not dates or datetime.fromisoformat(max(dates)) < seuil
     return sante
 
 

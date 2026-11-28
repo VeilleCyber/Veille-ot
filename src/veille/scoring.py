@@ -48,6 +48,11 @@ class Noteur:
                 regles.append(f"fournisseur suivi {nom} (+{self.pts_fournisseur})")
                 break
 
+        if item.get("changement") and self.signaux.get("changement_page"):
+            pts = int(self.signaux["changement_page"])
+            base += pts
+            regles.append(f"changement de page surveillée (+{pts})")
+
         if item.get("kev") and self.signaux.get("kev"):
             base += int(self.signaux["kev"])
             regles.append(f"catalogue KEV (+{self.signaux['kev']})")

@@ -81,6 +81,17 @@ Aperçu local sans envoi : `$env:PYTHONPATH = "src"; py -m veille digest` → `b
 Autre fournisseur que Gmail : ajouter dans l'onglet *Variables* `SMTP_HOST` et `SMTP_PORT`
 (465 = SSL, 587 = STARTTLS).
 
+## Surveillance des pages sans flux
+
+- **changement_page** : seul le texte de la zone utile (`selecteur`, par défaut `<main>`) est
+  comparé, ce qui écarte scripts, jetons, menus et pied de page. Les lignes réduites à une date
+  (« Page mise à jour le … ») sont ignorées ; d'autres motifs peuvent l'être via `ignorer`.
+  Si un changement est vu, la page est relue 5 s plus tard : si les deux lectures diffèrent,
+  la source passe en « Page instable » (à corriger dans la config), sans fausse alerte.
+  L'item « Changement détecté » montre les lignes ajoutées / retirées et prend +60 au score.
+- **liste_liens** : chaque nouvel article devient un item (résumé = description de l'article).
+- Au premier passage, la référence est enregistrée dans `data/pages.json`, sans alerte.
+
 ## Option : bascule vers Cloudflare Pages
 
 Si un jour GitHub Pages ne convient plus : créer un projet Cloudflare Pages en
@@ -105,7 +116,10 @@ Le reste (collecte, données, site) ne change pas.
 | CISA KEV | Catalogue JSON | OK : marque « KEV » les items concernés (+40) |
 | Dragos | Flux RSS `blog.rss` | OK (peu d'articles) |
 | Claroty Team82 | Flux « disclosure dashboard » | Non retenu : titres = n° CVE seuls, figé depuis mars 2026 |
-| Nozomi Networks, ENISA | — | Pas de flux : à surveiller par page (étape 4) |
+| ENISA, Nozomi Networks | Suivi des nouveaux liens de la page actualités / blog | OK |
+| ANSSI NIS 2 et ReCyF | Détection de changement sur messervices.cyber.gouv.fr | OK |
+| Sénat (loi de transposition NIS 2) | Détection de changement du dossier législatif | OK |
+| Commission européenne NIS2 | Détection de changement | OK |
 | Victimes de ransomware | ransomware.live (API/RSS) | En attente de décision |
 
 Sécurité : voir [SECURITY.md](SECURITY.md).

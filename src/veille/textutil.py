@@ -39,6 +39,7 @@ def html_vers_texte(fragment: str | None, max_len: int = RESUME_MAX) -> str:
     # Supprime les caractères de contrôle (sauf espaces) et compacte les blancs.
     texte = "".join(c for c in texte if c.isprintable() or c.isspace())
     texte = re.sub(r"\s+", " ", texte).strip()
+    texte = re.sub(r" ([.,)])", r"\1", texte)  # espace laissée par le découpage des balises
     if len(texte) > max_len:
         texte = texte[: max_len - 1].rsplit(" ", 1)[0] + "…"
     return texte

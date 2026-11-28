@@ -4,7 +4,7 @@ VEILLE OT EAU — semaine du {{ debut }} au {{ fin }} ({{ nb_semaine }} news col
 {% if sources_ko -%}
 SOURCES EN ALERTE ({{ sources_ko|length }})
 {% for s in sources_ko -%}
-- {{ s.nom }} : {% if s.statut != "ok" %}{{ "collecte interdite" if s.statut == "interdit" else "en erreur" }}{% if s.erreur %} ({{ s.erreur }}){% endif %} {% endif %}{% if s.muette %}rien de nouveau depuis {{ s.silence }} jours {% endif %}— dernière collecte réussie : {{ s.dernier_succes }}
+- {{ s.nom }} : {% if s.statut != "ok" %}{{ {"interdit": "collecte interdite", "instable": "page instable"}.get(s.statut, "en erreur") }}{% if s.erreur %} ({{ s.erreur }}){% endif %} {% endif %}{% if s.muette %}rien de nouveau depuis {{ s.silence }} jours {% endif %}— dernière collecte réussie : {{ s.dernier_succes }}
 {% endfor %}
 {% endif -%}
 CHANGEMENTS RÉGLEMENTAIRES
