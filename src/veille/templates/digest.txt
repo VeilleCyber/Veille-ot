@@ -1,0 +1,27 @@
+VEILLE OT EAU — semaine du {{ debut }} au {{ fin }} ({{ nb_semaine }} news collectées)
+{% if url_site %}Site : {{ url_site }}
+{% endif %}
+{% if sources_ko -%}
+SOURCES EN ALERTE ({{ sources_ko|length }})
+{% for s in sources_ko -%}
+- {{ s.nom }} : {% if s.statut != "ok" %}{{ "collecte interdite" if s.statut == "interdit" else "en erreur" }}{% if s.erreur %} ({{ s.erreur }}){% endif %} {% endif %}{% if s.muette %}rien de nouveau depuis {{ s.silence }} jours {% endif %}— dernière collecte réussie : {{ s.dernier_succes }}
+{% endfor %}
+{% endif -%}
+CHANGEMENTS RÉGLEMENTAIRES
+{% for i in reglementaire -%}
+- {{ i.titre }} ({{ i.source }}, {{ i.date }})
+  {{ i.url or "" }}
+{% else -%}
+Aucun changement réglementaire détecté cette semaine.
+{% endfor %}
+TOP {{ top|length }} DE LA SEMAINE
+{% for i in top %}
+{{ loop.index }}. [{{ i.score }}] {{ i.titre }}
+   {{ i.source }} · {{ i.date }} · {{ i.categorie }}{% if i.kev %} · KEV{% endif %}{% if i.cvss is not none %} · CVSS {{ i.cvss }}{% endif %}
+{% if i.extrait %}   {{ i.extrait }}
+{% endif %}   {{ i.url or "" }}
+{% else %}
+Aucune news cette semaine.
+{% endfor %}
+--
+E-mail généré automatiquement à partir de sources publiques.

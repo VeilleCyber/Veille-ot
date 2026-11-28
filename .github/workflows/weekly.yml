@@ -1,0 +1,39 @@
+name: E-mail hebdomadaire
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # lundi 06:00 UTC = 7h (hiver) / 8h (été) à Paris
+  workflow_dispatch:       # envoi manuel (test)
+
+permissions: {}
+
+jobs:
+  digest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read       # lecture de data/ uniquement, aucun commit
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Dépendances (versions et hash verrouillés)
+        run: python -m pip install --require-hashes --no-deps -r requirements.lock
+
+      - name: Préparation et envoi du digest
+        env:
+          PYTHONPATH: src
+          # Secrets : jamais affichés (GitHub les masque aussi dans les logs).
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          # Facultatifs (variables de dépôt) pour un autre fournisseur que Gmail.
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          URL_SITE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python -m veille digest --envoyer

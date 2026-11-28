@@ -1,14 +1,16 @@
-"""Point d'entrée : python -m veille [collecter|noter|construire|tout]
+"""Point d'entrée : python -m veille [collecter|noter|construire|tout|digest]
 
   collecter   interroge chaque source, met à jour data/items.json et data/health.json
   noter       recalcule les scores (à refaire chaque jour : la fraîcheur évolue)
   construire  génère le site statique dans build/
   tout        les trois, dans l'ordre
+  digest      prépare l'e-mail hebdomadaire (aperçu dans build/) ; --envoyer pour l'envoyer
 """
 from __future__ import annotations
 
 import argparse
 import logging
+import os
 import shutil
 import sys
 from datetime import datetime, timedelta, timezone
@@ -80,15 +82,18 @@ def collecter(maintenant: datetime) -> None:
     store.sauver(DATA / "health.json", [sante[k] for k in sorted(sante) if k in sources])
 
 
-def noter(maintenant: datetime) -> None:
+def noter(maintenant: datetime, sauver: bool = True, items: list[dict] | None = None) -> list[dict]:
     _, sources, scoring_cfg = charger_config()
     noteur = Noteur(scoring_cfg, sources)
     kev = set(store.charger(DATA / "kev.json").get("cves", [])) if (DATA / "kev.json").exists() else set()
-    items = store.charger(DATA / "items.json")
+    if items is None:
+        items = store.charger(DATA / "items.json")
     for it in items:
         it["kev"] = bool(kev.intersection(it.get("cves", [])))
         noteur.noter(it, maintenant)
-    store.sauver(DATA / "items.json", items)
+    if sauver:
+        store.sauver(DATA / "items.json", items)
+    return items
 
 
 def construire(maintenant: datetime) -> None:
@@ -96,8 +101,22 @@ def construire(maintenant: datetime) -> None:
     if BUILD.exists():
         shutil.rmtree(BUILD)
     shutil.copytree(SITE, BUILD)
-    sante = store.charger(DATA / "health.json")
     items = store.charger(DATA / "items.json")
+    sante = etat_sources(params, sources, items, maintenant)
+    meta = {
+        "genere_le": maintenant.isoformat(),
+        "sources": {sid: s["nom"] for sid, s in sources.items()},
+        "alerte_silence_jours": int(params.get("alerte_silence_jours", 14)),
+    }
+    store.sauver(BUILD / "data" / "items.json", items)
+    store.sauver(BUILD / "data" / "health.json", sante)
+    store.sauver(BUILD / "data" / "meta.json", meta)
+    log.info("site généré dans %s", BUILD)
+
+
+def etat_sources(params: dict, sources: dict, items: list[dict], maintenant: datetime) -> list[dict]:
+    """État de santé de chaque source, avec le drapeau « muette »."""
+    sante = store.charger(DATA / "health.json")
     for etat in sante:
         src = sources.get(etat["id"], {})
         jours = int(src.get("alerte_silence_jours", params.get("alerte_silence_jours", 14)))
@@ -111,23 +130,38 @@ def construire(maintenant: datetime) -> None:
         succes = etat.get("dernier_succes")
         etat["muette"] = (not dates or datetime.fromisoformat(max(dates)) < seuil
                           or not succes or datetime.fromisoformat(succes) < seuil)
-    meta = {
-        "genere_le": maintenant.isoformat(),
-        "sources": {sid: s["nom"] for sid, s in sources.items()},
-        "alerte_silence_jours": int(params.get("alerte_silence_jours", 14)),
-    }
-    store.sauver(BUILD / "data" / "items.json", items)
-    store.sauver(BUILD / "data" / "health.json", sante)
-    store.sauver(BUILD / "data" / "meta.json", meta)
-    log.info("site généré dans %s", BUILD)
+    return sante
+
+
+def digest(maintenant: datetime, envoyer: bool) -> None:
+    """E-mail hebdomadaire. Sans --envoyer : écrit seulement un aperçu dans build/."""
+    from . import digest as dg
+
+    params, sources, _ = charger_config()
+    items = store.charger(DATA / "items.json")
+    noter(maintenant, sauver=False, items=items)
+    sante = etat_sources(params, sources, items, maintenant)
+    contenu = dg.preparer(items, sante, {sid: s["nom"] for sid, s in sources.items()}, maintenant,
+                          url_site=os.environ.get("URL_SITE", ""))
+    sujet, html, texte = dg.rendre(contenu)
+    BUILD.mkdir(exist_ok=True)
+    (BUILD / "digest.html").write_text(html, encoding="utf-8")
+    (BUILD / "digest.txt").write_text(texte, encoding="utf-8")
+    log.info("aperçu du digest : %s (%d items)", BUILD / "digest.html", len(contenu["top"]))
+    if envoyer:
+        dg.envoyer(sujet, html, texte)
 
 
 def main(argv=None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s", stream=sys.stdout)
     p = argparse.ArgumentParser(prog="veille")
-    p.add_argument("etape", choices=["collecter", "noter", "construire", "tout"])
+    p.add_argument("etape", choices=["collecter", "noter", "construire", "tout", "digest"])
+    p.add_argument("--envoyer", action="store_true", help="digest : envoie réellement l'e-mail")
     args = p.parse_args(argv)
     maintenant = datetime.now(timezone.utc).replace(microsecond=0)
+    if args.etape == "digest":
+        digest(maintenant, args.envoyer)
+        return 0
     if args.etape in ("collecter", "tout"):
         collecter(maintenant)
     if args.etape in ("noter", "tout"):

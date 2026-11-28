@@ -59,6 +59,28 @@ Puis ouvrir http://localhost:8765. Tests : `py -m pytest -q`.
 > Le site n'est pas indexé par les moteurs de recherche (`noindex`), mais son adresse est
 > publique : il ne contient que des informations publiques.
 
+## E-mail hebdomadaire
+
+Le workflow « E-mail hebdomadaire » (`weekly.yml`) part chaque lundi à 7h (8h en été) :
+top 10 de la semaine, changements réglementaires, sources en alerte. HTML + version texte.
+
+Aperçu local sans envoi : `$env:PYTHONPATH = "src"; py -m veille digest` → `build/digest.html`.
+
+**Configuration (une seule fois), avec une adresse Gmail dédiée :**
+1. Sur le compte Google de cette adresse, activer la **validation en deux étapes**
+   (https://myaccount.google.com/security) : obligatoire pour créer un mot de passe d'application.
+2. Créer un **mot de passe d'application** : https://myaccount.google.com/apppasswords,
+   nom « veille-ot ». Copier les 16 caractères (sans les espaces). Il ne sera plus jamais réaffiché.
+3. Sur GitHub : dépôt → *Settings* → *Secrets and variables* → *Actions* → *New repository secret*,
+   créer trois secrets :
+   - `SMTP_USER` : l'adresse Gmail dédiée (expéditeur) ;
+   - `SMTP_PASSWORD` : le mot de passe d'application ;
+   - `MAIL_TO` : l'adresse qui reçoit le digest (plusieurs possibles, séparées par des virgules).
+4. Tester : onglet *Actions* → « E-mail hebdomadaire » → *Run workflow*.
+
+Autre fournisseur que Gmail : ajouter dans l'onglet *Variables* `SMTP_HOST` et `SMTP_PORT`
+(465 = SSL, 587 = STARTTLS).
+
 ## Option : bascule vers Cloudflare Pages
 
 Si un jour GitHub Pages ne convient plus : créer un projet Cloudflare Pages en
