@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>OT Cybersecurity Blog: Threat Research and Guidance</title>
+    <link>https://www.dragos.com/blog</link>
+    <description>Read the Dragos blog for OT and xOT cybersecurity research, threat group analysis, ransomware trends, and practical guidance for industrial defenders.</description>
+    <language>en-US</language>
+    <lastBuildDate>Mon, 16 Nov 2026 14:00:00 GMT</lastBuildDate>
+    <atom:link href="https://www.dragos.com/blog.rss" type="application/rss+xml" rel="self" />
+    <item>
+      <title>Industrial Ransomware Analysis for Q3 2026</title>
+      <link>https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026</link>
+      <description>Industrial ransomware rose 11% in Q3 2026. Dragos breaks down the most active groups, top-targeted sectors, and the edge-device flaws behind them.</description>
+      <pubDate>Mon, 16 Nov 2026 14:00:00 GMT</pubDate>
+      <guid>https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026</guid>
+    </item>
+<item>
+      <title>Industrial Ransomware Analysis for Q2 2026</title>
+      <link>https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026</link>
+      <description>Read Dragos analysis of industrial ransomware in Q2 2026: active groups, most-targeted sectors and regions, and practical defenses for OT operators.</description>
+      <pubDate>Mon, 10 Aug 2026 12:00:00 GMT</pubDate>
+      <guid>https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026</guid>
+    </item>
+<item>
+      <title>Dragos Industrial Ransomware Analysis: Q3 2025</title>
+      <link>https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2025</link>
+      <description>Explore Dragos's Q3 2025 ransomware analysis for ICS/OT environments. Discover key trends, threat actors, and mitigation strategies for industrial networks.</description>
+      <pubDate>Tue, 09 Dec 2025 13:00:00 GMT</pubDate>
+      <guid>https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2025</guid>
+    </item>
+
+  </channel>
+</rss>

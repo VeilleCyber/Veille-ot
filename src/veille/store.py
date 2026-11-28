@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -46,6 +47,9 @@ def sauver(chemin: Path, donnees) -> None:
 
 
 def _titre_proche(a: str, b: str) -> bool:
+    # Des nombres différents (version, trimestre, date) = deux publications distinctes.
+    if re.findall(r"\d+", a) != re.findall(r"\d+", b):
+        return False
     return SequenceMatcher(None, a, b).ratio() >= SEUIL_TITRE_PROCHE
 
 

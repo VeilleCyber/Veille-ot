@@ -3,7 +3,10 @@
 # du score), catégorie par défaut, et la date du dernier test manuel.
 #
 # Types de collecte disponibles :
-#   rss  : flux RSS ou Atom (feedparser)
+#   rss       : flux RSS ou Atom (feedparser)
+#   cisa_ics  : flux RSS CISA ICS (extraction des secteurs et du CVSS)
+#   csaf      : dépôt CSAF d'un fournisseur (changes.csv + documents JSON récents)
+#   kev       : catalogue CISA KEV (enrichissement, ne crée pas d'items)
 #
 # Options :
 #   actif: false            désactive la source sans la supprimer
@@ -60,6 +63,79 @@ sources:
     alerte_silence_jours: 90   # publie rarement (~1 article/mois)
     dernier_test: "2026-11-28"
     notes: "Flux RSS WordPress trouvé (pas besoin de surveiller la page). 10 derniers articles, peu fréquents. robots.txt : autorisé."
+
+  # ------------------------------------------------------------------ Priorité 2 : fournisseurs
+  - id: siemens
+    nom: "Siemens ProductCERT"
+    type: rss
+    url: "https://cert-portal.siemens.com/productcert/rss/advisories.atom"
+    poids: 15
+    categorie: avis_securite
+    fournisseur: "Siemens"
+    dedupe_titres: false
+    dernier_test: "2026-11-28"
+    notes: "Flux Atom officiel (~2,2 Mo, tout l'historique). Une mise à jour d'avis garde la même URL : seule la 1re version est retenue. robots.txt : autorisé."
+
+  - id: schneider
+    nom: "Schneider Electric CPCERT"
+    type: csaf
+    url: "https://www.se.com/.well-known/csaf/changes.csv"
+    poids: 15
+    categorie: avis_securite
+    fournisseur: "Schneider Electric"
+    dedupe_titres: false
+    jours: 30            # documents modifiés depuis 30 jours
+    max_documents: 10    # au plus 10 téléchargements par jour
+    alerte_silence_jours: 45
+    dernier_test: "2026-11-28"
+    notes: "Pas de flux RSS ; dépôt CSAF officiel (provider-metadata.json). On lit changes.csv puis les documents récents. Donne le CVSS."
+
+  # Rockwell Automation : NON INTÉGRÉE. Testé le 2026-11-28 : 403 « Access Denied » (anti-robot
+  #   Akamai) sur toutes les pages, y compris robots.txt et .well-known/csaf. Couvert par CISA ICS.
+  # Hirschmann / Belden : NON INTÉGRÉE. Pas de flux ni de CSAF ; la page « security-assurance »
+  #   ne liste que des PDF, et aucun bulletin 2025-2026 n'y apparaît. Couvert par CISA ICS.
+  # Dell : NON INTÉGRÉE. 403 (anti-robot Akamai) sur la page des avis ; pas de CSAF trouvé.
+  #   Les avis Dell importants apparaissent dans les avis CERT-FR (règle fournisseur « Dell »).
+
+  # ------------------------------------------------------------------ Priorité 3 : menaces
+  - id: cisa-ics
+    nom: "CISA ICS Advisories"
+    type: cisa_ics
+    url: "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml"
+    poids: 20
+    categorie: avis_securite
+    dedupe_titres: false
+    dernier_test: "2026-11-28"
+    notes: "Flux RSS officiel (~1 Mo). Extrait : secteurs touchés (dont Water and Wastewater) + CVSS max. Relaie Rockwell, Hirschmann, Schneider, Siemens… Filet de sécurité supplémentaire : dépôt CSAF github.com/cisagov/CSAF (testé OK, non utilisé)."
+
+  - id: cisa-kev
+    nom: "CISA KEV (catalogue)"
+    type: kev
+    url: "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+    poids: 0
+    alerte_silence_jours: 21
+    dernier_test: "2026-11-28"
+    notes: "Catalogue JSON (~2 Mo). Pas d'items : sert à marquer « KEV » les items dont une CVE y figure (+40 au score)."
+
+  - id: dragos
+    nom: "Dragos — Blog"
+    type: rss
+    url: "https://www.dragos.com/blog.rss"
+    poids: 10
+    categorie: menace
+    alerte_silence_jours: 120
+    dernier_test: "2026-11-28"
+    notes: "Flux RSS officiel trouvé via la balise <link rel=alternate> ; seulement 3 articles (analyses ransomware industriel trimestrielles)."
+
+  # Claroty Team82 : NON INTÉGRÉE. Seul flux : « Disclosure Dashboard » (claroty.com/team82/
+  #   disclosure-dashboard/feed) dont les titres ne sont que des n° de CVE, sans description,
+  #   et dernière entrée en mars 2026. Le blog de recherche n'a pas de flux.
+  # Nozomi Networks : NON INTÉGRÉE. Aucun flux ; robots.txt interdit /vulnerability-advisories/.
+  #   Le blog pourrait être suivi par surveillance de page (étape 4).
+  # ENISA : NON INTÉGRÉE. Aucun flux RSS trouvé ; la page /news pourra être surveillée (étape 4).
+  # ransomware.live (victimes de ransomware) : NON INTÉGRÉE, en attente de ta décision :
+  #   API publique et flux RSS disponibles, mais conditions d'utilisation non trouvées, et les
+  #   données sont des revendications non vérifiées qui nomment des organisations.
 
   # ANSSI (cyber.gouv.fr) : NON INTÉGRÉE.
   # Testé le 2026-11-28 : le site est protégé par un anti-robot (Imperva/Incapsula) qui renvoie

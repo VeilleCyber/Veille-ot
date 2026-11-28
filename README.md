@@ -74,5 +74,16 @@ Le reste (collecte, données, site) ne change pas.
 | CERT-FR Alertes, Avis, Actualités | Flux RSS officiels (`cert.cyber.gouv.fr`) | OK |
 | ASTEE | Flux RSS WordPress `astee.org/feed/` | OK (pas besoin de surveiller la page) |
 | ANSSI `cyber.gouv.fr` | — | **Bloqué** par un anti-robot (Imperva) : non contourné |
+| Siemens ProductCERT | Flux Atom officiel | OK |
+| Schneider Electric | Dépôt CSAF officiel (`changes.csv` + JSON) | OK, avec CVSS |
+| Rockwell Automation | — | **Bloqué** (403 Akamai) ; couvert par CISA ICS |
+| Hirschmann / Belden | — | Pas de flux, page PDF non tenue à jour ; couvert par CISA ICS |
+| Dell | — | **Bloqué** (403 Akamai) ; repéré via les avis CERT-FR |
+| CISA ICS Advisories | Flux RSS officiel | OK : secteurs touchés + CVSS |
+| CISA KEV | Catalogue JSON | OK : marque « KEV » les items concernés (+40) |
+| Dragos | Flux RSS `blog.rss` | OK (peu d'articles) |
+| Claroty Team82 | Flux « disclosure dashboard » | Non retenu : titres = n° CVE seuls, figé depuis mars 2026 |
+| Nozomi Networks, ENISA | — | Pas de flux : à surveiller par page (étape 4) |
+| Victimes de ransomware | ransomware.live (API/RSS) | En attente de décision |
 
 Sécurité : voir [SECURITY.md](SECURITY.md).

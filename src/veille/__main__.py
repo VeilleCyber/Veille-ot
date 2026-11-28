@@ -18,7 +18,7 @@ import yaml
 
 from . import store
 from .http import Client, CollecteInterdite
-from .parsers import PARSEURS
+from .parsers import PARSEURS, parse_kev
 from .scoring import Noteur
 
 RACINE = Path(__file__).resolve().parents[2]
@@ -42,7 +42,7 @@ def collecter(maintenant: datetime) -> None:
     client = Client(params["user_agent"], params.get("timeout_s", 20))
     limite_age = maintenant - timedelta(days=int(params.get("age_max_jours", 180)))
     historique = store.charger(DATA / "items.json")
-    sante = {s["id"]: s for s in store.charger(DATA / "health.json")} if (DATA / "health.json").exists() else {}
+    sante = {s["id"]: s for s in store.charger(DATA / "health.json")}
 
     for sid, src in sources.items():
         etat = sante.get(sid, {"id": sid})
@@ -50,7 +50,16 @@ def collecter(maintenant: datetime) -> None:
                      "derniere_tentative": maintenant.isoformat()})
         try:
             reponse = client.get(src["url"])
-            items = PARSEURS[src["type"]](reponse.content, src, maintenant)
+            if src["type"] == "kev":  # catalogue d'enrichissement, pas d'items
+                kev = parse_kev(reponse.content)
+                store.sauver(DATA / "kev.json", kev)
+                etat.update({"statut": "ok", "erreur": None, "dernier_succes": maintenant.isoformat(),
+                             "items_dans_flux": len(kev["cves"]), "nouveaux": 0,
+                             "derniere_publication_flux": kev["date"]})
+                log.info("%s : %d CVE dans le catalogue", sid, len(kev["cves"]))
+                sante[sid] = etat
+                continue
+            items = PARSEURS[src["type"]](reponse.content, src, maintenant, client)
             items = [i for i in items if datetime.fromisoformat(i["date_publication"]) >= limite_age]
             historique, ajoutes = store.fusionner(historique, items, sources)
             etat.update({"statut": "ok", "erreur": None, "dernier_succes": maintenant.isoformat(),
@@ -74,7 +83,11 @@ def collecter(maintenant: datetime) -> None:
 def noter(maintenant: datetime) -> None:
     _, sources, scoring_cfg = charger_config()
     noteur = Noteur(scoring_cfg, sources)
-    items = [noteur.noter(i, maintenant) for i in store.charger(DATA / "items.json")]
+    kev = set(store.charger(DATA / "kev.json").get("cves", [])) if (DATA / "kev.json").exists() else set()
+    items = store.charger(DATA / "items.json")
+    for it in items:
+        it["kev"] = bool(kev.intersection(it.get("cves", [])))
+        noteur.noter(it, maintenant)
     store.sauver(DATA / "items.json", items)
 
 
@@ -89,6 +102,8 @@ def construire(maintenant: datetime) -> None:
         src = sources.get(etat["id"], {})
         jours = int(src.get("alerte_silence_jours", params.get("alerte_silence_jours", 14)))
         dates = [i["date_publication"] for i in items if i["source"] == etat["id"]]
+        if etat.get("derniere_publication_flux"):
+            dates.append(etat["derniere_publication_flux"])
         etat["derniere_publication"] = max(dates) if dates else None
         etat["alerte_silence_jours"] = jours
         # Muette : aucune publication récente, ou plus de collecte réussie depuis le seuil.

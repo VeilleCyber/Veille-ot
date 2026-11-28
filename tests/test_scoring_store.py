@@ -81,6 +81,13 @@ def test_dedup_url_et_titre():
     assert n == 1 and len(liste) == 1
 
 
+def test_titres_proches_mais_nombres_differents():
+    a = _item("Industrial Ransomware Analysis for Q3 2026", source="blog", url="https://ex.org/q3")
+    b = _item("Industrial Ransomware Analysis for Q2 2026", source="blog", url="https://ex.org/q2")
+    liste, n = fusionner([a], [b], SOURCES)
+    assert n == 1 and len(liste) == 2
+
+
 def test_pas_de_dedup_titre_si_desactive():
     a = _item("Multiples vulnérabilités dans Mitel (17 novembre 2026)", url="https://ex.org/1")
     b = _item("Multiples vulnérabilités dans Mitel (18 novembre 2026)", url="https://ex.org/2")
