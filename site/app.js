@@ -89,17 +89,19 @@
   }
 
   // ---------- onglets ----------
+  function afficherVue(vue) {
+    document.querySelectorAll(".onglet").forEach((o) => {
+      const actif = o.dataset.vue === vue;
+      o.classList.toggle("actif", actif);
+      o.setAttribute("aria-pressed", String(actif));
+      $("vue-" + o.dataset.vue).hidden = !actif;
+    });
+  }
   function initOnglets() {
     document.querySelectorAll(".onglet").forEach((b) => {
-      b.addEventListener("click", () => {
-        document.querySelectorAll(".onglet").forEach((o) => {
-          const actif = o === b;
-          o.classList.toggle("actif", actif);
-          o.setAttribute("aria-pressed", String(actif));
-          $("vue-" + o.dataset.vue).hidden = !actif;
-        });
-      });
+      b.addEventListener("click", () => afficherVue(b.dataset.vue));
     });
+    $("alerte-voir").addEventListener("click", () => afficherVue("sante"));
   }
 
   // ---------- liste ----------
@@ -184,9 +186,9 @@
 
   // ---------- santé ----------
   function afficherSante(sante) {
-    let muettes = 0;
+    const enAlerte = [];
     const lignes = sante.map((s) => {
-      if (s.muette || s.statut !== "ok") muettes++;
+      if (s.muette || s.statut !== "ok") enAlerte.push(s.nom);
       const ok = s.statut === "ok";
       return el("tr", { class: s.muette ? "muette" : null },
         el("td", null, lienExterne(s.url, s.nom)),
@@ -199,9 +201,12 @@
         el("td", null, s.erreur || ""));
     });
     $("sante").replaceChildren(...lignes);
-    if (muettes) {
-      $("badge-sante").textContent = String(muettes);
+    if (enAlerte.length) {
+      $("badge-sante").textContent = String(enAlerte.length);
       $("badge-sante").hidden = false;
+      $("alerte-texte").textContent = "⚠ " + enAlerte.length + " source(s) en alerte (erreur ou rien de nouveau) : "
+        + enAlerte.join(", ") + ".";
+      $("alerte-sources").hidden = false;
     }
   }
 

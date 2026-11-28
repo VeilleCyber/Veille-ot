@@ -1,34 +1,39 @@
 # Sécurité de l'outil
 
-Choix de conception, à relire si on modifie le projet.
+Choix de conception, à relire avant de modifier le projet.
 
 ## Contenu collecté = non fiable
-- Les extraits sont réduits à du **texte brut** à la collecte (BeautifulSoup, suppression de `script`, `style`, `iframe`…), tronqués, sans caractères de contrôle.
-- Seuls les liens `http(s)` sont gardés (`javascript:`, `data:`… rejetés), côté Python **et** côté navigateur.
-- Le site construit le DOM avec `createElement` + `textContent` : **aucun `innerHTML`**.
+- Extraits réduits à du **texte brut** à la collecte (BeautifulSoup, suppression de `script`, `style`, `iframe`…), tronqués, sans caractères de contrôle.
+- Liens `http(s)` uniquement (`javascript:`, `data:`… rejetés), côté Python **et** côté navigateur.
+- Site : DOM construit avec `createElement` + `textContent`, **aucun `innerHTML`**.
 - Liens externes en `target="_blank" rel="noopener noreferrer"`, `referrer` désactivé.
-- Politique CSP stricte : aucun script ni style en ligne, aucune ressource externe.
-- `noindex, nofollow` pour ne pas être indexé.
+- CSP stricte : aucun script ni style en ligne, aucune ressource externe. `noindex, nofollow`.
+- E-mail : gabarit Jinja2 avec échappement automatique.
+- ransomware.live : ni description (détails de données volées) ni lien vers le site de fuite `.onion`.
 
-## Collecte courtoise
-- User-Agent explicite, timeout, taille de réponse plafonnée, une requête par source et par jour.
-- `robots.txt` respecté ; une source qui interdit la collecte est marquée « Interdit », jamais contournée (cas de cyber.gouv.fr, protégé par un anti-robot).
+## Collecte courtoise et sûre
+- User-Agent explicite, timeout, taille de réponse plafonnée (5 Mo, y compris après décompression), une requête par source et par jour.
+- `robots.txt` respecté, revérifié si une redirection change d'hôte ; une source qui refuse est marquée « Interdit », jamais contournée (cas de cyber.gouv.fr, rockwellautomation.com, dell.com).
+- Redirection de https vers http refusée.
+- Uniquement des sources publiques ; aucune donnée d'employeur ou de client.
 
 ## GitHub Actions
-- `permissions: {}` par défaut, puis droits minimaux par job (`contents: write` pour la collecte, `pages: write` + `id-token: write` pour le déploiement).
-- Actions épinglées sur un **hash de commit** (le tag n'est qu'un commentaire).
-- Dépendances Python verrouillées avec hash (`requirements.lock`, `pip install --require-hashes`).
-- Aucun secret dans le dépôt ni dans les logs.
+- `permissions: {}` par défaut, droits minimaux par job : `contents: write` (collecte), `pages: write` + `id-token: write` (déploiement), `contents: read` (e-mail).
+- Collecte : le jeton git n'est pas laissé dans `.git/config` (`persist-credentials: false`) ; il n'est fourni qu'à l'étape de commit, en en-tête, sans écriture sur disque. Le code tiers (dépendances, collecte) ne peut donc pas pousser dans le dépôt.
+- Actions épinglées sur un **hash de commit** ; dépendances Python verrouillées avec hash (`requirements.lock`, `pip install --require-hashes`).
+- Tests exécutés avant chaque collecte : une configuration cassée ne publie rien.
+- Dependabot propose chaque mois les mises à jour (relues avant fusion).
 
 ## E-mail
-- Identifiants SMTP uniquement dans les secrets GitHub (`SMTP_USER`, `SMTP_PASSWORD`, `MAIL_TO`), passés en variables d'environnement à la seule étape d'envoi.
-- Mot de passe d'application dédié (révocable sans toucher au mot de passe du compte), sur une adresse dédiée à l'outil.
+- Identifiants SMTP uniquement dans les secrets GitHub, passés à la seule étape d'envoi.
+- Adresse dédiée à l'outil et **mot de passe d'application** révocable (le mot de passe du compte n'est jamais utilisé).
 - Connexion chiffrée vérifiée (SMTPS 465 ou STARTTLS, contexte TLS par défaut de Python).
-- Logs sans adresse ni mot de passe ; erreur d'authentification volontairement générique.
-- Destinataires validés (pas de retour à la ligne : pas d'injection d'en-têtes).
-- Gabarit HTML rendu avec l'échappement automatique de Jinja2 ; liens http(s) uniquement.
-- Le workflow hebdomadaire n'a que `contents: read` et ne garde pas le jeton git (`persist-credentials: false`).
+- Logs sans adresse ni mot de passe ; erreur d'authentification générique.
+- Destinataires validés (pas d'injection d'en-têtes).
 
 ## Données
-- Uniquement des sources publiques. Aucune donnée d'employeur ou de client.
 - L'état « lu / non lu » reste dans le `localStorage` du navigateur, jamais envoyé.
+- Le dépôt est public : n'y mettre aucune information non publique.
+
+## Signaler un problème
+Projet personnel : ouvrir une *issue* privée via *Security → Report a vulnerability* si l'option est activée, sinon contacter le propriétaire du dépôt.

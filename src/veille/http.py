@@ -44,6 +44,14 @@ class Client:
             raise CollecteInterdite(f"robots.txt interdit la collecte de {url}")
         r = self.session.get(url, timeout=self.timeout, stream=True)
         r.raise_for_status()
+        # Redirections : pas de passage de https à http, et robots.txt revérifié si l'hôte change.
+        depart, arrivee = urlsplit(url), urlsplit(r.url)
+        if depart.scheme == "https" and arrivee.scheme != "https":
+            r.close()
+            raise ValueError(f"redirection non chiffrée refusée vers {arrivee.netloc}")
+        if arrivee.netloc != depart.netloc and not self._robots_pour(r.url).can_fetch(self.user_agent, r.url):
+            r.close()
+            raise CollecteInterdite(f"robots.txt interdit la collecte de {r.url}")
         contenu = r.raw.read(TAILLE_MAX + 1, decode_content=True)
         if len(contenu) > TAILLE_MAX:
             raise ValueError("réponse trop volumineuse")

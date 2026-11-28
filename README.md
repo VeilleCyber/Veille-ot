@@ -17,6 +17,9 @@ build/                site généré (non versionné)
 .github/workflows/    daily.yml : collecte quotidienne + déploiement Pages
 ```
 
+**Mode d'emploi détaillé : [docs/GUIDE.md](docs/GUIDE.md)** (usage quotidien, réglage du score,
+ajout de sources, dépannage, maintenance).
+
 Chaque item affiche « Pourquoi ce score ? » : la liste des règles déclenchées. Pour affiner,
 modifier `config/scoring.yaml` (pas besoin de toucher au code), puis relancer le workflow.
 
