@@ -1,6 +1,6 @@
 {
  "anssi-nis2": {
-  "empreinte": "9075deba4e08377c05b09cd7c4eac07c3864c57c92d1efaa2dceed3348b7e237",
+  "empreinte": "76e494eb27beae68ed60180cc4f386b293664274c2b4d307efab7ae3896ba4d9",
   "lignes": [
    "Accueil",
    "Directive NIS 2",
@@ -82,7 +82,7 @@
    "systèmes d'information (ci-après, l’Agence) à titre purement informatif et indicatif, afin de faciliter la",
    "compréhension par l’écosystème du référentiel NIS 2 qu’elle a élaboré. Afficher la suite",
    "Le Référentiel Cyber France (ReCyF)",
-   "Télécharger ReCyf Télécharger le suivi des modifications Consulter les fiches pratiques ReCyF Comparaison entre référentiels d'exigence",
+   "Télécharger ReCyf Télécharger le suivi des modifications Consulter les fiches pratiques ReCyF Exporter le tableau Comparaison entre référentiels d'exigence",
    "Comparez les exigences issues du référentiel cyber français (ReCyF) applicables à NIS 2 à celles d'autres",
    "référentiels.",
    "EI",
@@ -1019,7 +1019,9 @@
    "Haut de page Comprendre",
    "Se familiariser avec la menace cyber.",
    "Ressources",
+   "Contenu",
    "Découvrir les risques cyber en 2mn",
+   "Contenu",
    "Découvrir les tendances de la menace",
    "Crise cyber",
    "Attaques par rançongiciels, tous concernés.",
@@ -1029,10 +1031,15 @@
    "Réduire les risques",
    "Mettez en place des mesures de sécurité adaptées.",
    "Ressources",
+   "Service",
    "Bénéficier d'un diagnostic cyber gratuit et accompagné",
+   "Service",
    "Cartographier son exposition sur internet",
+   "Service",
    "Auditer vos annuaires Active Directory",
+   "Service",
    "Poser une question technique",
+   "Contenu",
    "Recevoir l'actu quotidienne cyber (bientôt)",
    "Gestion des risques cyber",
    "La cybersécurité pour les TPE/PME en treize questions",
@@ -1048,6 +1055,7 @@
    "Réagir à un incident",
    "Agissez et signalez à l'ANSSI vos incidents de sécurité et sollicitez une assistance.",
    "Ressources",
+   "Service",
    "Faire une déclaration d'incident au CERT-FR",
    "Remédiation",
    "Cyberattaques et remédiation : les clés de décision",
@@ -1062,10 +1070,10 @@
    "à jour en conséquence.",
    "Consulter la FAQ"
   ],
-  "depuis": "2026-11-28T22:43:14+00:00"
+  "depuis": "2026-12-01T07:26:01+00:00"
  },
  "anssi-recyf": {
-  "empreinte": "4683b3f067734b4d9d8e44bf689d1c9dac7f1d0553d1137e5135b9cb837b1e80",
+  "empreinte": "25f9ff2c0e5c425773b6ee405a16a47ecbd94c72fa9a6393aef8c20da38e05ea",
   "lignes": [
    "Accueil",
    "Guides et ressources",
@@ -1073,21 +1081,23 @@
    "Gestion des risques cyber",
    "Fiches pratiques ReCyF",
    "TAGS Newsletter MesServicesCyber. Restez informé des nouveaux guides de l’ANSSI et autres actualités MesServicesCyber. S’abonner",
-   "Publié le 26 octobre 2026",
+   "Publié le 30 novembre 2026",
    "Présentation",
    "La collection de fiches « ReCyF en pratique » a pour objectif d’éclairer les principales mesures de gestion de risque issues du Référentiel Français de Cybersécurité (ReCyF). Elles s’adressent à un public technique chargé de la mise en œuvre de ces objectifs de sécurité au sein des entités concernées. Cet ensemble de fiches est organisé en cinq rubriques : Défense, Protection, Gouvernance, Résilience et Obligations NIS 2, les quatre premières constituant les piliers essentiels des mesures de gestion des risques.",
    "La fiche « Gestion des identités » , rubrique « Protection » , offre un éclairage sur le cas particulier des comptes partagés, les mécanismes d'authentification ou encore le cycle de vie des identités.",
    "La fiche « Architectures sécurisées » , rubrique « Protection » , revient notamment sur les modes de cloisonnement, le filtrage ou encore les accès distants.",
    "La fiche « Administration » , rubrique « Protection » , apporte des précisions sur les comptes d’administration et les ressources d’administration, leur maîtrise et leur protection, en lien direct avec la sécurité des SI.",
    "La fiche « Durcissement et sécurité des équipements » , rubrique « Protection » , propose des recommandations pour la protection des équipements informatiques qui présentent des risques d’exécution et de propagation de codes malveillants.",
-   "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Dans la même collection",
-   "Haut de page Renforcez gratuitement la cybersécurité de votre organisation",
+   "La fiche « Supervision de sécurité » , rubrique « Défense » aborde en premier lieu la construction progressive d’un système de supervision de sécurité, axée sur la performance de détection et la priorisation des indicateurs, des données et des règles de détection. La seconde partie propose des recommandations pour sécuriser ce système et maîtriser les risques liés aux interactions entre le SI de supervision et le SI supervisé.",
+   "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Défense - Supervision de sécurité Dans la même collection",
+   "Haut de page +0 organisations accompagnées 🚀",
+   "Renforcez gratuitement la cybersécurité de votre organisation",
    "58 mesures pour vous protéger des 5 risques cyber les plus courants",
    "Basées sur ReCyF et simplifiées pour faciliter votre démarche de mise en conformité NIS 2",
    "Évaluez votre progression et partagez vos résultats",
    "Je commence à sécuriser En savoir plus"
   ],
-  "depuis": "2026-11-28T22:43:14+00:00"
+  "depuis": "2026-12-01T07:26:01+00:00"
  },
  "ce-nis2": {
   "empreinte": "7faf5ed43fb3147bd2aa327dde68726d7aea2e4edbf5820de29c04e4955fa7ea",
@@ -1149,7 +1159,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-11-30T06:24:20+00:00"
+  "depuis": "2026-12-01T07:26:01+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1254,7 +1264,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-11-30T06:24:20+00:00"
+  "depuis": "2026-12-01T07:26:01+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "3c7f557ad0f42d5126671b64c864ad33f4109b2a0bcf3a5dbf5f9001604a1fb2",
