@@ -1159,7 +1159,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-01T07:26:01+00:00"
+  "depuis": "2026-12-02T07:27:02+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1207,6 +1207,7 @@
    "https://www.nozominetworks.com/blog/kataru-iot-malware-adopts-public-lpe-exploits",
    "https://www.nozominetworks.com/blog/major-power-outage-hits-spain-and-portugal-spotlight-on-critical-energy-infrastructure-vulnerabilities",
    "https://www.nozominetworks.com/blog/mapping-the-ransomware-landscape-summer-2025",
+   "https://www.nozominetworks.com/blog/mount-touch-root-privileged-code-execution-through-ntfs-3g-across-millions-of-devices",
    "https://www.nozominetworks.com/blog/nerc-cip-015-2-will-expand-insm-beyond-electronic-security-perimeter",
    "https://www.nozominetworks.com/blog/nerc-cip-015-in-practice-2-the-current-state-of-insm-in-utilities",
    "https://www.nozominetworks.com/blog/nerc-cip-015-in-practice-3-sensor-placement-and-data-feeds",
@@ -1264,7 +1265,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-01T07:26:01+00:00"
+  "depuis": "2026-12-02T07:27:02+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "3c7f557ad0f42d5126671b64c864ad33f4109b2a0bcf3a5dbf5f9001604a1fb2",
