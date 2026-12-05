@@ -1073,7 +1073,7 @@
   "depuis": "2026-12-01T07:26:01+00:00"
  },
  "anssi-recyf": {
-  "empreinte": "25f9ff2c0e5c425773b6ee405a16a47ecbd94c72fa9a6393aef8c20da38e05ea",
+  "empreinte": "2759a570e5ff666e6b74d706cff15e09ec29fa4b16ce7648eab83850cdd467b9",
   "lignes": [
    "Accueil",
    "Guides et ressources",
@@ -1092,15 +1092,16 @@
    "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Défense - Supervision de sécurité Dans la même collection",
    "Haut de page +0 organisations accompagnées 🚀",
    "Renforcez gratuitement la cybersécurité de votre organisation",
-   "58 mesures pour vous protéger des 5 risques cyber les plus courants",
-   "Basées sur ReCyF et simplifiées pour faciliter votre démarche de mise en conformité NIS 2",
-   "Évaluez votre progression et partagez vos résultats",
+   "58 mesures pour vous protéger des 5 risques cyber les plus courants.",
+   "Basées sur le Référentiel Cyber France (ReCyF).",
+   "Accompagnées d'explications pédagogiques et d’outils prêts à l’emploi.",
+   "Évaluez votre progression et partagez vos résultats.",
    "Je commence à sécuriser En savoir plus"
   ],
-  "depuis": "2026-12-01T07:26:01+00:00"
+  "depuis": "2026-12-05T06:07:32+00:00"
  },
  "ce-nis2": {
-  "empreinte": "7faf5ed43fb3147bd2aa327dde68726d7aea2e4edbf5820de29c04e4955fa7ea",
+  "empreinte": "3ece8e3c69ef045f6f08932fc802b115cd176ff322532aeb560155a781f9b05c",
   "lignes": [
    "The NIS2 Directive establishes a unified legal framework to uphold cybersecurity in 18 critical sectors across the EU. It also calls on Member States to define national cybersecurity strategies and collaborate with the EU for cross-border reaction and enforcement.",
    "Cybersecurity involves protecting network and information systems (NIS), their users, and other affected individuals from cyber incidents and threats. To respond to the increased exposure of Europe to cyber threats, Directive 2022/2555, also known as NIS2 , replaced its predecessor, Directive 2016/1148 or NIS1. NIS2 raises the EU common level of ambition on cyber-security, through a wider scope, clearer rules and stronger supervision tools. It requires Member States to enhance their cybersecurity capabilities , while introducing risk management measures and reporting requirements to entities from more sectors and setting up rules for cooperation, information sharing, supervision, and enforcement of cybersecurity measures.",
@@ -1126,13 +1127,13 @@
    "DigitalEU on X",
    "Latest News",
    "Digibyte",
+   "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU The Work Programme for the Digital Europe Programme (DIGITAL) 2025-2027, has been amended today to keep pace with Europe’s evolving digital priorities.",
+   "Digibyte",
    "First European standard published to support the Cyber Resilience Act On 18 November, the first European standard supporting the implementation of the Cyber Resilience Act (CRA) was published.",
    "Press release",
    "Commission invites feedback on deploying cellular-based dual-use drone detection capacity The European Commission has launched a call for expression of interest to gather information from Member States and relevant private-sector partners on the testing and deployment of cellular-based dual-use drone detection capabilities.",
    "Digibyte",
    "Digital Talent EU Days 2026: Building the skills for Europe's digital future Digital Talent EU Days 2026 will explore how Europe can close digital skills gaps and strengthen its competitiveness.",
-   "Digibyte",
-   "EU and Ukraine deepen cooperation on cyber security at 5th Cyber Dialogue On 9 October, the European Union and Ukraine held their 5th Cyber Dialogue, in Brussels.",
    "Browse Cybersecurity",
    "Related Content",
    "Big Picture",
@@ -1143,7 +1144,7 @@
    "NIS2 Directive transposition in EU countries The Commission, together with European Union Agency for Network and Information Security, works...",
    "Print as PDF"
   ],
-  "depuis": "2026-11-28T22:43:14+00:00"
+  "depuis": "2026-12-05T06:07:32+00:00"
  },
  "enisa-news": {
   "liens": [
@@ -1160,7 +1161,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-04T06:08:44+00:00"
+  "depuis": "2026-12-05T06:07:32+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1267,7 +1268,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-04T06:08:44+00:00"
+  "depuis": "2026-12-05T06:07:32+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "3c7f557ad0f42d5126671b64c864ad33f4109b2a0bcf3a5dbf5f9001604a1fb2",
