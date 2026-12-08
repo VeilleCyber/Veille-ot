@@ -1156,12 +1156,13 @@
    "https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience",
    "https://www.enisa.europa.eu/news/first-steps-forward-for-the-implementation-of-the-health-action-plan",
    "https://www.enisa.europa.eu/news/have-your-say-on-the-certification-of-eu-managed-security-services",
+   "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
    "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities",
    "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-07T06:24:17+00:00"
+  "depuis": "2026-12-08T06:08:56+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1232,6 +1233,7 @@
    "https://www.nozominetworks.com/blog/nozomi-networks-labs-takes-on-the-domotics-hackathon-at-the-armasuisse-cyber-defence-campus",
    "https://www.nozominetworks.com/blog/nozomi-networks-named-a-leader-in-2026-gartner-magic-quadrant-for-cps-protection-platforms-receives-highest-scores-across-all-critical-capabilities-use-cases",
    "https://www.nozominetworks.com/blog/nozomi-threat-intelligence-now-with-ai-powered-threat-detection-to-stop-emerging-threats",
+   "https://www.nozominetworks.com/blog/nsa-says-move-to-post-quantum-cryptography-now-heres-what-that-means-for-ot",
    "https://www.nozominetworks.com/blog/one-sdr-eight-antennas-building-our-own-web-controlled-antenna-multiplexer",
    "https://www.nozominetworks.com/blog/ot-cyber-risk-reality-check-what-cisos-need-to-know-to-protect-industrial-and-critical-infrastructure-operations",
    "https://www.nozominetworks.com/blog/ot-cybersecurity-risk-management-for-cisos",
@@ -1268,7 +1270,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-07T06:24:17+00:00"
+  "depuis": "2026-12-08T06:08:56+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "3c7f557ad0f42d5126671b64c864ad33f4109b2a0bcf3a5dbf5f9001604a1fb2",
