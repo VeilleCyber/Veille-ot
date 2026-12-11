@@ -1162,10 +1162,11 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-10T06:54:26+00:00"
+  "depuis": "2026-12-11T06:46:41+00:00"
  },
  "nozomi-blog": {
   "liens": [
+   "https://www.nozominetworks.com/blog/4-essential-benefits-of-ot-asset-inventory-management",
    "https://www.nozominetworks.com/blog/a-note-to-our-customers-and-partners-in-the-middle-east",
    "https://www.nozominetworks.com/blog/a-stunning-disguise-cling-malware-masquerades-as-google-",
    "https://www.nozominetworks.com/blog/ai-enabled-attacks-against-switzerland-what-agentic-tools-like-artex-mean-for-critical-infrastructure",
@@ -1270,10 +1271,10 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-10T06:54:26+00:00"
+  "depuis": "2026-12-11T06:46:41+00:00"
  },
  "senat-loi-resilience": {
-  "empreinte": "3c7f557ad0f42d5126671b64c864ad33f4109b2a0bcf3a5dbf5f9001604a1fb2",
+  "empreinte": "a4bdc223701a0319d85cdd1d5baeb2da8d2d8d3f5adc8ba451a269607d218cdf",
   "lignes": [
    "Accueil",
    "Travaux parlementaires",
@@ -1289,7 +1290,7 @@
    "Les étapes de la discussion",
    "Première lecture - Sénat 15 octobre 2024",
    "Première lecture - Assemblée nationale 13 mars 2025",
-   "CMP",
+   "CMP 10 décembre 2026",
    "Comprendre la procédure",
    "Dépôt au Sénat",
    "Texte n° 33 (2024-2025) de MM. Antoine ARMAND, ministre de l'économie, des finances et de l'industrie et Patrick HETZEL, ministre de l'enseignement supérieur et de la recherche, déposé au Sénat le 15 octobre 2024 - exposé des motifs - étude d'impact - avis du Conseil d'État",
@@ -1313,7 +1314,12 @@
    "Texte de la commission n° 1779 déposé le 10 septembre 2025",
    "Séance publique",
    "Texte n° 366 modifié par l'Assemblée nationale le 17 novembre 2026",
-   "Commission mixte paritaire",
+   "Commission mixte paritaire (accord)",
+   "Travaux de commission",
+   "Rapport n° 266 (2026-2027) de MM. Damien MICHALLET , sénateur et Éric BOTHOREL, député, fait au nom de la commission mixte paritaire, déposé le 10 décembre 2026 (ce document sera consultable en ligne prochainement) (numéro de dépôt à l'Assemblée Nationale : 3611)",
+   "Texte de la commission n° 267 (2026-2027) déposé le 10 décembre 2026",
+   "Séance publique",
+   "Discussion en séance publique le 15 décembre 2026",
    "Les thèmes associés à ce dossier",
    "Société",
    "Police et sécurité",
@@ -1327,6 +1333,6 @@
    "LinkedIn",
    "E-mail"
   ],
-  "depuis": "2026-11-28T22:43:14+00:00"
+  "depuis": "2026-12-11T06:46:41+00:00"
  }
 }
