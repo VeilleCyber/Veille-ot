@@ -1101,7 +1101,7 @@
   "depuis": "2026-12-05T06:07:32+00:00"
  },
  "ce-nis2": {
-  "empreinte": "3ece8e3c69ef045f6f08932fc802b115cd176ff322532aeb560155a781f9b05c",
+  "empreinte": "f94acbb8301c1a17f3cc4f676848fca36547e99f7376c2b3fbbfe942a4736540",
   "lignes": [
    "The NIS2 Directive establishes a unified legal framework to uphold cybersecurity in 18 critical sectors across the EU. It also calls on Member States to define national cybersecurity strategies and collaborate with the EU for cross-border reaction and enforcement.",
    "Cybersecurity involves protecting network and information systems (NIS), their users, and other affected individuals from cyber incidents and threats. To respond to the increased exposure of Europe to cyber threats, Directive 2022/2555, also known as NIS2 , replaced its predecessor, Directive 2016/1148 or NIS1. NIS2 raises the EU common level of ambition on cyber-security, through a wider scope, clearer rules and stronger supervision tools. It requires Member States to enhance their cybersecurity capabilities , while introducing risk management measures and reporting requirements to entities from more sectors and setting up rules for cooperation, information sharing, supervision, and enforcement of cybersecurity measures.",
@@ -1126,14 +1126,14 @@
    "DigitalEU on Instagram",
    "DigitalEU on X",
    "Latest News",
+   "Press release",
+   "Commission launches challenge on AI-powered cybersecurity The European Commission has launched an EU Grand Challenge to help scale European AI-powered cybersecurity solutions.",
+   "Press release",
+   "Commission welcomes political agreement on European Business Wallets The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets.",
    "Digibyte",
    "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU The Work Programme for the Digital Europe Programme (DIGITAL) 2025-2027, has been amended today to keep pace with Europe’s evolving digital priorities.",
    "Digibyte",
    "First European standard published to support the Cyber Resilience Act On 18 November, the first European standard supporting the implementation of the Cyber Resilience Act (CRA) was published.",
-   "Press release",
-   "Commission invites feedback on deploying cellular-based dual-use drone detection capacity The European Commission has launched a call for expression of interest to gather information from Member States and relevant private-sector partners on the testing and deployment of cellular-based dual-use drone detection capabilities.",
-   "Digibyte",
-   "Digital Talent EU Days 2026: Building the skills for Europe's digital future Digital Talent EU Days 2026 will explore how Europe can close digital skills gaps and strengthen its competitiveness.",
    "Browse Cybersecurity",
    "Related Content",
    "Big Picture",
@@ -1144,7 +1144,7 @@
    "NIS2 Directive transposition in EU countries The Commission, together with European Union Agency for Network and Information Security, works...",
    "Print as PDF"
   ],
-  "depuis": "2026-12-05T06:07:32+00:00"
+  "depuis": "2026-12-12T06:37:25+00:00"
  },
  "enisa-news": {
   "liens": [
@@ -1162,7 +1162,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-11T06:46:41+00:00"
+  "depuis": "2026-12-12T06:37:25+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1271,10 +1271,10 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-11T06:46:41+00:00"
+  "depuis": "2026-12-12T06:37:25+00:00"
  },
  "senat-loi-resilience": {
-  "empreinte": "a4bdc223701a0319d85cdd1d5baeb2da8d2d8d3f5adc8ba451a269607d218cdf",
+  "empreinte": "5d6a2359455a4c30cabb0b96f43c8bdc0a14c42ddcc5ce2c3e5a0f4107667fca",
   "lignes": [
    "Accueil",
    "Travaux parlementaires",
@@ -1316,7 +1316,7 @@
    "Texte n° 366 modifié par l'Assemblée nationale le 17 novembre 2026",
    "Commission mixte paritaire (accord)",
    "Travaux de commission",
-   "Rapport n° 266 (2026-2027) de MM. Damien MICHALLET , sénateur et Éric BOTHOREL, député, fait au nom de la commission mixte paritaire, déposé le 10 décembre 2026 (ce document sera consultable en ligne prochainement) (numéro de dépôt à l'Assemblée Nationale : 3611)",
+   "Rapport n° 266 (2026-2027) de MM. Damien MICHALLET , sénateur et Éric BOTHOREL, député, fait au nom de la commission mixte paritaire, déposé le 10 décembre 2026 (numéro de dépôt à l'Assemblée Nationale : 3611)",
    "Texte de la commission n° 267 (2026-2027) déposé le 10 décembre 2026",
    "Séance publique",
    "Discussion en séance publique le 15 décembre 2026",
@@ -1333,6 +1333,6 @@
    "LinkedIn",
    "E-mail"
   ],
-  "depuis": "2026-12-11T06:46:41+00:00"
+  "depuis": "2026-12-12T06:37:25+00:00"
  }
 }
