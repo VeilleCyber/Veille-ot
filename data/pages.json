@@ -1,6 +1,6 @@
 {
  "anssi-nis2": {
-  "empreinte": "76e494eb27beae68ed60180cc4f386b293664274c2b4d307efab7ae3896ba4d9",
+  "empreinte": "f33c603df31c3ac17620e1f8cf39bcd819c588df7dbd5fc468ff0bf83fb9adc3",
   "lignes": [
    "Accueil",
    "Directive NIS 2",
@@ -78,7 +78,7 @@
    "Accédez dès à présent au service de pré-enregistrement en ligne.",
    "Se déclarer Agir pour réduire les risques cyber",
    "Mettez en œuvre les exigences de sécurité issues de la directive pour réduire vos risques cyber et signalez à l’ANSSI vos incidents de sécurité.",
-   "Découvrir les solutions pour m'aider Programme d’accompagnement gratuit Rejoindre le parcours complet Le présent outil de comparaison de référentiels est mis à disposition par l’Agence nationale de la sécurité des",
+   "Découvrir les solutions pour m'aider Programme d’accompagnement gratuit Rejoindre le programme complet Le présent outil de comparaison de référentiels est mis à disposition par l’Agence nationale de la sécurité des",
    "systèmes d'information (ci-après, l’Agence) à titre purement informatif et indicatif, afin de faciliter la",
    "compréhension par l’écosystème du référentiel NIS 2 qu’elle a élaboré. Afficher la suite",
    "Le Référentiel Cyber France (ReCyF)",
@@ -1070,7 +1070,7 @@
    "à jour en conséquence.",
    "Consulter la FAQ"
   ],
-  "depuis": "2026-12-01T07:26:01+00:00"
+  "depuis": "2026-12-16T05:48:25+00:00"
  },
  "anssi-recyf": {
   "empreinte": "2759a570e5ff666e6b74d706cff15e09ec29fa4b16ce7648eab83850cdd467b9",
@@ -1162,7 +1162,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-15T06:45:37+00:00"
+  "depuis": "2026-12-16T05:48:25+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1271,10 +1271,10 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-15T06:45:37+00:00"
+  "depuis": "2026-12-16T05:48:25+00:00"
  },
  "senat-loi-resilience": {
-  "empreinte": "38cd807efb472b2b5d6dfb80cb57a3922fa5003baf6d9f75ef39f96723fb66c5",
+  "empreinte": "49a12321434eb58aafaf5b89e747f3628ee5d4bb48018191946698b29f7bd0ad",
   "lignes": [
    "Accueil",
    "Travaux parlementaires",
@@ -1319,7 +1319,10 @@
    "Rapport n° 266 (2026-2027) de MM. Damien MICHALLET , sénateur et Éric BOTHOREL, député, fait au nom de la commission mixte paritaire, déposé le 10 décembre 2026 (numéro de dépôt à l'Assemblée Nationale : 3611)",
    "Texte de la commission n° 267 (2026-2027) déposé le 10 décembre 2026",
    "Séance publique",
-   "Discussion en séance publique le 15 décembre 2026 Texte n° 406 adopté par l'Assemblée nationale le 14 décembre 2026",
+   "Amendements déposés sur le texte de la commission n° 267 (2026-2027) Amendements adoptés",
+   "Compte rendu analytique du 15 décembre 2026 - scrutins publics",
+   "Petite loi",
+   "Texte n° 406 adopté par l'Assemblée nationale le 14 décembre 2026",
    "Les thèmes associés à ce dossier",
    "Société",
    "Police et sécurité",
@@ -1333,6 +1336,6 @@
    "LinkedIn",
    "E-mail"
   ],
-  "depuis": "2026-12-15T06:45:37+00:00"
+  "depuis": "2026-12-16T05:48:25+00:00"
  }
 }
