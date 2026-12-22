@@ -1,6 +1,6 @@
 {
  "anssi-nis2": {
-  "empreinte": "1ee83ef362b174f7f83c4e032b16d8242056578537067a2123fd8db91628c184",
+  "empreinte": "142e3cbb30948e240eafd6dec9c99895102c8459c03d1634ec808f77641b11f9",
   "lignes": [
    "Accueil",
    "Directive NIS 2",
@@ -82,7 +82,7 @@
    "systèmes d'information (ci-après, l’Agence) à titre purement informatif et indicatif, afin de faciliter la",
    "compréhension par l’écosystème du référentiel NIS 2 qu’elle a élaboré. Afficher la suite",
    "Le Référentiel Cyber France (ReCyF)",
-   "Télécharger ReCyf Télécharger le suivi des modifications Consulter les fiches pratiques ReCyF Exporter le tableau Comparaison entre référentiels d'exigence",
+   "Télécharger ReCyf PDF - 965,8 ko Télécharger le suivi des modifications PDF - 1 383,4 ko Consulter les fiches pratiques ReCyF Exporter le tableau Comparaison entre référentiels d'exigence",
    "Comparez les exigences issues du référentiel cyber français (ReCyF) applicables à NIS 2 à celles d'autres",
    "référentiels.",
    "EI",
@@ -1050,18 +1050,18 @@
    "Service",
    "Faire une déclaration d'incident au CERT-FR",
    "Présentation de la directive NIS 2",
-   "Télécharger la présentation NIS 2 (PDF)",
-   "Télécharger la présentation NIS 2 (PPTX)",
+   "Télécharger la présentation NIS 2 (PDF) PDF - 12,0 Mo",
+   "Télécharger la présentation NIS 2 (PPTX) PPTX - 11,2 Mo",
    "Foire aux questions",
    "Certaines questions-réponses dépendent de l’issue du débat parlementaire et des consultations sur les textes",
    "réglementaires, dans le cadre du processus de transposition. Les questions-réponses de cette FAQ seront mises",
    "à jour en conséquence.",
    "Consulter la FAQ"
   ],
-  "depuis": "2026-12-19T05:42:34+00:00"
+  "depuis": "2026-12-22T05:54:42+00:00"
  },
  "anssi-recyf": {
-  "empreinte": "794cec92bf35967ad01b207eef2d2a522fc99c16646edf27bcfe7b0b5ab951f5",
+  "empreinte": "ab34ccf33d049077f5ab0ecbe791dd4f21cb2b04dda4565acae4597bdd60495f",
   "lignes": [
    "Accueil",
    "Guides et ressources",
@@ -1075,7 +1075,7 @@
    "Accompagnées d'explications pédagogiques et d’outils prêts à l’emploi.",
    "Évaluez votre progression et partagez vos résultats.",
    "Je commence à sécuriser En savoir plus TAGS Newsletter MesServicesCyber. Restez informé des nouveaux guides de l’ANSSI et autres actualités MesServicesCyber. S’abonner",
-   "Publié le 30 novembre 2026",
+   "Publié le 21 décembre 2026",
    "Présentation",
    "La collection de fiches « ReCyF en pratique » a pour objectif d’éclairer les principales mesures de gestion de risque issues du Référentiel Français de Cybersécurité (ReCyF). Elles s’adressent à un public technique chargé de la mise en œuvre de ces objectifs de sécurité au sein des entités concernées. Cet ensemble de fiches est organisé en cinq rubriques : Défense, Protection, Gouvernance, Résilience et Obligations NIS 2, les quatre premières constituant les piliers essentiels des mesures de gestion des risques.",
    "La fiche « Gestion des identités » , rubrique « Protection » , offre un éclairage sur le cas particulier des comptes partagés, les mécanismes d'authentification ou encore le cycle de vie des identités.",
@@ -1083,10 +1083,11 @@
    "La fiche « Administration » , rubrique « Protection » , apporte des précisions sur les comptes d’administration et les ressources d’administration, leur maîtrise et leur protection, en lien direct avec la sécurité des SI.",
    "La fiche « Durcissement et sécurité des équipements » , rubrique « Protection » , propose des recommandations pour la protection des équipements informatiques qui présentent des risques d’exécution et de propagation de codes malveillants.",
    "La fiche « Supervision de sécurité » , rubrique « Défense » aborde en premier lieu la construction progressive d’un système de supervision de sécurité, axée sur la performance de détection et la priorisation des indicateurs, des données et des règles de détection. La seconde partie propose des recommandations pour sécuriser ce système et maîtriser les risques liés aux interactions entre le SI de supervision et le SI supervisé.",
-   "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Défense - Supervision de sécurité Dans la même collection",
+   "La fiche « Gouvernance de la sécurité numérique » , rubrique « Défense » , accompagne la mise en place d'une gouvernance adaptée pour piloter efficacement la cybersécurité de vos systèmes d'information.",
+   "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Défense - Supervision de sécurité Défense - Gouvernance de la sécurité numérique Dans la même collection",
    "Haut de page"
   ],
-  "depuis": "2026-12-19T05:42:34+00:00"
+  "depuis": "2026-12-22T05:54:42+00:00"
  },
  "ce-nis2": {
   "empreinte": "f94acbb8301c1a17f3cc4f676848fca36547e99f7376c2b3fbbfe942a4736540",
@@ -1151,7 +1152,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-21T06:02:05+00:00"
+  "depuis": "2026-12-22T05:54:42+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1261,7 +1262,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-21T06:02:05+00:00"
+  "depuis": "2026-12-22T05:54:42+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "49a12321434eb58aafaf5b89e747f3628ee5d4bb48018191946698b29f7bd0ad",
