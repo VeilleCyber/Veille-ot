@@ -1,12 +1,12 @@
 {
  "anssi-nis2": {
-  "empreinte": "142e3cbb30948e240eafd6dec9c99895102c8459c03d1634ec808f77641b11f9",
+  "empreinte": "9ea736edaf0437094c9d31ef903ae07fcc4952031eec1d731fe3552c6428a119",
   "lignes": [
    "Accueil",
    "Directive NIS 2",
    "Directive NIS 2",
    "Préparez-vous et renforcez dès à présent le niveau de cyber­sécurité de votre organisation.",
-   "Pré-enregistrer mon entité Newsletter MesServicesCyber : Restez informé des dernières actualités de la directive NIS 2 et autres actualités. S’abonner",
+   "Pré-enregistrer mon entité Je commence à sécuriser Newsletter MesServicesCyber : Restez informé des dernières actualités de la directive NIS 2 et autres actualités. S’abonner",
    "Qu’est-ce que NIS 2 ?",
    "La directive NIS 2 permet d’élever le niveau global de cyber­sécurité par l’application de règles harmonisées",
    "et simplifiées. Face à une cyber­menace qui s’accroît, NIS 2 relève le défi d’une meilleure sécurisation des",
@@ -1058,10 +1058,10 @@
    "à jour en conséquence.",
    "Consulter la FAQ"
   ],
-  "depuis": "2026-12-22T05:54:42+00:00"
+  "depuis": "2026-12-23T05:54:13+00:00"
  },
  "anssi-recyf": {
-  "empreinte": "ab34ccf33d049077f5ab0ecbe791dd4f21cb2b04dda4565acae4597bdd60495f",
+  "empreinte": "7ecd6cf64c5733cc734cd22dc7bde03d63980432115d519c7695daa6ebc8d1fa",
   "lignes": [
    "Accueil",
    "Guides et ressources",
@@ -1083,11 +1083,53 @@
    "La fiche « Administration » , rubrique « Protection » , apporte des précisions sur les comptes d’administration et les ressources d’administration, leur maîtrise et leur protection, en lien direct avec la sécurité des SI.",
    "La fiche « Durcissement et sécurité des équipements » , rubrique « Protection » , propose des recommandations pour la protection des équipements informatiques qui présentent des risques d’exécution et de propagation de codes malveillants.",
    "La fiche « Supervision de sécurité » , rubrique « Défense » aborde en premier lieu la construction progressive d’un système de supervision de sécurité, axée sur la performance de détection et la priorisation des indicateurs, des données et des règles de détection. La seconde partie propose des recommandations pour sécuriser ce système et maîtriser les risques liés aux interactions entre le SI de supervision et le SI supervisé.",
-   "La fiche « Gouvernance de la sécurité numérique » , rubrique « Défense » , accompagne la mise en place d'une gouvernance adaptée pour piloter efficacement la cybersécurité de vos systèmes d'information.",
-   "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Défense - Supervision de sécurité Défense - Gouvernance de la sécurité numérique Dans la même collection",
+   "La fiche « Gouvernance de la sécurité numérique » , rubrique « Gouvernance » , accompagne la mise en place d'une gouvernance adaptée pour piloter efficacement la cybersécurité de vos systèmes d'information.",
+   "Protection - Gestion des identités Protection - Architectures sécurisées Protection - Administration Protection - Durcissement et sécurité des équipements Défense - Supervision de sécurité Gouvernance - Gouvernance de la sécurité numérique Dans la même collection",
+   "Gestion des risques cyber",
+   "L’homologation de sécurité des systèmes d’information",
+   "Gestion des risques cyber",
+   "Cybersecurity guide for digital start-ups",
+   "Gestion des risques cyber",
+   "L'investigation et la qualification d'incidents",
+   "Gestion des risques cyber",
+   "The security accreditation guide for information systems",
+   "Gestion des risques cyber",
+   "Guide de cybersécurité à l’usage des start-up du numérique",
+   "Gestion des risques cyber",
+   "Recommandations sur le nomadisme numérique",
+   "Gestion des risques cyber",
+   "Les Mesures Cyber Préventives Prioritaires",
+   "Gestion des risques cyber",
+   "La cybersécurité pour les TPE/PME en treize questions",
+   "Gestion des risques cyber",
+   "Cybersécurité : toutes les communes et intercommunalités sont concernées",
+   "Gestion des risques cyber",
+   "Sécurité numérique des collectivités territoriales : l’essentiel de la réglementation",
+   "Gestion des risques cyber",
+   "Maîtrise du risque numérique - l’atout confiance",
+   "Gestion des risques cyber",
+   "Controlling the digital risk - the trust advantage",
+   "Gestion des risques cyber",
+   "EBIOS Risk Manager – The method",
+   "Gestion des risques cyber",
+   "Best Practices for Business Travellers",
+   "Gestion des risques cyber",
+   "Bonnes pratiques à l’usage des professionnels en déplacement",
+   "Gestion des risques cyber",
+   "Cartographie du système d’information",
+   "Gestion des risques cyber",
+   "Mapping the information system",
+   "Gestion des risques cyber",
+   "La méthode EBIOS Risk Manager - Le guide",
+   "Gestion des risques cyber",
+   "Guideline for a healthy information system in 42 measures",
+   "Gestion des risques cyber",
+   "Guide d’hygiène informatique",
+   "Gestion des risques cyber",
+   "Externalisation et sécurité des systèmes d’information : un guide pour maîtriser les risques",
    "Haut de page"
   ],
-  "depuis": "2026-12-22T05:54:42+00:00"
+  "depuis": "2026-12-23T05:54:13+00:00"
  },
  "ce-nis2": {
   "empreinte": "f94acbb8301c1a17f3cc4f676848fca36547e99f7376c2b3fbbfe942a4736540",
@@ -1152,7 +1194,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-22T05:54:42+00:00"
+  "depuis": "2026-12-23T05:54:13+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1262,7 +1304,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-22T05:54:42+00:00"
+  "depuis": "2026-12-23T05:54:13+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "49a12321434eb58aafaf5b89e747f3628ee5d4bb48018191946698b29f7bd0ad",
