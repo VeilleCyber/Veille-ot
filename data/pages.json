@@ -1,12 +1,16 @@
 {
  "anssi-nis2": {
-  "empreinte": "9ea736edaf0437094c9d31ef903ae07fcc4952031eec1d731fe3552c6428a119",
+  "empreinte": "ccb72354abb20d93b812a59bd253ae389a15d5cfedbfa0bbc559c4ae864d82ca",
   "lignes": [
    "Accueil",
    "Directive NIS 2",
    "Directive NIS 2",
    "Préparez-vous et renforcez dès à présent le niveau de cyber­sécurité de votre organisation.",
    "Pré-enregistrer mon entité Je commence à sécuriser Newsletter MesServicesCyber : Restez informé des dernières actualités de la directive NIS 2 et autres actualités. S’abonner",
+   "Présentation NIS 2",
+   "Exigences et comparaison",
+   "Solutions pour vous accompagner",
+   "Documentation et FAQ",
    "Qu’est-ce que NIS 2 ?",
    "La directive NIS 2 permet d’élever le niveau global de cyber­sécurité par l’application de règles harmonisées",
    "et simplifiées. Face à une cyber­menace qui s’accroît, NIS 2 relève le défi d’une meilleure sécurisation des",
@@ -72,11 +76,12 @@
    "sanctions. La directive prévoit la capacité d’imposer, entre autres, des sanctions financières aux entités",
    "régulées. Ces sanctions, qui doivent être proportionnées au(x) manquement(s), pourront aller jusqu’à un",
    "pourcentage du chiffre d’affaires mondial des entités (2 % pour les EE et 1,4 % pour les EI).",
-   "Consulter les exigences applicables à NIS 2 Étape 1 : Savoir si votre entité est concernée",
+   "Consulter les exigences applicables à NIS 2 NIS 2 : Comment se lancer ?",
+   "1 Étape 1 : Savoir si votre entité est concernée",
    "Réalisez un test en ligne pour déterminer si votre entité est régulée par la directive NIS 2 et à quelle catégorie elle appartient.",
-   "Débuter le test Étape 2 : Enregistrer votre entité auprès de l'ANSSI",
+   "Débuter le test 2 Étape 2 : Enregistrer votre entité auprès de l'ANSSI",
    "Accédez dès à présent au service de pré-enregistrement en ligne.",
-   "Se déclarer Étape 3 : Agir pour réduire les risques cyber",
+   "Se déclarer 3 Étape 3 : Agir pour réduire les risques cyber",
    "Mettez en œuvre les exigences de sécurité issues de la directive pour réduire vos risques cyber et signalez à l’ANSSI vos incidents de sécurité.",
    "Découvrir les solutions pour m'aider Programme d’accompagnement gratuit Rejoindre le programme complet Le présent outil de comparaison de référentiels est mis à disposition par l’Agence nationale de la sécurité des",
    "systèmes d'information (ci-après, l’Agence) à titre purement informatif et indicatif, afin de faciliter la",
@@ -1016,7 +1021,7 @@
    "Supervision de la sécurité",
    "20.6-EE",
    "Les données de supervision et les événements de sécurité sont protégés d’un incident les rendant inexploitables (par exemple : le stockage hors-ligne pour répondre à un incident de type rançongiciel).",
-   "Haut de page Comprendre",
+   "Haut de page Comprendre Se déclarer Réduire les risques Se préparer Réagir à un incident Comprendre",
    "Se familiariser avec la menace cyber.",
    "Ressources",
    "Contenu",
@@ -1058,10 +1063,10 @@
    "à jour en conséquence.",
    "Consulter la FAQ"
   ],
-  "depuis": "2026-12-23T05:54:13+00:00"
+  "depuis": "2026-12-24T05:55:35+00:00"
  },
  "anssi-recyf": {
-  "empreinte": "7ecd6cf64c5733cc734cd22dc7bde03d63980432115d519c7695daa6ebc8d1fa",
+  "empreinte": "2b9e2a32190e30e98022ab1d3c65a588646cf5c99a50f3f25674ec83b40b4cb6",
   "lignes": [
    "Accueil",
    "Guides et ressources",
@@ -1074,7 +1079,11 @@
    "Basées sur le Référentiel Cyber France (ReCyF).",
    "Accompagnées d'explications pédagogiques et d’outils prêts à l’emploi.",
    "Évaluez votre progression et partagez vos résultats.",
-   "Je commence à sécuriser En savoir plus TAGS Newsletter MesServicesCyber. Restez informé des nouveaux guides de l’ANSSI et autres actualités MesServicesCyber. S’abonner",
+   "Je commence à sécuriser En savoir plus Présentation",
+   "Dans la même collection",
+   "Présentation",
+   "Dans la même collection",
+   "TAGS Newsletter MesServicesCyber. Restez informé des nouveaux guides de l’ANSSI et autres actualités MesServicesCyber. S’abonner",
    "Publié le 21 décembre 2026",
    "Présentation",
    "La collection de fiches « ReCyF en pratique » a pour objectif d’éclairer les principales mesures de gestion de risque issues du Référentiel Français de Cybersécurité (ReCyF). Elles s’adressent à un public technique chargé de la mise en œuvre de ces objectifs de sécurité au sein des entités concernées. Cet ensemble de fiches est organisé en cinq rubriques : Défense, Protection, Gouvernance, Résilience et Obligations NIS 2, les quatre premières constituant les piliers essentiels des mesures de gestion des risques.",
@@ -1129,7 +1138,7 @@
    "Externalisation et sécurité des systèmes d’information : un guide pour maîtriser les risques",
    "Haut de page"
   ],
-  "depuis": "2026-12-23T05:54:13+00:00"
+  "depuis": "2026-12-24T05:55:35+00:00"
  },
  "ce-nis2": {
   "empreinte": "f94acbb8301c1a17f3cc4f676848fca36547e99f7376c2b3fbbfe942a4736540",
@@ -1194,7 +1203,7 @@
    "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
    "https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched"
   ],
-  "depuis": "2026-12-23T05:54:13+00:00"
+  "depuis": "2026-12-24T05:55:35+00:00"
  },
  "nozomi-blog": {
   "liens": [
@@ -1304,7 +1313,7 @@
    "https://www.nozominetworks.com/blog/zero-trust-in-ot-why-its-been-hard-and-why-new-cisa-guidance-changes-everything",
    "https://www.nozominetworks.com/blog/zionsiphon-why-ot-threat-claims-need-technical-and-operational-scrutiny"
   ],
-  "depuis": "2026-12-23T05:54:13+00:00"
+  "depuis": "2026-12-24T05:55:35+00:00"
  },
  "senat-loi-resilience": {
   "empreinte": "49a12321434eb58aafaf5b89e747f3628ee5d4bb48018191946698b29f7bd0ad",
