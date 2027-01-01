@@ -1,5 +1,25 @@
 [
  {
+  "id": "7d2529b83afd1748",
+  "source": "ransomware-live",
+  "fournisseur": null,
+  "titre": "Ransomware : Yingli Green Energy Spain, S.L.U revendiqué par osiris (ES)",
+  "url": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz",
+  "date_publication": "2027-01-01T00:00:00+00:00",
+  "date_collecte": "2027-01-01T13:36:48+00:00",
+  "categorie": "menace",
+  "resume_source": "Revendication non vérifiée publiée par le groupe osiris. Secteur : Energy & Utilities. Pays : ES.",
+  "cves": [],
+  "cvss": null,
+  "kev": false,
+  "score": 19,
+  "regles": [
+   "source ransomware.live — Victimes (eau / industrie) (+5)",
+   "mot-clé ransomware (+15)",
+   "fraîcheur ×0.96 (1 j)"
+  ]
+ },
+ {
   "id": "8f385e834e43289e",
   "source": "ransomware-live",
   "fournisseur": null,
@@ -12,11 +32,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.99 (0 j)"
+   "fraîcheur ×0.92 (1 j)"
   ]
  },
  {
@@ -32,11 +52,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 19,
+  "score": 18,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.96 (1 j)"
+   "fraîcheur ×0.89 (2 j)"
   ]
  },
  {
@@ -52,11 +72,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 19,
+  "score": 18,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.96 (1 j)"
+   "fraîcheur ×0.89 (2 j)"
   ]
  },
  {
@@ -72,11 +92,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 19,
+  "score": 18,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.95 (1 j)"
+   "fraîcheur ×0.89 (2 j)"
   ]
  },
  {
@@ -95,7 +115,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.90 (2 j)"
+   "fraîcheur ×0.84 (3 j)"
   ]
  },
  {
@@ -114,7 +134,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.90 (2 j)"
+   "fraîcheur ×0.84 (3 j)"
   ]
  },
  {
@@ -133,7 +153,7 @@
   "score": 13,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.90 (2 j)"
+   "fraîcheur ×0.84 (3 j)"
   ]
  },
  {
@@ -149,11 +169,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 27,
+  "score": 25,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.90 (2 j)"
+   "fraîcheur ×0.84 (3 j)"
   ]
  },
  {
@@ -169,11 +189,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 27,
+  "score": 25,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.90 (2 j)"
+   "fraîcheur ×0.84 (3 j)"
   ]
  },
  {
@@ -189,11 +209,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 18,
+  "score": 17,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.89 (2 j)"
+   "fraîcheur ×0.83 (3 j)"
   ]
  },
  {
@@ -209,11 +229,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 18,
+  "score": 16,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.88 (2 j)"
+   "fraîcheur ×0.82 (3 j)"
   ]
  },
  {
@@ -229,12 +249,12 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 24,
+  "score": 23,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé eau (+8)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.87 (2 j)"
+   "fraîcheur ×0.81 (3 j)"
   ]
  },
  {
@@ -250,11 +270,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 17,
+  "score": 16,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.87 (2 j)"
+   "fraîcheur ×0.81 (3 j)"
   ]
  },
  {
@@ -270,11 +290,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 17,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.83 (3 j)"
+   "fraîcheur ×0.77 (4 j)"
   ]
  },
  {
@@ -290,11 +310,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 17,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.83 (3 j)"
+   "fraîcheur ×0.77 (4 j)"
   ]
  },
  {
@@ -310,11 +330,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 17,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.83 (3 j)"
+   "fraîcheur ×0.77 (4 j)"
   ]
  },
  {
@@ -330,11 +350,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 17,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.83 (3 j)"
+   "fraîcheur ×0.77 (4 j)"
   ]
  },
  {
@@ -350,11 +370,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 17,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.83 (3 j)"
+   "fraîcheur ×0.77 (4 j)"
   ]
  },
  {
@@ -370,11 +390,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.81 (3 j)"
+   "fraîcheur ×0.76 (4 j)"
   ]
  },
  {
@@ -390,11 +410,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.81 (3 j)"
+   "fraîcheur ×0.75 (4 j)"
   ]
  },
  {
@@ -410,10 +430,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.78 (4 j)"
+   "fraîcheur ×0.73 (5 j)"
   ]
  },
  {
@@ -429,10 +449,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.78 (4 j)"
+   "fraîcheur ×0.73 (5 j)"
   ]
  },
  {
@@ -448,10 +468,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.78 (4 j)"
+   "fraîcheur ×0.73 (5 j)"
   ]
  },
  {
@@ -467,11 +487,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.78 (4 j)"
+   "fraîcheur ×0.73 (5 j)"
   ]
  },
  {
@@ -487,11 +507,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.78 (4 j)"
+   "fraîcheur ×0.73 (5 j)"
   ]
  },
  {
@@ -507,11 +527,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.78 (4 j)"
+   "fraîcheur ×0.73 (5 j)"
   ]
  },
  {
@@ -527,11 +547,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.76 (4 j)"
+   "fraîcheur ×0.71 (5 j)"
   ]
  },
  {
@@ -547,11 +567,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.75 (4 j)"
+   "fraîcheur ×0.70 (5 j)"
   ]
  },
  {
@@ -567,11 +587,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.75 (4 j)"
+   "fraîcheur ×0.70 (5 j)"
   ]
  },
  {
@@ -587,11 +607,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.75 (4 j)"
+   "fraîcheur ×0.70 (5 j)"
   ]
  },
  {
@@ -607,11 +627,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.75 (4 j)"
+   "fraîcheur ×0.70 (5 j)"
   ]
  },
  {
@@ -627,11 +647,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.73 (4 j)"
+   "fraîcheur ×0.68 (5 j)"
   ]
  },
  {
@@ -647,11 +667,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.73 (5 j)"
+   "fraîcheur ×0.68 (6 j)"
   ]
  },
  {
@@ -667,11 +687,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.73 (5 j)"
+   "fraîcheur ×0.68 (6 j)"
   ]
  },
  {
@@ -687,11 +707,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.72 (5 j)"
+   "fraîcheur ×0.67 (6 j)"
   ]
  },
  {
@@ -707,11 +727,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.72 (5 j)"
+   "fraîcheur ×0.67 (6 j)"
   ]
  },
  {
@@ -727,11 +747,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.70 (5 j)"
+   "fraîcheur ×0.66 (6 j)"
   ]
  },
  {
@@ -747,11 +767,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.70 (5 j)"
+   "fraîcheur ×0.66 (6 j)"
   ]
  },
  {
@@ -767,11 +787,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.70 (5 j)"
+   "fraîcheur ×0.65 (6 j)"
   ]
  },
  {
@@ -787,11 +807,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.70 (5 j)"
+   "fraîcheur ×0.65 (6 j)"
   ]
  },
  {
@@ -807,11 +827,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.70 (5 j)"
+   "fraîcheur ×0.65 (6 j)"
   ]
  },
  {
@@ -827,11 +847,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 14,
+  "score": 13,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.68 (6 j)"
+   "fraîcheur ×0.63 (7 j)"
   ]
  },
  {
@@ -847,11 +867,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.67 (6 j)"
+   "fraîcheur ×0.62 (7 j)"
   ]
  },
  {
@@ -867,11 +887,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.66 (6 j)"
+   "fraîcheur ×0.62 (7 j)"
   ]
  },
  {
@@ -887,11 +907,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.66 (6 j)"
+   "fraîcheur ×0.62 (7 j)"
   ]
  },
  {
@@ -907,11 +927,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.65 (6 j)"
+   "fraîcheur ×0.60 (7 j)"
   ]
  },
  {
@@ -927,11 +947,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.64 (7 j)"
+   "fraîcheur ×0.59 (8 j)"
   ]
  },
  {
@@ -947,11 +967,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.64 (7 j)"
+   "fraîcheur ×0.59 (8 j)"
   ]
  },
  {
@@ -967,11 +987,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.64 (7 j)"
+   "fraîcheur ×0.59 (8 j)"
   ]
  },
  {
@@ -991,7 +1011,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.62 (7 j)"
+   "fraîcheur ×0.58 (8 j)"
   ]
  },
  {
@@ -1007,10 +1027,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 18,
+  "score": 17,
   "regles": [
    "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1026,10 +1046,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1045,11 +1065,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1065,11 +1085,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1085,11 +1105,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1105,11 +1125,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1125,11 +1145,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.59 (8 j)"
+   "fraîcheur ×0.55 (9 j)"
   ]
  },
  {
@@ -1145,11 +1165,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.58 (8 j)"
+   "fraîcheur ×0.54 (9 j)"
   ]
  },
  {
@@ -1168,7 +1188,7 @@
   "score": 8,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.52 (10 j)"
   ]
  },
  {
@@ -1187,7 +1207,7 @@
   "score": 8,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.52 (10 j)"
   ]
  },
  {
@@ -1203,11 +1223,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.52 (10 j)"
   ]
  },
  {
@@ -1223,11 +1243,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.52 (10 j)"
   ]
  },
  {
@@ -1243,11 +1263,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.52 (10 j)"
   ]
  },
  {
@@ -1263,11 +1283,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1283,11 +1303,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1303,11 +1323,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1323,11 +1343,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1343,11 +1363,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1363,11 +1383,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1383,11 +1403,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1403,11 +1423,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.55 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1423,11 +1443,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.54 (9 j)"
+   "fraîcheur ×0.51 (10 j)"
   ]
  },
  {
@@ -1443,11 +1463,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.53 (9 j)"
+   "fraîcheur ×0.49 (10 j)"
   ]
  },
  {
@@ -1463,11 +1483,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.53 (9 j)"
+   "fraîcheur ×0.49 (10 j)"
   ]
  },
  {
@@ -1483,10 +1503,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.52 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1502,10 +1522,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.52 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1521,10 +1541,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.52 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1540,10 +1560,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.52 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1563,7 +1583,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.52 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1583,7 +1603,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.51 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1603,7 +1623,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.51 (10 j)"
+   "fraîcheur ×0.48 (11 j)"
   ]
  },
  {
@@ -1619,11 +1639,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.51 (10 j)"
+   "fraîcheur ×0.47 (11 j)"
   ]
  },
  {
@@ -1639,11 +1659,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.51 (10 j)"
+   "fraîcheur ×0.47 (11 j)"
   ]
  },
  {
@@ -1659,11 +1679,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.50 (10 j)"
+   "fraîcheur ×0.47 (11 j)"
   ]
  },
  {
@@ -1679,11 +1699,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.48 (11 j)"
+   "fraîcheur ×0.45 (12 j)"
   ]
  },
  {
@@ -1703,7 +1723,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.47 (11 j)"
+   "fraîcheur ×0.44 (12 j)"
   ]
  },
  {
@@ -1719,11 +1739,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.45 (12 j)"
+   "fraîcheur ×0.42 (13 j)"
   ]
  },
  {
@@ -1739,11 +1759,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.45 (12 j)"
+   "fraîcheur ×0.42 (13 j)"
   ]
  },
  {
@@ -1759,11 +1779,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.45 (12 j)"
+   "fraîcheur ×0.42 (13 j)"
   ]
  },
  {
@@ -1779,11 +1799,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.44 (12 j)"
+   "fraîcheur ×0.41 (13 j)"
   ]
  },
  {
@@ -1799,11 +1819,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.43 (12 j)"
+   "fraîcheur ×0.40 (13 j)"
   ]
  },
  {
@@ -1819,11 +1839,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.43 (12 j)"
+   "fraîcheur ×0.40 (13 j)"
   ]
  },
  {
@@ -1839,11 +1859,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source ENISA — Actualités (+15)",
    "mot-clé cybersécurité (+5)",
-   "fraîcheur ×0.43 (12 j)"
+   "fraîcheur ×0.40 (13 j)"
   ]
  },
  {
@@ -1861,7 +1881,7 @@
   ],
   "cvss": 9.8,
   "kev": true,
-  "score": 48,
+  "score": 45,
   "regles": [
    "source Schneider Electric CPCERT (+15)",
    "mot-clé exploitation active (+15)",
@@ -1869,7 +1889,7 @@
    "fournisseur suivi Schneider Electric (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.42 (13 j)"
+   "fraîcheur ×0.39 (14 j)"
   ]
  },
  {
@@ -1889,7 +1909,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.42 (13 j)"
+   "fraîcheur ×0.39 (14 j)"
   ]
  },
  {
@@ -1905,11 +1925,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.39 (13 j)"
+   "fraîcheur ×0.37 (15 j)"
   ]
  },
  {
@@ -1925,11 +1945,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.39 (13 j)"
+   "fraîcheur ×0.37 (15 j)"
   ]
  },
  {
@@ -1947,11 +1967,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 27,
+  "score": 26,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.39 (14 j)"
+   "fraîcheur ×0.36 (15 j)"
   ]
  },
  {
@@ -1967,10 +1987,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.39 (14 j)"
+   "fraîcheur ×0.36 (15 j)"
   ]
  },
  {
@@ -1986,10 +2006,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.39 (14 j)"
+   "fraîcheur ×0.36 (15 j)"
   ]
  },
  {
@@ -2005,11 +2025,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.36 (15 j)"
   ]
  },
  {
@@ -2025,11 +2045,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2052,12 +2072,12 @@
   ],
   "cvss": null,
   "kev": false,
-  "score": 20,
+  "score": 19,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2079,7 +2099,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2098,11 +2118,11 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 17,
+  "score": 16,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2120,10 +2140,10 @@
   ],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CISA ICS Advisories (+20)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2145,7 +2165,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 7.4 ≥ 7.0 (+10)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2163,12 +2183,12 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 22,
+  "score": 20,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé protocoles industriels (+12)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2186,10 +2206,10 @@
   ],
   "cvss": 6.5,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CISA ICS Advisories (+20)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2222,11 +2242,11 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 17,
+  "score": 16,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2244,11 +2264,11 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 17,
+  "score": 16,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2264,11 +2284,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.38 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2284,10 +2304,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source Nozomi Networks — Blog (+10)",
-   "fraîcheur ×0.37 (14 j)"
+   "fraîcheur ×0.35 (15 j)"
   ]
  },
  {
@@ -2305,11 +2325,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 26,
+  "score": 24,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2328,7 +2348,7 @@
   "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2347,7 +2367,7 @@
   "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2366,7 +2386,7 @@
   "score": 7,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2386,12 +2406,12 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 26,
+  "score": 24,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2411,7 +2431,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2430,7 +2450,7 @@
   "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2449,7 +2469,7 @@
   "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.36 (15 j)"
+   "fraîcheur ×0.34 (16 j)"
   ]
  },
  {
@@ -2465,11 +2485,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 7,
+  "score": 6,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.32 (17 j)"
   ]
  },
  {
@@ -2488,7 +2508,7 @@
   "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.32 (17 j)"
   ]
  },
  {
@@ -2507,7 +2527,7 @@
   "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.32 (17 j)"
   ]
  },
  {
@@ -2527,7 +2547,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.32 (17 j)"
   ]
  },
  {
@@ -2547,7 +2567,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.32 (17 j)"
   ]
  },
  {
@@ -2567,7 +2587,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.32 (17 j)"
   ]
  },
  {
@@ -2588,7 +2608,7 @@
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé eau (+8)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2604,11 +2624,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 7,
+  "score": 6,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.34 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2624,11 +2644,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 7,
+  "score": 6,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2646,11 +2666,11 @@
   ],
   "cvss": 3.1,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2672,12 +2692,12 @@
   ],
   "cvss": 8.6,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.6 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2696,12 +2716,12 @@
   ],
   "cvss": 7.8,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2720,13 +2740,13 @@
   ],
   "cvss": 7.5,
   "kev": false,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.5 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2745,13 +2765,13 @@
   ],
   "cvss": 6.5,
   "kev": false,
-  "score": 23,
+  "score": 21,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé automate / PLC (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2771,14 +2791,14 @@
   ],
   "cvss": 8.5,
   "kev": false,
-  "score": 26,
+  "score": 25,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé automate / PLC (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.5 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2796,12 +2816,12 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2819,12 +2839,12 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2843,13 +2863,13 @@
   ],
   "cvss": 7.1,
   "kev": false,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2867,12 +2887,12 @@
   ],
   "cvss": 8.1,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2894,12 +2914,12 @@
   ],
   "cvss": 8.8,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2921,12 +2941,12 @@
   ],
   "cvss": 8.8,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2945,11 +2965,11 @@
   ],
   "cvss": 6.5,
   "kev": false,
-  "score": 12,
+  "score": 11,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2967,12 +2987,12 @@
   ],
   "cvss": 7.3,
   "kev": false,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Schneider Electric (+15)",
    "CVSS 7.3 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -2990,13 +3010,13 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 25,
+  "score": 23,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Schneider Electric (+15)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -3014,13 +3034,13 @@
   ],
   "cvss": 9.8,
   "kev": true,
-  "score": 33,
+  "score": 31,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Schneider Electric (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -3038,11 +3058,11 @@
   ],
   "cvss": 8.8,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -3069,13 +3089,13 @@
   ],
   "cvss": 8.7,
   "kev": false,
-  "score": 21,
+  "score": 19,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 8.7 ≥ 7.0 (+10)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.31 (17 j)"
   ]
  },
  {
@@ -3091,11 +3111,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 7,
+  "score": 6,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.33 (16 j)"
+   "fraîcheur ×0.30 (17 j)"
   ]
  },
  {
@@ -3115,7 +3135,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.32 (16 j)"
+   "fraîcheur ×0.30 (17 j)"
   ]
  },
  {
@@ -3135,7 +3155,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.32 (16 j)"
+   "fraîcheur ×0.30 (17 j)"
   ]
  },
  {
@@ -3151,11 +3171,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.32 (17 j)"
+   "fraîcheur ×0.30 (18 j)"
   ]
  },
  {
@@ -3171,10 +3191,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 5,
+  "score": 4,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.32 (17 j)"
+   "fraîcheur ×0.30 (18 j)"
   ]
  },
  {
@@ -3194,7 +3214,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.32 (17 j)"
+   "fraîcheur ×0.29 (18 j)"
   ]
  },
  {
@@ -3214,7 +3234,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.31 (17 j)"
+   "fraîcheur ×0.29 (18 j)"
   ]
  },
  {
@@ -3233,7 +3253,7 @@
   "score": 4,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3252,7 +3272,7 @@
   "score": 6,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3272,7 +3292,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3292,7 +3312,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3312,7 +3332,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3332,7 +3352,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3352,7 +3372,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3372,7 +3392,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.28 (19 j)"
   ]
  },
  {
@@ -3388,11 +3408,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.30 (18 j)"
+   "fraîcheur ×0.27 (19 j)"
   ]
  },
  {
@@ -3408,11 +3428,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.29 (18 j)"
+   "fraîcheur ×0.27 (19 j)"
   ]
  },
  {
@@ -3428,11 +3448,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.29 (18 j)"
+   "fraîcheur ×0.27 (19 j)"
   ]
  },
  {
@@ -3448,11 +3468,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.29 (18 j)"
+   "fraîcheur ×0.27 (19 j)"
   ]
  },
  {
@@ -3468,11 +3488,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.28 (18 j)"
+   "fraîcheur ×0.26 (19 j)"
   ]
  },
  {
@@ -3488,11 +3508,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.28 (19 j)"
+   "fraîcheur ×0.26 (20 j)"
   ]
  },
  {
@@ -3508,11 +3528,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.28 (19 j)"
+   "fraîcheur ×0.26 (20 j)"
   ]
  },
  {
@@ -3532,7 +3552,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.27 (19 j)"
+   "fraîcheur ×0.26 (20 j)"
   ]
  },
  {
@@ -3552,7 +3572,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.27 (19 j)"
+   "fraîcheur ×0.25 (20 j)"
   ]
  },
  {
@@ -3572,7 +3592,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.26 (19 j)"
+   "fraîcheur ×0.25 (20 j)"
   ]
  },
  {
@@ -3592,7 +3612,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.26 (19 j)"
+   "fraîcheur ×0.25 (20 j)"
   ]
  },
  {
@@ -3612,7 +3632,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.26 (19 j)"
+   "fraîcheur ×0.24 (20 j)"
   ]
  },
  {
@@ -3632,7 +3652,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.26 (20 j)"
+   "fraîcheur ×0.24 (21 j)"
   ]
  },
  {
@@ -3652,7 +3672,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.26 (20 j)"
+   "fraîcheur ×0.24 (21 j)"
   ]
  },
  {
@@ -3672,7 +3692,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.26 (20 j)"
+   "fraîcheur ×0.24 (21 j)"
   ]
  },
  {
@@ -3692,7 +3712,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.24 (21 j)"
   ]
  },
  {
@@ -3712,7 +3732,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ]
  },
  {
@@ -3732,7 +3752,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ]
  },
  {
@@ -3752,7 +3772,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ]
  },
  {
@@ -3772,7 +3792,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ]
  },
  {
@@ -3792,7 +3812,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ]
  },
  {
@@ -3808,13 +3828,13 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 39,
+  "score": 37,
   "regles": [
    "source Sénat — Loi résilience / transposition NIS 2 (+30)",
    "mot-clé NIS2 (+20)",
    "changement de page surveillée (+60)",
    "réglementaire (+50)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ],
   "changement": true
  },
@@ -3835,7 +3855,7 @@
   "regles": [
    "source Nozomi Networks — Blog (+10)",
    "mot-clé OT / ICS (+15)",
-   "fraîcheur ×0.25 (20 j)"
+   "fraîcheur ×0.23 (21 j)"
   ]
  },
  {
@@ -3853,12 +3873,12 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 17,
+  "score": 16,
   "regles": [
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3878,7 +3898,7 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3894,10 +3914,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3913,10 +3933,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3932,10 +3952,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3951,10 +3971,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3970,10 +3990,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -3989,10 +4009,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4008,10 +4028,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4027,10 +4047,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4046,10 +4066,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4065,10 +4085,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4084,10 +4104,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4103,10 +4123,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4122,10 +4142,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.24 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4150,7 +4170,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.9 ≥ 9.0 (+25)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4169,14 +4189,14 @@
   ],
   "cvss": 9.1,
   "kev": false,
-  "score": 19,
+  "score": 18,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "mot-clé cybersécurité (+5)",
    "CVSS 9.1 ≥ 9.0 (+25)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4199,7 +4219,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4224,7 +4244,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.3 ≥ 9.0 (+25)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4248,12 +4268,12 @@
   ],
   "cvss": 9.8,
   "kev": true,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4271,10 +4291,10 @@
   ],
   "cvss": 6.5,
   "kev": false,
-  "score": 5,
+  "score": 4,
   "regles": [
    "source CISA ICS Advisories (+20)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.22 (22 j)"
   ]
  },
  {
@@ -4290,11 +4310,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 5,
+  "score": 4,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.21 (22 j)"
   ]
  },
  {
@@ -4310,11 +4330,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 5,
+  "score": 4,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.21 (22 j)"
   ]
  },
  {
@@ -4330,11 +4350,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 5,
+  "score": 4,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.23 (21 j)"
+   "fraîcheur ×0.21 (22 j)"
   ]
  },
  {
@@ -4352,11 +4372,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4375,7 +4395,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4394,7 +4414,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4413,7 +4433,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4432,7 +4452,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4451,7 +4471,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4470,7 +4490,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4488,12 +4508,12 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4512,7 +4532,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4531,7 +4551,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4550,12 +4570,12 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4575,7 +4595,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4595,7 +4615,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.22 (22 j)"
+   "fraîcheur ×0.21 (23 j)"
   ]
  },
  {
@@ -4613,11 +4633,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4636,7 +4656,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4655,7 +4675,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4674,7 +4694,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4693,7 +4713,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4712,7 +4732,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4731,7 +4751,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4750,7 +4770,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4769,7 +4789,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4788,7 +4808,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4807,7 +4827,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4826,7 +4846,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4845,7 +4865,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4864,7 +4884,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4883,7 +4903,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4903,7 +4923,7 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "fournisseur suivi Hirschmann / Belden (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4922,7 +4942,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4941,7 +4961,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4960,7 +4980,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4979,7 +4999,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -4998,7 +5018,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -5017,7 +5037,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -5037,7 +5057,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -5057,7 +5077,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -5075,11 +5095,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 15,
+  "score": 14,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.20 (24 j)"
   ]
  },
  {
@@ -5099,7 +5119,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.21 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5121,12 +5141,12 @@
   ],
   "cvss": 8.1,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5148,7 +5168,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5166,12 +5186,12 @@
   ],
   "cvss": 8.1,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5189,13 +5209,13 @@
   ],
   "cvss": 8.1,
   "kev": false,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé cybersécurité (+5)",
    "fournisseur suivi Schneider Electric (+15)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5217,7 +5237,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5255,7 +5275,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 8.2 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5273,12 +5293,12 @@
   ],
   "cvss": 8.1,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5296,12 +5316,12 @@
   ],
   "cvss": 8.7,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.7 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5328,13 +5348,13 @@
   ],
   "cvss": 9.3,
   "kev": false,
-  "score": 16,
+  "score": 15,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 9.3 ≥ 9.0 (+25)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5354,7 +5374,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5372,12 +5392,12 @@
   ],
   "cvss": 7.3,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source Schneider Electric CPCERT (+15)",
    "fournisseur suivi Schneider Electric (+15)",
    "CVSS 7.3 ≥ 7.0 (+10)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5395,13 +5415,13 @@
   ],
   "cvss": 9.8,
   "kev": true,
-  "score": 19,
+  "score": 18,
   "regles": [
    "source Schneider Electric CPCERT (+15)",
    "fournisseur suivi Schneider Electric (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5421,7 +5441,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5441,7 +5461,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5461,7 +5481,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5481,7 +5501,7 @@
   "regles": [
    "source ENISA — Actualités (+15)",
    "mot-clé cybersécurité (+5)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5501,7 +5521,7 @@
   "regles": [
    "source Nozomi Networks — Blog (+10)",
    "mot-clé OT / ICS (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.19 (24 j)"
   ]
  },
  {
@@ -5521,7 +5541,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.20 (23 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5540,7 +5560,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5559,7 +5579,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5578,7 +5598,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5594,11 +5614,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5614,11 +5634,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source CERT-FR — Avis (+15)",
    "fournisseur suivi Schneider Electric (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5637,7 +5657,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5656,7 +5676,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5672,11 +5692,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5692,11 +5712,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5712,12 +5732,12 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5733,11 +5753,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5755,11 +5775,11 @@
   ],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5775,11 +5795,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5795,12 +5815,12 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5821,7 +5841,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé protocoles industriels (+12)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5837,11 +5857,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5859,11 +5879,11 @@
   ],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5879,13 +5899,13 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "mot-clé automate / PLC (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5901,13 +5921,13 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "mot-clé automate / PLC (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5923,11 +5943,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5943,12 +5963,12 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5964,11 +5984,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 6,
+  "score": 5,
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -5988,7 +6008,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.20 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -6006,12 +6026,12 @@
   ],
   "cvss": 9.8,
   "kev": false,
-  "score": 11,
+  "score": 10,
   "regles": [
    "source Schneider Electric CPCERT (+15)",
    "fournisseur suivi Schneider Electric (+15)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.19 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -6031,7 +6051,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.19 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -6051,7 +6071,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.19 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -6071,7 +6091,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.19 (24 j)"
+   "fraîcheur ×0.18 (25 j)"
   ]
  },
  {
@@ -6089,11 +6109,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 13,
+  "score": 12,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6112,7 +6132,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6131,7 +6151,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6151,7 +6171,7 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "mot-clé OT / ICS (+15)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6169,11 +6189,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 10,
+  "score": 9,
   "regles": [
    "source CERT-FR — Avis (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6189,10 +6209,10 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6208,11 +6228,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 4,
+  "score": 3,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.18 (25 j)"
+   "fraîcheur ×0.17 (26 j)"
   ]
  },
  {
@@ -6232,7 +6252,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.17 (26 j)"
+   "fraîcheur ×0.16 (27 j)"
   ]
  },
  {
@@ -6252,7 +6272,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.17 (26 j)"
+   "fraîcheur ×0.16 (27 j)"
   ]
  },
  {
@@ -6272,7 +6292,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.17 (26 j)"
+   "fraîcheur ×0.16 (27 j)"
   ]
  },
  {
@@ -6292,7 +6312,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.16 (26 j)"
+   "fraîcheur ×0.15 (27 j)"
   ]
  },
  {
@@ -6308,14 +6328,14 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 25,
+  "score": 23,
   "regles": [
    "source Commission européenne — NIS2 (+20)",
    "mot-clé NIS2 (+20)",
    "mot-clé cybersécurité (+5)",
    "changement de page surveillée (+60)",
    "réglementaire (+50)",
-   "fraîcheur ×0.16 (26 j)"
+   "fraîcheur ×0.15 (27 j)"
   ],
   "changement": true
  },
@@ -6336,7 +6356,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.16 (26 j)"
+   "fraîcheur ×0.15 (27 j)"
   ]
  },
  {
@@ -6356,7 +6376,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.16 (27 j)"
+   "fraîcheur ×0.15 (28 j)"
   ]
  },
  {
@@ -6376,7 +6396,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.16 (27 j)"
+   "fraîcheur ×0.15 (28 j)"
   ]
  },
  {
@@ -6396,7 +6416,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.16 (27 j)"
+   "fraîcheur ×0.15 (28 j)"
   ]
  },
  {
@@ -6416,7 +6436,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6436,7 +6456,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6456,7 +6476,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6476,7 +6496,7 @@
   "regles": [
    "source ENISA — Actualités (+15)",
    "mot-clé cybersécurité (+5)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6496,7 +6516,7 @@
   "regles": [
    "source Nozomi Networks — Blog (+10)",
    "mot-clé OT / ICS (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6516,7 +6536,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6536,7 +6556,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6556,7 +6576,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6576,7 +6596,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (27 j)"
+   "fraîcheur ×0.14 (28 j)"
   ]
  },
  {
@@ -6595,7 +6615,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6614,7 +6634,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6633,7 +6653,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6652,7 +6672,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6671,7 +6691,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6694,7 +6714,7 @@
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6713,7 +6733,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6732,7 +6752,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6751,7 +6771,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6770,7 +6790,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6789,7 +6809,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6808,7 +6828,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6828,7 +6848,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.15 (28 j)"
+   "fraîcheur ×0.14 (29 j)"
   ]
  },
  {
@@ -6848,7 +6868,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.14 (28 j)"
+   "fraîcheur ×0.13 (29 j)"
   ]
  },
  {
@@ -6868,7 +6888,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.14 (28 j)"
+   "fraîcheur ×0.13 (29 j)"
   ]
  },
  {
@@ -6887,7 +6907,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -6906,7 +6926,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -6925,7 +6945,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -6944,7 +6964,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -6963,7 +6983,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -6982,7 +7002,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7001,7 +7021,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7020,7 +7040,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7040,7 +7060,7 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7060,7 +7080,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7080,7 +7100,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7100,7 +7120,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.14 (29 j)"
+   "fraîcheur ×0.13 (30 j)"
   ]
  },
  {
@@ -7119,7 +7139,7 @@
   "score": 1,
   "regles": [
    "source Nozomi Networks — Blog (+10)",
-   "fraîcheur ×0.13 (29 j)"
+   "fraîcheur ×0.12 (30 j)"
   ]
  },
  {
@@ -7135,11 +7155,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (29 j)"
+   "fraîcheur ×0.12 (30 j)"
   ]
  },
  {
@@ -7155,11 +7175,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (29 j)"
+   "fraîcheur ×0.12 (30 j)"
   ]
  },
  {
@@ -7175,11 +7195,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (29 j)"
+   "fraîcheur ×0.12 (30 j)"
   ]
  },
  {
@@ -7195,11 +7215,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7217,11 +7237,11 @@
   ],
   "cvss": null,
   "kev": true,
-  "score": 9,
+  "score": 8,
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7240,7 +7260,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7259,7 +7279,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7278,7 +7298,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7297,7 +7317,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7316,7 +7336,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7335,7 +7355,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7354,7 +7374,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7370,11 +7390,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7390,11 +7410,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7410,11 +7430,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7430,11 +7450,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7450,11 +7470,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7470,11 +7490,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7490,11 +7510,11 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 3,
+  "score": 2,
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.13 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7513,13 +7533,13 @@
   ],
   "cvss": 8.8,
   "kev": false,
-  "score": 8,
+  "score": 7,
   "regles": [
    "source CISA ICS Advisories (+20)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.12 (30 j)"
+   "fraîcheur ×0.12 (31 j)"
   ]
  },
  {
@@ -7535,7 +7555,7 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 23,
+  "score": 21,
   "regles": [
    "source ANSSI — Page NIS 2 (MesServicesCyber) (+30)",
    "mot-clé NIS2 (+20)",
@@ -7543,7 +7563,7 @@
    "mot-clé cybersécurité (+5)",
    "changement de page surveillée (+60)",
    "réglementaire (+50)",
-   "fraîcheur ×0.12 (30 j)"
+   "fraîcheur ×0.11 (31 j)"
   ],
   "changement": true
  },
@@ -7560,13 +7580,13 @@
   "cves": [],
   "cvss": null,
   "kev": false,
-  "score": 20,
+  "score": 18,
   "regles": [
    "source ANSSI — Fiches pratiques ReCyF (+30)",
    "mot-clé ReCyF (+20)",
    "changement de page surveillée (+60)",
    "réglementaire (+50)",
-   "fraîcheur ×0.12 (30 j)"
+   "fraîcheur ×0.11 (31 j)"
   ],
   "changement": true
  },
@@ -7587,7 +7607,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (30 j)"
+   "fraîcheur ×0.11 (31 j)"
   ]
  },
  {
@@ -7607,7 +7627,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (30 j)"
+   "fraîcheur ×0.11 (31 j)"
   ]
  },
  {
@@ -7626,7 +7646,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7645,7 +7665,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7664,7 +7684,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7683,7 +7703,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7702,7 +7722,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7722,7 +7742,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7742,7 +7762,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7762,7 +7782,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7782,7 +7802,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7802,7 +7822,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7822,7 +7842,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7842,7 +7862,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.12 (31 j)"
+   "fraîcheur ×0.11 (32 j)"
   ]
  },
  {
@@ -7861,7 +7881,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7880,7 +7900,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7899,7 +7919,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7918,7 +7938,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7937,7 +7957,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7956,7 +7976,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7975,7 +7995,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -7995,7 +8015,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -8015,7 +8035,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.11 (32 j)"
+   "fraîcheur ×0.10 (33 j)"
   ]
  },
  {
@@ -8035,7 +8055,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (33 j)"
+   "fraîcheur ×0.10 (34 j)"
   ]
  },
  {
@@ -8055,7 +8075,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (33 j)"
+   "fraîcheur ×0.10 (34 j)"
   ]
  },
  {
@@ -8075,7 +8095,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (33 j)"
+   "fraîcheur ×0.10 (34 j)"
   ]
  },
  {
@@ -8095,7 +8115,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (33 j)"
+   "fraîcheur ×0.10 (34 j)"
   ]
  },
  {
@@ -8115,7 +8135,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (34 j)"
+   "fraîcheur ×0.10 (35 j)"
   ]
  },
  {
@@ -8135,7 +8155,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (34 j)"
+   "fraîcheur ×0.10 (35 j)"
   ]
  },
  {
@@ -8155,7 +8175,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (34 j)"
+   "fraîcheur ×0.10 (35 j)"
   ]
  },
  {
@@ -8175,7 +8195,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8194,7 +8214,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8213,7 +8233,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8232,7 +8252,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8251,7 +8271,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8270,7 +8290,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8289,7 +8309,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8308,7 +8328,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8327,7 +8347,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8346,7 +8366,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8365,7 +8385,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8384,7 +8404,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8407,7 +8427,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8427,7 +8447,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8447,7 +8467,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8470,7 +8490,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8490,7 +8510,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8510,7 +8530,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (35 j)"
+   "fraîcheur ×0.10 (36 j)"
   ]
  },
  {
@@ -8530,7 +8550,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8553,7 +8573,7 @@
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8572,7 +8592,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8591,7 +8611,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8610,7 +8630,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8629,7 +8649,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8648,7 +8668,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8667,7 +8687,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8687,7 +8707,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8707,7 +8727,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8727,7 +8747,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8747,7 +8767,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8767,7 +8787,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8787,7 +8807,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (36 j)"
+   "fraîcheur ×0.10 (37 j)"
   ]
  },
  {
@@ -8806,7 +8826,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8825,7 +8845,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8844,7 +8864,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8864,7 +8884,7 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "fournisseur suivi Schneider Electric (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8883,7 +8903,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8902,7 +8922,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8924,7 +8944,7 @@
   "regles": [
    "source CERT-FR — Avis (+15)",
    "mot-clé exploitation active (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8943,7 +8963,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8963,7 +8983,7 @@
   "regles": [
    "source ransomware.live — Victimes (eau / industrie) (+5)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -8987,7 +9007,7 @@
    "mot-clé cybersécurité (+5)",
    "fournisseur suivi Schneider Electric (+15)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -9011,7 +9031,7 @@
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 7.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -9033,7 +9053,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -9056,7 +9076,7 @@
    "source CISA ICS Advisories (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Schneider Electric (+15)",
-   "fraîcheur ×0.10 (37 j)"
+   "fraîcheur ×0.10 (38 j)"
   ]
  },
  {
@@ -9075,7 +9095,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9094,7 +9114,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9113,7 +9133,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9132,7 +9152,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9151,7 +9171,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9170,7 +9190,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9189,7 +9209,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9212,7 +9232,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (38 j)"
+   "fraîcheur ×0.10 (39 j)"
   ]
  },
  {
@@ -9231,7 +9251,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9250,7 +9270,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9269,7 +9289,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9288,7 +9308,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9307,7 +9327,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9326,7 +9346,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9345,7 +9365,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9367,7 +9387,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9389,7 +9409,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (39 j)"
+   "fraîcheur ×0.10 (40 j)"
   ]
  },
  {
@@ -9415,7 +9435,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (42 j)"
+   "fraîcheur ×0.10 (43 j)"
   ]
  },
  {
@@ -9439,7 +9459,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (42 j)"
+   "fraîcheur ×0.10 (43 j)"
   ]
  },
  {
@@ -9463,7 +9483,7 @@
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 8.6 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (42 j)"
+   "fraîcheur ×0.10 (43 j)"
   ]
  },
  {
@@ -9487,7 +9507,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.6 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (42 j)"
+   "fraîcheur ×0.10 (43 j)"
   ]
  },
  {
@@ -9511,7 +9531,7 @@
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (42 j)"
+   "fraîcheur ×0.10 (43 j)"
   ]
  },
  {
@@ -9530,7 +9550,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (43 j)"
+   "fraîcheur ×0.10 (44 j)"
   ]
  },
  {
@@ -9551,7 +9571,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9573,7 +9593,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9596,7 +9616,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9620,7 +9640,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9643,7 +9663,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9666,7 +9686,7 @@
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9688,7 +9708,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9711,7 +9731,7 @@
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.3 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9735,7 +9755,7 @@
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9759,7 +9779,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9783,7 +9803,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9806,7 +9826,7 @@
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.2 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9831,7 +9851,7 @@
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.5 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9855,7 +9875,7 @@
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.5 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9879,7 +9899,7 @@
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9908,7 +9928,7 @@
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
    "CVSS 8.1 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (44 j)"
+   "fraîcheur ×0.10 (45 j)"
   ]
  },
  {
@@ -9927,7 +9947,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Avis (+15)",
-   "fraîcheur ×0.10 (45 j)"
+   "fraîcheur ×0.10 (46 j)"
   ]
  },
  {
@@ -9947,7 +9967,7 @@
   "regles": [
    "source Dragos — Blog (+10)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (45 j)"
+   "fraîcheur ×0.10 (46 j)"
   ]
  },
  {
@@ -9966,7 +9986,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (46 j)"
+   "fraîcheur ×0.10 (47 j)"
   ]
  },
  {
@@ -9986,7 +10006,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (46 j)"
+   "fraîcheur ×0.10 (47 j)"
   ]
  },
  {
@@ -10010,7 +10030,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (49 j)"
+   "fraîcheur ×0.10 (50 j)"
   ]
  },
  {
@@ -10035,7 +10055,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (49 j)"
+   "fraîcheur ×0.10 (50 j)"
   ]
  },
  {
@@ -10059,7 +10079,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (49 j)"
+   "fraîcheur ×0.10 (50 j)"
   ]
  },
  {
@@ -10083,7 +10103,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (49 j)"
+   "fraîcheur ×0.10 (50 j)"
   ]
  },
  {
@@ -10108,7 +10128,7 @@
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (49 j)"
+   "fraîcheur ×0.10 (50 j)"
   ]
  },
  {
@@ -10131,7 +10151,7 @@
    "source Schneider Electric CPCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Schneider Electric (+15)",
-   "fraîcheur ×0.10 (51 j)"
+   "fraîcheur ×0.10 (52 j)"
   ]
  },
  {
@@ -10152,7 +10172,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10174,7 +10194,7 @@
    "mot-clé SCADA (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10194,7 +10214,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10215,7 +10235,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10237,7 +10257,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10257,7 +10277,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10277,7 +10297,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10300,7 +10320,7 @@
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10320,7 +10340,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10340,7 +10360,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10361,7 +10381,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10381,7 +10401,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10401,7 +10421,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10421,7 +10441,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10442,7 +10462,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10462,7 +10482,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10482,7 +10502,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10502,7 +10522,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10522,7 +10542,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (52 j)"
+   "fraîcheur ×0.10 (53 j)"
   ]
  },
  {
@@ -10541,7 +10561,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (53 j)"
+   "fraîcheur ×0.10 (54 j)"
   ]
  },
  {
@@ -10563,7 +10583,7 @@
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (57 j)"
+   "fraîcheur ×0.10 (58 j)"
   ]
  },
  {
@@ -10585,7 +10605,7 @@
   "score": 2,
   "regles": [
    "source CISA ICS Advisories (+20)",
-   "fraîcheur ×0.10 (58 j)"
+   "fraîcheur ×0.10 (59 j)"
   ]
  },
  {
@@ -10604,7 +10624,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (60 j)"
+   "fraîcheur ×0.10 (61 j)"
   ]
  },
  {
@@ -10627,7 +10647,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 7.5 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (63 j)"
+   "fraîcheur ×0.10 (64 j)"
   ]
  },
  {
@@ -10650,7 +10670,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (63 j)"
+   "fraîcheur ×0.10 (64 j)"
   ]
  },
  {
@@ -10672,7 +10692,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (63 j)"
+   "fraîcheur ×0.10 (64 j)"
   ]
  },
  {
@@ -10698,7 +10718,7 @@
    "source CISA ICS Advisories (+20)",
    "catalogue KEV (+40)",
    "CVSS 9.1 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (65 j)"
+   "fraîcheur ×0.10 (66 j)"
   ]
  },
  {
@@ -10723,7 +10743,7 @@
   "regles": [
    "source CISA ICS Advisories (+20)",
    "CVSS 9.8 ≥ 9.0 (+25)",
-   "fraîcheur ×0.10 (65 j)"
+   "fraîcheur ×0.10 (66 j)"
   ]
  },
  {
@@ -10742,7 +10762,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (67 j)"
+   "fraîcheur ×0.10 (68 j)"
   ]
  },
  {
@@ -10762,7 +10782,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (67 j)"
+   "fraîcheur ×0.10 (68 j)"
   ]
  },
  {
@@ -10782,7 +10802,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (67 j)"
+   "fraîcheur ×0.10 (68 j)"
   ]
  },
  {
@@ -10809,7 +10829,7 @@
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 7.5 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (70 j)"
+   "fraîcheur ×0.10 (71 j)"
   ]
  },
  {
@@ -10842,7 +10862,7 @@
    "source CISA ICS Advisories (+20)",
    "fournisseur suivi Siemens (+15)",
    "CVSS 8.8 ≥ 7.0 (+10)",
-   "fraîcheur ×0.10 (70 j)"
+   "fraîcheur ×0.10 (71 j)"
   ]
  },
  {
@@ -10863,7 +10883,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.10 (72 j)"
+   "fraîcheur ×0.10 (73 j)"
   ]
  },
  {
@@ -10882,7 +10902,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (74 j)"
+   "fraîcheur ×0.10 (75 j)"
   ]
  },
  {
@@ -10902,7 +10922,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (74 j)"
+   "fraîcheur ×0.10 (75 j)"
   ]
  },
  {
@@ -10922,7 +10942,7 @@
   "regles": [
    "source ASTEE — Actualités (+25)",
    "mot-clé eau (+8)",
-   "fraîcheur ×0.10 (78 j)"
+   "fraîcheur ×0.10 (79 j)"
   ]
  },
  {
@@ -10946,7 +10966,7 @@
    "source CERT-FR — Alertes (+30)",
    "mot-clé OT / ICS (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (79 j)"
+   "fraîcheur ×0.10 (80 j)"
   ]
  },
  {
@@ -10966,7 +10986,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -10986,7 +11006,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11006,7 +11026,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11026,7 +11046,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11047,7 +11067,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé protocoles industriels (+12)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11067,7 +11087,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11088,7 +11108,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11110,7 +11130,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11131,7 +11151,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11151,7 +11171,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11171,7 +11191,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11193,7 +11213,7 @@
    "mot-clé automate / PLC (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11214,7 +11234,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11235,7 +11255,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11255,7 +11275,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11275,7 +11295,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11296,7 +11316,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11318,7 +11338,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11338,7 +11358,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11358,7 +11378,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11378,7 +11398,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11399,7 +11419,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11420,7 +11440,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11440,7 +11460,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11460,7 +11480,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11484,7 +11504,7 @@
    "mot-clé protocoles industriels (+12)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11505,7 +11525,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11525,7 +11545,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11546,7 +11566,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (80 j)"
+   "fraîcheur ×0.10 (81 j)"
   ]
  },
  {
@@ -11565,7 +11585,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.10 (81 j)"
+   "fraîcheur ×0.10 (82 j)"
   ]
  },
  {
@@ -11584,7 +11604,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (81 j)"
+   "fraîcheur ×0.10 (82 j)"
   ]
  },
  {
@@ -11603,7 +11623,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (88 j)"
+   "fraîcheur ×0.10 (89 j)"
   ]
  },
  {
@@ -11626,7 +11646,7 @@
    "source CERT-FR — Alertes (+30)",
    "mot-clé exploitation active (+15)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (95 j)"
+   "fraîcheur ×0.10 (96 j)"
   ]
  },
  {
@@ -11645,7 +11665,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (95 j)"
+   "fraîcheur ×0.10 (96 j)"
   ]
  },
  {
@@ -11665,7 +11685,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (95 j)"
+   "fraîcheur ×0.10 (96 j)"
   ]
  },
  {
@@ -11685,7 +11705,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (101 j)"
+   "fraîcheur ×0.10 (102 j)"
   ]
  },
  {
@@ -11704,7 +11724,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (102 j)"
+   "fraîcheur ×0.10 (103 j)"
   ]
  },
  {
@@ -11723,7 +11743,7 @@
   "score": 2,
   "regles": [
    "source ASTEE — Actualités (+25)",
-   "fraîcheur ×0.10 (104 j)"
+   "fraîcheur ×0.10 (105 j)"
   ]
  },
  {
@@ -11743,7 +11763,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (107 j)"
+   "fraîcheur ×0.10 (108 j)"
   ]
  },
  {
@@ -11762,7 +11782,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (109 j)"
+   "fraîcheur ×0.10 (110 j)"
   ]
  },
  {
@@ -11781,7 +11801,7 @@
   "score": 3,
   "regles": [
    "source CERT-FR — Alertes (+30)",
-   "fraîcheur ×0.10 (113 j)"
+   "fraîcheur ×0.10 (114 j)"
   ]
  },
  {
@@ -11805,7 +11825,7 @@
    "mot-clé NIS2 (+20)",
    "mot-clé cybersécurité (+5)",
    "réglementaire (+50)",
-   "fraîcheur ×0.10 (114 j)"
+   "fraîcheur ×0.10 (115 j)"
   ]
  },
  {
@@ -11825,7 +11845,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11845,7 +11865,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11865,7 +11885,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11885,7 +11905,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11905,7 +11925,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11926,7 +11946,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11946,7 +11966,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11966,7 +11986,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -11987,7 +12007,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -12007,7 +12027,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -12027,7 +12047,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (115 j)"
+   "fraîcheur ×0.10 (116 j)"
   ]
  },
  {
@@ -12046,7 +12066,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (116 j)"
+   "fraîcheur ×0.10 (117 j)"
   ]
  },
  {
@@ -12068,7 +12088,7 @@
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (121 j)"
+   "fraîcheur ×0.10 (122 j)"
   ]
  },
  {
@@ -12087,7 +12107,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (123 j)"
+   "fraîcheur ×0.10 (124 j)"
   ]
  },
  {
@@ -12107,7 +12127,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (127 j)"
+   "fraîcheur ×0.10 (128 j)"
   ]
  },
  {
@@ -12126,7 +12146,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (130 j)"
+   "fraîcheur ×0.10 (131 j)"
   ]
  },
  {
@@ -12148,7 +12168,7 @@
    "mot-clé OT / ICS (+15)",
    "mot-clé cybersécurité (+5)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (133 j)"
+   "fraîcheur ×0.10 (134 j)"
   ]
  },
  {
@@ -12167,7 +12187,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (137 j)"
+   "fraîcheur ×0.10 (138 j)"
   ]
  },
  {
@@ -12187,7 +12207,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (141 j)"
+   "fraîcheur ×0.10 (142 j)"
   ]
  },
  {
@@ -12207,7 +12227,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12227,7 +12247,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12248,7 +12268,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé protocoles industriels (+12)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12268,7 +12288,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12288,7 +12308,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12308,7 +12328,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12328,7 +12348,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12348,7 +12368,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12368,7 +12388,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12388,7 +12408,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12409,7 +12429,7 @@
    "source Dragos — Blog (+10)",
    "mot-clé OT / ICS (+15)",
    "mot-clé ransomware (+15)",
-   "fraîcheur ×0.10 (143 j)"
+   "fraîcheur ×0.10 (144 j)"
   ]
  },
  {
@@ -12428,7 +12448,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (144 j)"
+   "fraîcheur ×0.10 (145 j)"
   ]
  },
  {
@@ -12447,7 +12467,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (151 j)"
+   "fraîcheur ×0.10 (152 j)"
   ]
  },
  {
@@ -12466,7 +12486,7 @@
   "score": 2,
   "regles": [
    "source ASTEE — Actualités (+25)",
-   "fraîcheur ×0.10 (155 j)"
+   "fraîcheur ×0.10 (156 j)"
   ]
  },
  {
@@ -12485,7 +12505,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (158 j)"
+   "fraîcheur ×0.10 (159 j)"
   ]
  },
  {
@@ -12508,7 +12528,7 @@
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (163 j)"
+   "fraîcheur ×0.10 (164 j)"
   ]
  },
  {
@@ -12531,7 +12551,7 @@
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (165 j)"
+   "fraîcheur ×0.10 (166 j)"
   ]
  },
  {
@@ -12550,7 +12570,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (165 j)"
+   "fraîcheur ×0.10 (166 j)"
   ]
  },
  {
@@ -12572,7 +12592,7 @@
   "regles": [
    "source CERT-FR — Alertes (+30)",
    "catalogue KEV (+40)",
-   "fraîcheur ×0.10 (170 j)"
+   "fraîcheur ×0.10 (171 j)"
   ]
  },
  {
@@ -12593,7 +12613,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12613,7 +12633,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12635,7 +12655,7 @@
    "mot-clé automate / PLC (+20)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12655,7 +12675,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12675,7 +12695,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12695,7 +12715,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12715,7 +12735,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12735,7 +12755,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (171 j)"
+   "fraîcheur ×0.10 (172 j)"
   ]
  },
  {
@@ -12754,7 +12774,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (172 j)"
+   "fraîcheur ×0.10 (173 j)"
   ]
  },
  {
@@ -12773,7 +12793,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (179 j)"
+   "fraîcheur ×0.10 (180 j)"
   ]
  },
  {
@@ -12794,7 +12814,7 @@
    "source ASTEE — Actualités (+25)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
-   "fraîcheur ×0.10 (183 j)"
+   "fraîcheur ×0.10 (184 j)"
   ]
  },
  {
@@ -12815,7 +12835,7 @@
    "source ASTEE — Actualités (+25)",
    "mot-clé eau potable / assainissement (+25)",
    "mot-clé eau (+8)",
-   "fraîcheur ×0.10 (184 j)"
+   "fraîcheur ×0.10 (185 j)"
   ]
  },
  {
@@ -12835,7 +12855,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (185 j)"
+   "fraîcheur ×0.10 (186 j)"
   ]
  },
  {
@@ -12854,7 +12874,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (186 j)"
+   "fraîcheur ×0.10 (187 j)"
   ]
  },
  {
@@ -12874,7 +12894,7 @@
   "regles": [
    "source ASTEE — Actualités (+25)",
    "mot-clé eau (+8)",
-   "fraîcheur ×0.10 (188 j)"
+   "fraîcheur ×0.10 (189 j)"
   ]
  },
  {
@@ -12893,7 +12913,7 @@
   "score": 2,
   "regles": [
    "source ASTEE — Actualités (+25)",
-   "fraîcheur ×0.10 (191 j)"
+   "fraîcheur ×0.10 (192 j)"
   ]
  },
  {
@@ -12912,7 +12932,7 @@
   "score": 2,
   "regles": [
    "source ASTEE — Actualités (+25)",
-   "fraîcheur ×0.10 (192 j)"
+   "fraîcheur ×0.10 (193 j)"
   ]
  },
  {
@@ -12931,7 +12951,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (193 j)"
+   "fraîcheur ×0.10 (194 j)"
   ]
  },
  {
@@ -12950,7 +12970,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (200 j)"
+   "fraîcheur ×0.10 (201 j)"
   ]
  },
  {
@@ -12970,7 +12990,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (204 j)"
+   "fraîcheur ×0.10 (205 j)"
   ]
  },
  {
@@ -12990,7 +13010,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13010,7 +13030,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13030,7 +13050,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13053,7 +13073,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13073,7 +13093,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13093,7 +13113,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13113,7 +13133,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13134,7 +13154,7 @@
    "source Siemens ProductCERT (+15)",
    "mot-clé gamme produit suivie (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (206 j)"
+   "fraîcheur ×0.10 (207 j)"
   ]
  },
  {
@@ -13153,7 +13173,7 @@
   "score": 2,
   "regles": [
    "source CERT-FR — Actualités (+20)",
-   "fraîcheur ×0.10 (207 j)"
+   "fraîcheur ×0.10 (208 j)"
   ]
  },
  {
@@ -13173,7 +13193,7 @@
   "regles": [
    "source Siemens ProductCERT (+15)",
    "fournisseur suivi Siemens (+15)",
-   "fraîcheur ×0.10 (213 j)"
+   "fraîcheur ×0.10 (214 j)"
   ]
  }
 ]
